@@ -1,61 +1,15 @@
 {
   "counts": {
     "stars": 188,
-    "prs": 119,
-    "merged_prs": 81,
-    "contributions": 4078,
+    "prs": 120,
+    "merged_prs": 82,
+    "contributions": 4150,
     "repos": 79,
     "followers": 51
   },
   "calendar": {
-    "totalContributions": 2744,
+    "totalContributions": 2816,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-23",
-            "contributionCount": 1,
-            "contributionLevel": "FIRST_QUARTILE",
-            "weekday": 0
-          },
-          {
-            "date": "2025-11-24",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 1
-          },
-          {
-            "date": "2025-11-25",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 2
-          },
-          {
-            "date": "2025-11-26",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 3
-          },
-          {
-            "date": "2025-11-27",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 4
-          },
-          {
-            "date": "2025-11-28",
-            "contributionCount": 1,
-            "contributionLevel": "FIRST_QUARTILE",
-            "weekday": 5
-          },
-          {
-            "date": "2025-11-29",
-            "contributionCount": 1,
-            "contributionLevel": "FIRST_QUARTILE",
-            "weekday": 6
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2442,9 +2396,19 @@
           },
           {
             "date": "2026-11-28",
-            "contributionCount": 34,
+            "contributionCount": 33,
             "contributionLevel": "SECOND_QUARTILE",
             "weekday": 6
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-11-29",
+            "contributionCount": 73,
+            "contributionLevel": "FOURTH_QUARTILE",
+            "weekday": 0
           }
         ]
       }
