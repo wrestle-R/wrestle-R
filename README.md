@@ -72,7 +72,7 @@ I build things for the web, my Linux desktop, and whatever else I get curious ab
   <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="assets/generated/account-stats-dark-mobile.svg" />
   <source media="(max-width: 480px)" srcset="assets/generated/account-stats-light-mobile.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/account-stats-dark.svg" />
-  <img src="assets/generated/account-stats-light.svg" alt="2816 contributions in the past year; 188 stars earned; 120 public PRs; 82 merged PRs; 4150 contributions all time (including private activity); 79 public repos; 51 followers. Refreshed daily." width="100%" />
+  <img src="assets/generated/account-stats-light.svg" alt="2849 contributions in the past year; 188 stars earned; 119 public PRs; 81 merged PRs; 4186 contributions all time (including private activity); 78 public repos; 52 followers. Refreshed daily." width="100%" />
 </picture>
 </a>
 
