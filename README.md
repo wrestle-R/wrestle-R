@@ -1,9 +1,23 @@
-<!-- Typing SVG -->
-<div align="center">
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=1ABC9C&center=true&width=500&lines=Hi%2C+I'm+Russel+aka+Wrestle" alt="Hi, I'm Russel aka Wrestle" />
-</a>
-</div>
+<p align="center">
+  <a href="https://spotify.russel.is-a.dev/2D">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
+      <img src="assets/intro-light.svg" width="336" alt="Hey, I'm Russel. Click my portrait to explore the songs I listen to on Spotify." />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  I made <a href="https://github.com/wrestle-R/Pingly">Pingly</a> so I could read my phone's notifications on my laptop.<br />
+  Then I made <a href="https://github.com/wrestle-R/widgets">a widget</a> to count how often I unlock my phone anyway.
+</p>
+
+<p align="center">
+  <a href="https://russel.is-a.dev/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://blogs.russel.is-a.dev/">Blog</a> &nbsp;·&nbsp;
+  <a href="https://blogs.russel.is-a.dev/blog/linux-experience">Arch setup</a> &nbsp;·&nbsp;
+  <a href="https://spotify.russel.is-a.dev/2D">Music</a>
+</p>
 
 <div align="center">
   <picture>
@@ -13,43 +27,6 @@
 </div>
 
 <p align="center"><strong>Russel and his agents against the rest of the world</strong></p>
-
----
-
-### A little about me
-
-I build things for the web, my Linux desktop, and whatever else I get curious about. Some turn into proper projects, some give me something to write about.
-
-### Things I've been building
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>PHONE + LAPTOP</sub>
-<h3><a href="https://github.com/wrestle-R/Pingly">Pingly</a></h3>
-<p>An Android companion for my Linux laptop. Notifications, clipboard, files and home screen widgets.</p>
-</td>
-<td width="50%" valign="top">
-<sub>TODOS + WATCHLIST</sub>
-<h3><a href="https://github.com/wrestle-R/Task-tick">Task-tick</a></h3>
-<p>My todos and watchlist on the home screen, with Android widgets, offline lists and sync.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>ANDROID WIDGETS</sub>
-<h3><a href="https://github.com/wrestle-R/widgets">Widgets</a></h3>
-<p>App Unlocks counts phone unlocks, with five widget designs and resizable web previews.</p>
-</td>
-<td width="50%" valign="top">
-<sub>TRACKING</sub>
-<h3><a href="https://github.com/wrestle-R/LogIt">LogIt</a></h3>
-<p>A tracker with widgets, inspired by BigRom and his LogIt.</p>
-</td>
-</tr>
-</table>
-
-**Usually working with** &nbsp; TypeScript · React · Python · Qt / QML · Linux
 
 ### Latest from the blog
 
