@@ -1,16 +1,23 @@
 <p align="center">
   <a href="https://spotify.russel.is-a.dev/2D">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg" />
-      <img src="assets/portrait-light.svg" width="336" alt="Hey, I'm Russel. Click my portrait to explore the songs I listen to on Spotify." />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/face-dark.svg" />
+      <img src="assets/face-light.svg" align="left" width="35%" alt="Explore my Spotify portrait" />
     </picture>
   </a>
+  <br />
+  <picture>
+    <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=61&width=336&height=197&multiline=true&duration=850&pause=100&center=true&vCenter=false&repeat=false&color=1ABC9C&lines=Hey%2C+I%27m;Russel" />
+    <source media="(max-width: 500px)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=61&width=336&height=197&multiline=true&duration=850&pause=100&center=true&vCenter=false&repeat=false&color=087565&lines=Hey%2C+I%27m;Russel" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=34&width=336&height=94&duration=1750&pause=100&center=true&vCenter=true&repeat=false&color=1ABC9C&lines=Hey%2C+I%27m+Russel" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=34&width=336&height=94&duration=1750&pause=100&center=true&vCenter=true&repeat=false&color=087565&lines=Hey%2C+I%27m+Russel" width="54%" alt="Hey, I'm Russel" />
+  </picture>
+  <br />
+  <a href="https://russel.is-a.dev/"><img src="assets/icons/portfolio.svg" width="118" height="34" alt="Portfolio" /></a> &nbsp;
+  <a href="https://blogs.russel.is-a.dev/"><img src="assets/icons/blog.svg" width="95" height="34" alt="Blog" /></a>
 </p>
 
-<p align="center">
-  <a href="https://russel.is-a.dev/"><img src="assets/icons/portfolio.svg" width="124" height="36" alt="Portfolio" /></a> &nbsp;
-  <a href="https://blogs.russel.is-a.dev/"><img src="assets/icons/blog.svg" width="100" height="36" alt="Blog" /></a>
-</p>
+<br clear="left" />
 
 <div align="center">
   <picture>

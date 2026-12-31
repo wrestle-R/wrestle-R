@@ -1,18 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 264" role="img" aria-labelledby="title">
-<title id="title">Hey, I'm Russel</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 212" role="img" aria-labelledby="title">
+<title id="title">Russel's Spotify portrait</title>
 <!-- Sampled from the same particle data as https://spotify.russel.is-a.dev/2D -->
 <style>
+  @media (max-width: 190px) { .dots path { stroke-width: 1.16 } }
   @media (prefers-reduced-motion: no-preference) {
     .dots { animation: arrive .68s ease-out backwards }
-    .name { animation: type 1.05s steps(15) .2s backwards }
-    .cursor { animation: move 1.05s steps(15) .2s backwards, blink .8s step-end 1.25s 3 }
     @keyframes arrive { from { opacity: .08; transform: translateY(4px) } }
-    @keyframes type { from { width: 0 } }
-    @keyframes move { from { transform: translateX(-270px) } }
-    @keyframes blink { 50% { opacity: 0 } }
   }
 </style>
-<g transform="translate(71.25 1.25) scale(2.00000)" fill="none" stroke-linecap="round">
+<g transform="translate(37 4) scale(2.00000)" fill="none" stroke-linecap="round">
 <g class="dots" style="animation-delay:0ms">
 <path stroke="#5b5552" stroke-width="1.12" d="M49 3h.01M29 12h.01M23 28h.01"/>
 <path stroke="#524c49" stroke-width="1.12" d="M43 4h.01M23 26h.01"/>
@@ -2535,7 +2531,4 @@
 <path stroke="#976e4d" stroke-width="1.12" d="M49 98h.01"/>
 </g>
 </g>
-<clipPath id="letters"><rect class="name" x="24" y="213" width="270" height="48"/></clipPath>
-<text x="24" y="248" clip-path="url(#letters)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="30" font-weight="bold" letter-spacing="-.5" textLength="270" lengthAdjust="spacingAndGlyphs" fill="#1f2328">Hey, I'm Russel</text>
-<path class="cursor" fill="#1a7f37" d="M296 249h17v4h-17z"/>
 </svg>
