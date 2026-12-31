@@ -75,7 +75,7 @@
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/generated/account-stats-dark.svg" width="100%" height="265" />
   <source media="(max-width: 1100px)" srcset="assets/generated/account-stats-light.svg" width="100%" height="265" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/account-stats-dark.svg" width="100%" height="377" />
-  <img src="assets/generated/account-stats-light.svg" alt="5902 contributions in the past year; 208 stars earned; 126 public PRs; 87 merged PRs; 7413 contributions all time (including private activity); 86 public repos; 53 followers. Refreshed daily." width="100%" height="377" />
+  <img src="assets/generated/account-stats-light.svg" alt="6063 contributions in the past year; 215 stars earned; 126 public PRs; 87 merged PRs; 7574 contributions all time (including private activity); 88 public repos; 53 followers. Refreshed daily." width="100%" height="377" />
 </picture>
 </a>
 <!-- ACCOUNT-STATS:END -->
