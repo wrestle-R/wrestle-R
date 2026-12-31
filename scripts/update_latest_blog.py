@@ -1,6 +1,6 @@
 """Refresh only the latest-post block from Russel's public RSS feed."""
 from datetime import datetime, timezone
-from profile_cards import blog_svg, picture, save_variants
+from profile_cards import blog_layout, blog_svg, picture, save_variants
 from email.utils import parsedate_to_datetime
 from html import escape
 from pathlib import Path
@@ -35,8 +35,9 @@ def select_post(data):
 
 
 def latest_block(post):
+    heights = [blog_layout(post['title'], mobile)[1] for mobile in (False, True)]
     return (f'<a href="{escape(post["link"], quote=True)}">\n'
-            + picture('latest-blog', post['title'] + ' — read the latest blog post')
+            + picture('latest-blog', post['title'] + ' — read the latest blog post', heights)
             + '\n</a>')
 
 

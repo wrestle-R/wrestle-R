@@ -3,7 +3,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 import subprocess
-from profile_cards import ASSETS, picture, save_variants, stats_svg
+from profile_cards import ASSETS, STATS_HEIGHTS, picture, save_variants, stats_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 QUERY = '''query($cursor:String) {
@@ -96,9 +96,7 @@ def main():
     alt = (f'{stats["calendar"]["totalContributions"]} contributions in the past year; {stats["stars"]} stars earned; {stats["prs"]} public PRs; '
            f'{stats["merged_prs"]} merged PRs; {stats["contributions"]} contributions all time (including private activity); '
            f'{stats["repos"]} public repos; {stats["followers"]} followers. Refreshed daily.')
-    block = ('<a href="https://github.com/wrestle-R">\n'+picture('account-stats', alt)+'\n</a>\n\n'
-             '<sub>Contribution totals include public and private activity shared on my GitHub profile. '
-             'The graph covers the past year; the all-time total covers every year since I joined GitHub.</sub>')
+    block = '<a href="https://github.com/wrestle-R">\n' + picture('account-stats', alt, STATS_HEIGHTS) + '\n</a>'
     before, rest = content.split(start)
     _, after = rest.split(end)
     updated = before+start+'\n'+block+'\n'+end+after

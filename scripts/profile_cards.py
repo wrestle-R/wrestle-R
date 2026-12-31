@@ -29,18 +29,26 @@ def wrapped(value, columns, maximum):
                          max_lines=maximum, placeholder='…')
 
 
+def blog_layout(title, mobile):
+    titles = wrapped(title, 23 if mobile else 44, 3 if mobile else 2)
+    return titles, 68 + (len(titles) - 1) * 29
+
+
 def blog_svg(post, theme, mobile=False):
     width = 360 if mobile else 780
     _, _, ink, _, _ = PALETTES[theme]
-    titles = wrapped(post['title'], 23 if mobile else 44, 3 if mobile else 2)
-    height = 44+(len(titles)-1)*29+24
+    titles, height = blog_layout(post['title'], mobile)
     parts = [text(20, 44+i*29, line, 23 if mobile else 27, ink, 650)
              for i, line in enumerate(titles)]
     return frame(width, height, theme, post['title'], parts)
 
 
+STATS_HEIGHTS = (348, 470)  # desktop, mobile
+
+
 def stats_svg(stats, theme, mobile=False):
-    width, height = (360, 470) if mobile else (780, 348)
+    width = 360 if mobile else 780
+    height = STATS_HEIGHTS[1] if mobile else STATS_HEIGHTS[0]
     _, border, ink, muted, _ = PALETTES[theme]
     green = '#3fb950' if theme == 'dark' else '#1a7f37'
     total = stats['calendar']['totalContributions']
@@ -62,14 +70,14 @@ def stats_svg(stats, theme, mobile=False):
         parts.extend([f'<path d="M{left} {y:.1f}H{right}" stroke="{border}" stroke-dasharray="3 4"/>',
                       text(8 if mobile else 12, y+4, i*tick, 10, muted)])
     points = [(left+(right-left)*i/max(len(values)-1, 1), bottom-(bottom-top)*v/ceiling) for i,v in enumerate(values)]
-    area = f'M{left},{bottom} '+ ' '.join(f'L{x:.2f},{y:.2f}' for x,y in points)+f' L{right},{bottom}Z'
-    parts.append(f'<path d="{area}" fill="{green}" fill-opacity="0.07"/>')
     line = ' '.join(f'{x:.2f},{y:.2f}' for x,y in points)
+    parts.append(f'<g fill="{green}"><polygon points="{left},{bottom} {line} {right},{bottom}" fill-opacity="0.07"/>')
     parts.append(f'<polyline points="{line}" fill="none" stroke="{green}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>')
     # A point title gives each weekly aggregate an inspectable date and exact count.
     for (x,y),week,value in zip(points,weeks,values):
         when = week['contributionDays'][0]['date']
-        parts.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2" fill="{green}"><title>Week of {when}: {value} contributions</title></circle>')
+        parts.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2"><title>Week of {when}: {value} contributions</title></circle>')
+    parts.append('</g>')
     previous_month = None
     last_label = -100
     for i,week in enumerate(weeks):
@@ -108,12 +116,27 @@ def save_variants(name, data, renderer):
                 path.write_text(value)
 
 
-def picture(name, alt):
-    return '\n'.join([
-        '<picture>',
-        f'  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="assets/generated/{name}-dark-mobile.svg" />',
-        f'  <source media="(max-width: 480px)" srcset="assets/generated/{name}-light-mobile.svg" />',
-        f'  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/{name}-dark.svg" />',
-        f'  <img src="assets/generated/{name}-light.svg" alt="{escape(alt, quote=True)}" width="100%" />',
-        '</picture>',
-    ])
+def picture(name, alt, heights):
+    # GitHub strips inline styles on pictures. Reserve space before each SVG
+    # arrives, accounting for the sidebar that appears at 768px.
+    desktop, mobile = heights
+    slots = [
+        ('(max-width: 359px)', '-mobile', round(mobile * 255 / 360)),
+        ('(max-width: 420px)', '-mobile', round(mobile * 310 / 360)),
+        ('(max-width: 480px)', '-mobile', round(mobile * 370 / 360)),
+        ('(max-width: 575px), (min-width: 768px) and (max-width: 865px)', '', round(desktop * 445 / 780)),
+        ('(max-width: 1100px)', '', round(desktop * 595 / 780)),
+        ('', '', round(desktop * 846 / 780)),
+    ]
+    lines = ['<picture>']
+    dark = '(prefers-color-scheme: dark)'
+    for media, suffix, height in slots:
+        size = f'width="100%" height="{height}"'
+        query = ', '.join(f'{part} and {dark}' for part in media.split(', ')) if media else dark
+        lines.append(f'  <source media="{query}" srcset="assets/generated/{name}-dark{suffix}.svg" {size} />')
+        light = f'assets/generated/{name}-light{suffix}.svg'
+        if media:
+            lines.append(f'  <source media="{media}" srcset="{light}" {size} />')
+        else:
+            lines.append(f'  <img src="{light}" alt="{escape(alt, quote=True)}" {size} />')
+    return '\n'.join([*lines, '</picture>'])
