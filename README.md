@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://spotify.russel.is-a.dev/2D">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
-      <img src="assets/intro-light.svg" width="336" alt="Hey, I'm Russel. Click my portrait to explore the songs I listen to on Spotify." />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg" />
+      <img src="assets/portrait-light.svg" width="336" alt="Hey, I'm Russel. Click my portrait to explore the songs I listen to on Spotify." />
     </picture>
   </a>
 </p>

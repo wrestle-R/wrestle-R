@@ -1,0 +1,2590 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 264" role="img" aria-labelledby="title">
+<title id="title">Hey, I'm Russel</title>
+<!-- Sampled from the same particle data as https://spotify.russel.is-a.dev/2D -->
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .dots { animation: arrive .68s ease-out backwards }
+    .name { animation: type 1.05s steps(15) .2s backwards }
+    .cursor { animation: move 1.05s steps(15) .2s backwards, blink .8s step-end 1.25s 3 }
+    @keyframes arrive { from { opacity: .08; transform: translateY(4px) } }
+    @keyframes type { from { width: 0 } }
+    @keyframes move { from { transform: translateX(-270px) } }
+    @keyframes blink { 50% { opacity: 0 } }
+  }
+</style>
+<g transform="translate(71.25 1.25) scale(2.00000)" fill="none" stroke-linecap="round">
+<g class="dots" style="animation-delay:0ms">
+<path stroke="#605a56" stroke-width="1.05" d="M49 3h.01M29 12h.01M23 28h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M43 4h.01M52 12h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M45 4h.01M39 5h.01M32 11h.01M56 13h.01M27 20h.01"/>
+<path stroke="#5b5552" stroke-width="1.05" d="M46 4h.01M28 21h.01M22 30h.01"/>
+<path stroke="#696360" stroke-width="1.05" d="M49 4h.01M48 6h.01M66 9h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M51 4h.01M62 6h.01M43 8h.01M32 10h.01M64 10h.01M26 23h.01M27 23h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M44 5h.01M28 23h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M46 5h.01M28 12h.01M23 26h.01M40 84h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M46 6h.01M54 9h.01M48 11h.01M50 23h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M53 6h.01M32 17h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M36 7h.01M55 8h.01M65 10h.01"/>
+<path stroke="#767676" stroke-width="1.05" d="M48 7h.01M82 34h.01M15 39h.01M21 49h.01"/>
+<path stroke="#847d80" stroke-width="1.05" d="M39 8h.01"/>
+<path stroke="#898284" stroke-width="1.05" d="M40 8h.01"/>
+<path stroke="#645d60" stroke-width="1.05" d="M61 8h.01M64 11h.01M56 16h.01"/>
+<path stroke="#766f72" stroke-width="1.05" d="M60 9h.01M62 12h.01"/>
+<path stroke="#7b7a80" stroke-width="1.05" d="M34 10h.01M80 28h.01M81 31h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M33 11h.01"/>
+<path stroke="#76706d" stroke-width="1.05" d="M59 11h.01M52 23h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M31 12h.01M60 15h.01M67 16h.01M58 17h.01M26 24h.01M26 25h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M37 12h.01M76 39h.01"/>
+<path stroke="#524544" stroke-width="1.05" d="M53 12h.01M42 84h.01"/>
+<path stroke="#7b6d72" stroke-width="1.05" d="M60 12h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M48 13h.01M32 27h.01M23 31h.01M57 88h.01"/>
+<path stroke="#645e5b" stroke-width="1.05" d="M59 13h.01"/>
+<path stroke="#695c5b" stroke-width="1.05" d="M60 13h.01M58 45h.01M40 81h.01"/>
+<path stroke="#605f64" stroke-width="1.05" d="M45 14h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M65 14h.01M23 52h.01M19 56h.01M84 57h.01M80 63h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M36 15h.01M48 15h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M40 15h.01M37 16h.01M37 17h.01M59 25h.01"/>
+<path stroke="#8d807f" stroke-width="1.05" d="M55 15h.01"/>
+<path stroke="#776969" stroke-width="1.05" d="M58 15h.01M51 48h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M36 16h.01M68 25h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M61 17h.01M84 40h.01M14 51h.01M75 53h.01M79 53h.01M78 60h.01M16 61h.01M21 63h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M71 18h.01M21 28h.01M25 31h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M36 19h.01M39 85h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M43 19h.01M43 20h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M57 19h.01M75 22h.01M61 25h.01M77 26h.01M13 57h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M25 20h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M39 20h.01M58 21h.01M64 23h.01M78 39h.01M19 53h.01M15 55h.01M22 59h.01M21 64h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M64 20h.01M65 24h.01M63 25h.01M66 25h.01M19 51h.01M19 52h.01M20 55h.01M79 55h.01M81 57h.01M77 63h.01"/>
+<path stroke="#726564" stroke-width="1.05" d="M24 21h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M37 21h.01M75 37h.01M19 40h.01M25 61h.01M24 63h.01M25 63h.01M73 63h.01M24 64h.01M23 65h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M45 21h.01M46 23h.01M34 25h.01M46 28h.01M49 89h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M46 21h.01M33 24h.01"/>
+<path stroke="#525157" stroke-width="1.05" d="M76 21h.01M19 44h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M29 22h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M43 22h.01M50 24h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M61 22h.01M79 40h.01M76 48h.01M75 49h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M71 22h.01M21 32h.01"/>
+<path stroke="#696969" stroke-width="1.05" d="M19 23h.01M16 48h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M69 23h.01M26 27h.01M73 28h.01M41 86h.01"/>
+<path stroke="#646369" stroke-width="1.05" d="M78 23h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M21 24h.01M21 30h.01M63 78h.01M59 86h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M71 24h.01M41 87h.01"/>
+<path stroke="#1b1417" stroke-width="1.05" d="M33 25h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M48 25h.01M55 46h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M65 25h.01M74 44h.01M81 52h.01M75 55h.01M80 58h.01"/>
+<path stroke="#57565b" stroke-width="1.05" d="M79 25h.01M83 44h.01M78 45h.01"/>
+<path stroke="#846b64" stroke-width="1.05" d="M38 26h.01M42 81h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M17 27h.01M17 32h.01M21 41h.01M18 49h.01M18 50h.01M19 64h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M18 27h.01M22 44h.01M74 45h.01"/>
+<path stroke="#a0755f" stroke-width="1.05" d="M36 27h.01M51 65h.01M43 78h.01"/>
+<path stroke="#6e5a56" stroke-width="1.05" d="M39 27h.01"/>
+<path stroke="#5b4e4d" stroke-width="1.05" d="M40 27h.01"/>
+<path stroke="#201a17" stroke-width="1.05" d="M51 27h.01M25 57h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M67 27h.01M74 27h.01M36 81h.01M40 87h.01"/>
+<path stroke="#3b2f29" stroke-width="1.05" d="M30 28h.01M48 68h.01"/>
+<path stroke="#7b625b" stroke-width="1.05" d="M35 28h.01"/>
+<path stroke="#251e1b" stroke-width="1.05" d="M51 28h.01M48 29h.01M46 30h.01M20 31h.01M25 56h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M81 28h.01M16 31h.01M18 44h.01M18 63h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M18 29h.01"/>
+<path stroke="#77574d" stroke-width="1.05" d="M32 29h.01M33 58h.01M46 66h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M50 29h.01M73 38h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M65 29h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M74 29h.01M26 64h.01"/>
+<path stroke="#605257" stroke-width="1.05" d="M26 30h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M29 30h.01M69 56h.01M61 76h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M40 30h.01M39 70h.01M54 84h.01"/>
+<path stroke="#4e3a36" stroke-width="1.05" d="M63 30h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M68 30h.01M49 68h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M30 31h.01M59 34h.01M58 63h.01M42 64h.01"/>
+<path stroke="#694a3f" stroke-width="1.05" d="M56 31h.01"/>
+<path stroke="#654c3f" stroke-width="1.05" d="M63 31h.01M38 73h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M65 31h.01"/>
+<path stroke="#bb9080" stroke-width="1.05" d="M35 32h.01M53 35h.01M41 64h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M39 32h.01M58 34h.01M41 62h.01M56 75h.01"/>
+<path stroke="#976b5a" stroke-width="1.05" d="M56 32h.01"/>
+<path stroke="#ae8271" stroke-width="1.05" d="M58 32h.01M57 63h.01"/>
+<path stroke="#a97e6d" stroke-width="1.05" d="M61 32h.01"/>
+<path stroke="#a57f71" stroke-width="1.05" d="M63 32h.01M41 73h.01"/>
+<path stroke="#a07a6d" stroke-width="1.05" d="M64 32h.01"/>
+<path stroke="#a98571" stroke-width="1.05" d="M65 32h.01"/>
+<path stroke="#3b362d" stroke-width="1.05" d="M72 32h.01M21 36h.01M65 79h.01"/>
+<path stroke="#896456" stroke-width="1.05" d="M32 33h.01M52 70h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M17 34h.01M77 50h.01M77 56h.01M16 60h.01M84 61h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M18 34h.01M74 40h.01"/>
+<path stroke="#d0a093" stroke-width="1.05" d="M39 34h.01M47 35h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M52 34h.01M34 60h.01"/>
+<path stroke="#b78571" stroke-width="1.05" d="M54 34h.01"/>
+<path stroke="#ad887b" stroke-width="1.05" d="M66 34h.01M68 34h.01"/>
+<path stroke="#8e6f5f" stroke-width="1.05" d="M70 34h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M71 34h.01M25 52h.01M68 74h.01"/>
+<path stroke="#c89980" stroke-width="1.05" d="M32 35h.01"/>
+<path stroke="#d0a18e" stroke-width="1.05" d="M33 35h.01M33 38h.01M53 39h.01"/>
+<path stroke="#c89e8e" stroke-width="1.05" d="M49 35h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M15 36h.01M16 43h.01M14 46h.01M21 50h.01M86 54h.01M79 63h.01"/>
+<path stroke="#d9aa9c" stroke-width="1.05" d="M35 36h.01"/>
+<path stroke="#e6c4b8" stroke-width="1.05" d="M39 36h.01"/>
+<path stroke="#d9b0a1" stroke-width="1.05" d="M46 36h.01"/>
+<path stroke="#bf8e80" stroke-width="1.05" d="M54 36h.01"/>
+<path stroke="#b28d7f" stroke-width="1.05" d="M64 36h.01"/>
+<path stroke="#806856" stroke-width="1.05" d="M71 36h.01"/>
+<path stroke="#848389" stroke-width="1.05" d="M82 36h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M14 37h.01M14 47h.01M86 48h.01M13 54h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M15 37h.01M21 42h.01M22 50h.01"/>
+<path stroke="#bf9584" stroke-width="1.05" d="M61 37h.01M58 64h.01M40 74h.01"/>
+<path stroke="#bf9489" stroke-width="1.05" d="M62 37h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M68 37h.01M51 45h.01M57 74h.01"/>
+<path stroke="#80624d" stroke-width="1.05" d="M26 38h.01M57 80h.01M56 90h.01"/>
+<path stroke="#d9a493" stroke-width="1.05" d="M34 38h.01"/>
+<path stroke="#b69184" stroke-width="1.05" d="M66 38h.01"/>
+<path stroke="#d9aa98" stroke-width="1.05" d="M33 39h.01"/>
+<path stroke="#e6b8aa" stroke-width="1.05" d="M38 39h.01"/>
+<path stroke="#e1ad9d" stroke-width="1.05" d="M47 39h.01"/>
+<path stroke="#c39f92" stroke-width="1.05" d="M66 39h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M70 39h.01"/>
+<path stroke="#121212" stroke-width="1.05" d="M18 40h.01"/>
+<path stroke="#ddb5a6" stroke-width="1.05" d="M33 40h.01"/>
+<path stroke="#e1b4a1" stroke-width="1.05" d="M39 40h.01M40 40h.01M42 68h.01"/>
+<path stroke="#e6b2a1" stroke-width="1.05" d="M44 40h.01"/>
+<path stroke="#a9856d" stroke-width="1.05" d="M71 40h.01M30 66h.01"/>
+<path stroke="#d0ada0" stroke-width="1.05" d="M33 41h.01"/>
+<path stroke="#d9ab93" stroke-width="1.05" d="M42 41h.01"/>
+<path stroke="#d9a48f" stroke-width="1.05" d="M47 41h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M48 41h.01M49 63h.01"/>
+<path stroke="#b69280" stroke-width="1.05" d="M57 41h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M19 42h.01M81 43h.01M76 44h.01M76 45h.01"/>
+<path stroke="#727176" stroke-width="1.05" d="M20 42h.01"/>
+<path stroke="#ad907b" stroke-width="1.05" d="M71 42h.01M27 63h.01"/>
+<path stroke="#bf9680" stroke-width="1.05" d="M27 43h.01M28 58h.01M66 59h.01"/>
+<path stroke="#bf9c89" stroke-width="1.05" d="M28 43h.01"/>
+<path stroke="#77645b" stroke-width="1.05" d="M34 43h.01M39 78h.01"/>
+<path stroke="#6d615b" stroke-width="1.05" d="M38 43h.01M39 43h.01"/>
+<path stroke="#574440" stroke-width="1.05" d="M41 43h.01"/>
+<path stroke="#cc977c" stroke-width="1.05" d="M48 43h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M56 43h.01M64 78h.01M65 78h.01"/>
+<path stroke="#776a64" stroke-width="1.05" d="M68 43h.01"/>
+<path stroke="#7b7b7b" stroke-width="1.05" d="M16 44h.01"/>
+<path stroke="#b6a9a9" stroke-width="1.05" d="M33 44h.01M35 44h.01"/>
+<path stroke="#605352" stroke-width="1.05" d="M41 44h.01"/>
+<path stroke="#604232" stroke-width="1.05" d="M44 44h.01"/>
+<path stroke="#b28268" stroke-width="1.05" d="M51 44h.01"/>
+<path stroke="#85604d" stroke-width="1.05" d="M53 44h.01"/>
+<path stroke="#7b6f69" stroke-width="1.05" d="M64 44h.01"/>
+<path stroke="#968f92" stroke-width="1.05" d="M70 44h.01"/>
+<path stroke="#3b3a40" stroke-width="1.05" d="M77 44h.01"/>
+<path stroke="#808080" stroke-width="1.05" d="M14 45h.01"/>
+<path stroke="#807f84" stroke-width="1.05" d="M20 45h.01"/>
+<path stroke="#b1a5a4" stroke-width="1.05" d="M26 45h.01"/>
+<path stroke="#524d44" stroke-width="1.05" d="M37 45h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M60 45h.01M53 47h.01M72 59h.01M62 81h.01"/>
+<path stroke="#493e32" stroke-width="1.05" d="M61 45h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M84 45h.01M85 47h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M31 46h.01M30 47h.01M32 48h.01M39 71h.01"/>
+<path stroke="#524132" stroke-width="1.05" d="M59 46h.01M71 52h.01"/>
+<path stroke="#4e3d28" stroke-width="1.05" d="M65 46h.01"/>
+<path stroke="#6d6c72" stroke-width="1.05" d="M86 46h.01"/>
+<path stroke="#898989" stroke-width="1.05" d="M16 47h.01"/>
+<path stroke="#8d8d8d" stroke-width="1.05" d="M21 47h.01"/>
+<path stroke="#5c3d2d" stroke-width="1.05" d="M29 47h.01"/>
+<path stroke="#523a2d" stroke-width="1.05" d="M34 47h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M36 47h.01M68 50h.01"/>
+<path stroke="#322620" stroke-width="1.05" d="M55 47h.01"/>
+<path stroke="#453b24" stroke-width="1.05" d="M61 47h.01M63 47h.01"/>
+<path stroke="#373229" stroke-width="1.05" d="M37 48h.01M52 88h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M39 48h.01"/>
+<path stroke="#32271b" stroke-width="1.05" d="M41 48h.01"/>
+<path stroke="#5b4f49" stroke-width="1.05" d="M46 48h.01M52 51h.01M27 66h.01M36 77h.01"/>
+<path stroke="#7b6e6d" stroke-width="1.05" d="M49 48h.01"/>
+<path stroke="#60544d" stroke-width="1.05" d="M52 48h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M53 48h.01M71 48h.01M53 49h.01M43 52h.01M62 52h.01"/>
+<path stroke="#373324" stroke-width="1.05" d="M61 48h.01"/>
+<path stroke="#37341f" stroke-width="1.05" d="M62 48h.01"/>
+<path stroke="#322e20" stroke-width="1.05" d="M38 49h.01"/>
+<path stroke="#322d24" stroke-width="1.05" d="M40 49h.01M62 83h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M68 49h.01M69 49h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M74 49h.01M74 50h.01M84 53h.01M23 56h.01M17 61h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M60 50h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M78 50h.01M17 52h.01"/>
+<path stroke="#89888d" stroke-width="1.05" d="M13 51h.01"/>
+<path stroke="#49372d" stroke-width="1.05" d="M26 51h.01M50 67h.01"/>
+<path stroke="#a07464" stroke-width="1.05" d="M49 51h.01"/>
+<path stroke="#573f32" stroke-width="1.05" d="M51 51h.01"/>
+<path stroke="#493924" stroke-width="1.05" d="M53 51h.01"/>
+<path stroke="#372c20" stroke-width="1.05" d="M55 51h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M22 52h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M42 52h.01"/>
+<path stroke="#372420" stroke-width="1.05" d="M56 52h.01M59 72h.01"/>
+<path stroke="#37251b" stroke-width="1.05" d="M58 52h.01"/>
+<path stroke="#573928" stroke-width="1.05" d="M66 52h.01M64 56h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M85 52h.01"/>
+<path stroke="#935c3f" stroke-width="1.05" d="M29 53h.01"/>
+<path stroke="#3b2920" stroke-width="1.05" d="M37 53h.01"/>
+<path stroke="#4e3b32" stroke-width="1.05" d="M45 53h.01M60 71h.01M62 72h.01"/>
+<path stroke="#493124" stroke-width="1.05" d="M37 54h.01M41 55h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M53 54h.01M55 68h.01M59 81h.01"/>
+<path stroke="#69574d" stroke-width="1.05" d="M72 54h.01M29 72h.01M55 84h.01"/>
+<path stroke="#848484" stroke-width="1.05" d="M85 54h.01"/>
+<path stroke="#6e4231" stroke-width="1.05" d="M29 55h.01"/>
+<path stroke="#a56848" stroke-width="1.05" d="M33 55h.01"/>
+<path stroke="#653f32" stroke-width="1.05" d="M29 56h.01"/>
+<path stroke="#89593f" stroke-width="1.05" d="M42 56h.01"/>
+<path stroke="#492b1b" stroke-width="1.05" d="M45 56h.01"/>
+<path stroke="#603a32" stroke-width="1.05" d="M56 56h.01"/>
+<path stroke="#492a1f" stroke-width="1.05" d="M58 56h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M63 56h.01"/>
+<path stroke="#6e5b52" stroke-width="1.05" d="M72 56h.01M31 70h.01"/>
+<path stroke="#85543a" stroke-width="1.05" d="M36 57h.01M39 57h.01"/>
+<path stroke="#57382d" stroke-width="1.05" d="M63 57h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M68 57h.01M36 69h.01M35 73h.01M55 76h.01M60 76h.01"/>
+<path stroke="#b28f76" stroke-width="1.05" d="M29 58h.01M71 60h.01"/>
+<path stroke="#a08076" stroke-width="1.05" d="M31 58h.01"/>
+<path stroke="#806251" stroke-width="1.05" d="M36 58h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M38 58h.01"/>
+<path stroke="#7b5c52" stroke-width="1.05" d="M41 58h.01M58 73h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M66 58h.01M57 61h.01M36 86h.01"/>
+<path stroke="#ae7d63" stroke-width="1.05" d="M44 59h.01"/>
+<path stroke="#9c715a" stroke-width="1.05" d="M56 59h.01"/>
+<path stroke="#d09c81" stroke-width="1.05" d="M60 59h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M29 60h.01M35 85h.01"/>
+<path stroke="#d5a78f" stroke-width="1.05" d="M55 60h.01M32 92h.01"/>
+<path stroke="#d5a185" stroke-width="1.05" d="M61 60h.01"/>
+<path stroke="#a97863" stroke-width="1.05" d="M40 61h.01"/>
+<path stroke="#e2ae98" stroke-width="1.05" d="M43 61h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M59 61h.01"/>
+<path stroke="#e2ad9c" stroke-width="1.05" d="M51 62h.01"/>
+<path stroke="#bb9276" stroke-width="1.05" d="M69 62h.01M67 63h.01M67 64h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M33 63h.01M36 68h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M36 63h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M55 63h.01M58 91h.01M44 93h.01M56 95h.01M46 97h.01M44 98h.01M58 98h.01"/>
+<path stroke="#9b7e68" stroke-width="1.05" d="M71 63h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M30 64h.01M32 64h.01M31 65h.01"/>
+<path stroke="#b7866d" stroke-width="1.05" d="M51 64h.01M33 66h.01"/>
+<path stroke="#855948" stroke-width="1.05" d="M53 64h.01"/>
+<path stroke="#734736" stroke-width="1.05" d="M55 64h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M41 65h.01"/>
+<path stroke="#cca393" stroke-width="1.05" d="M42 65h.01"/>
+<path stroke="#8e6956" stroke-width="1.05" d="M52 65h.01M56 81h.01"/>
+<path stroke="#b2896d" stroke-width="1.05" d="M66 65h.01"/>
+<path stroke="#725444" stroke-width="1.05" d="M47 66h.01"/>
+<path stroke="#775144" stroke-width="1.05" d="M51 66h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M68 66h.01M63 91h.01M60 93h.01M61 93h.01M43 96h.01"/>
+<path stroke="#ae887b" stroke-width="1.05" d="M44 67h.01"/>
+<path stroke="#5b423b" stroke-width="1.05" d="M46 67h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M53 67h.01"/>
+<path stroke="#a07d5f" stroke-width="1.05" d="M68 67h.01"/>
+<path stroke="#5b5044" stroke-width="1.05" d="M27 68h.01"/>
+<path stroke="#b69889" stroke-width="1.05" d="M37 69h.01"/>
+<path stroke="#b6978d" stroke-width="1.05" d="M43 69h.01"/>
+<path stroke="#493632" stroke-width="1.05" d="M50 69h.01M62 71h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M56 69h.01"/>
+<path stroke="#725a4d" stroke-width="1.05" d="M56 70h.01M59 70h.01M33 73h.01"/>
+<path stroke="#6e5548" stroke-width="1.05" d="M57 70h.01"/>
+<path stroke="#726056" stroke-width="1.05" d="M29 71h.01"/>
+<path stroke="#805b4d" stroke-width="1.05" d="M56 71h.01"/>
+<path stroke="#9b785f" stroke-width="1.05" d="M65 71h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M70 71h.01"/>
+<path stroke="#855e56" stroke-width="1.05" d="M45 72h.01"/>
+<path stroke="#6e4e44" stroke-width="1.05" d="M55 72h.01"/>
+<path stroke="#926e5a" stroke-width="1.05" d="M65 72h.01"/>
+<path stroke="#8e705a" stroke-width="1.05" d="M66 72h.01"/>
+<path stroke="#574b3f" stroke-width="1.05" d="M29 73h.01M31 77h.01"/>
+<path stroke="#977672" stroke-width="1.05" d="M43 73h.01"/>
+<path stroke="#9b756d" stroke-width="1.05" d="M48 73h.01"/>
+<path stroke="#c89d92" stroke-width="1.05" d="M45 74h.01"/>
+<path stroke="#d9afa9" stroke-width="1.05" d="M48 74h.01"/>
+<path stroke="#bf938d" stroke-width="1.05" d="M49 74h.01"/>
+<path stroke="#b28484" stroke-width="1.05" d="M50 74h.01"/>
+<path stroke="#a07f7b" stroke-width="1.05" d="M55 74h.01"/>
+<path stroke="#7b6451" stroke-width="1.05" d="M66 74h.01"/>
+<path stroke="#cc9d89" stroke-width="1.05" d="M41 75h.01"/>
+<path stroke="#d5a597" stroke-width="1.05" d="M45 75h.01"/>
+<path stroke="#775f4d" stroke-width="1.05" d="M65 76h.01"/>
+<path stroke="#896551" stroke-width="1.05" d="M57 77h.01"/>
+<path stroke="#645344" stroke-width="1.05" d="M65 77h.01"/>
+<path stroke="#443f36" stroke-width="1.05" d="M34 78h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M42 78h.01"/>
+<path stroke="#926f56" stroke-width="1.05" d="M57 78h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M33 79h.01M56 84h.01M49 85h.01"/>
+<path stroke="#8e7568" stroke-width="1.05" d="M41 79h.01M43 82h.01"/>
+<path stroke="#9b7764" stroke-width="1.05" d="M43 79h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M63 79h.01"/>
+<path stroke="#89664d" stroke-width="1.05" d="M53 80h.01M54 80h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M33 81h.01"/>
+<path stroke="#725952" stroke-width="1.05" d="M35 82h.01"/>
+<path stroke="#897068" stroke-width="1.05" d="M48 83h.01"/>
+<path stroke="#896a5f" stroke-width="1.05" d="M52 83h.01"/>
+<path stroke="#977964" stroke-width="1.05" d="M67 85h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M62 86h.01M66 86h.01M66 87h.01M66 89h.01"/>
+<path stroke="#bf977b" stroke-width="1.05" d="M36 87h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M63 87h.01M65 89h.01M41 90h.01M63 94h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M35 88h.01M37 90h.01"/>
+<path stroke="#c8a085" stroke-width="1.05" d="M37 89h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M42 89h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M62 89h.01M43 94h.01M44 95h.01M57 95h.01M44 97h.01M58 97h.01M53 98h.01"/>
+<path stroke="#9b795a" stroke-width="1.05" d="M57 90h.01M60 97h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M57 91h.01M55 93h.01M56 93h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M36 92h.01"/>
+<path stroke="#976d51" stroke-width="1.05" d="M47 94h.01"/>
+<path stroke="#c3947b" stroke-width="1.05" d="M36 95h.01"/>
+<path stroke="#bf9072" stroke-width="1.05" d="M40 98h.01"/>
+</g>
+<g class="dots" style="animation-delay:70ms">
+<path stroke="#696969" stroke-width="1.05" d="M51 5h.01M54 5h.01M81 34h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M50 6h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M61 6h.01M55 7h.01M25 30h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M34 7h.01M39 10h.01M45 11h.01M65 11h.01M33 12h.01M43 14h.01"/>
+<path stroke="#766f72" stroke-width="1.05" d="M37 7h.01M62 10h.01M63 10h.01M61 11h.01"/>
+<path stroke="#696360" stroke-width="1.05" d="M44 7h.01M24 45h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M46 7h.01M44 8h.01M33 10h.01"/>
+<path stroke="#727272" stroke-width="1.05" d="M50 7h.01M53 7h.01M27 16h.01M15 45h.01M11 52h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M58 7h.01M59 9h.01M57 16h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M38 8h.01M59 8h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M52 8h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M54 8h.01"/>
+<path stroke="#807a76" stroke-width="1.05" d="M38 9h.01"/>
+<path stroke="#726c69" stroke-width="1.05" d="M49 9h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M53 9h.01"/>
+<path stroke="#645d60" stroke-width="1.05" d="M58 9h.01M22 19h.01M29 21h.01"/>
+<path stroke="#898284" stroke-width="1.05" d="M35 10h.01M27 22h.01"/>
+<path stroke="#847e7b" stroke-width="1.05" d="M36 10h.01"/>
+<path stroke="#76706d" stroke-width="1.05" d="M46 10h.01M51 23h.01M72 45h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M55 10h.01M39 11h.01M61 15h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M59 10h.01M50 12h.01M32 13h.01M66 13h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M29 11h.01M29 24h.01M24 27h.01M39 82h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M40 11h.01M67 18h.01M20 25h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M39 12h.01M64 24h.01M78 40h.01M77 49h.01M74 58h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M48 12h.01M34 19h.01M70 28h.01M60 43h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M49 12h.01M48 16h.01M69 19h.01M52 24h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M41 13h.01M40 14h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M28 14h.01M30 15h.01M70 17h.01M22 26h.01M33 27h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M50 14h.01M34 15h.01M26 19h.01M39 84h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M26 15h.01M16 40h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M49 15h.01M45 20h.01M44 25h.01M48 27h.01M27 28h.01M68 29h.01M64 80h.01M38 85h.01M55 89h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M50 15h.01M34 21h.01M74 23h.01M23 36h.01M24 41h.01M63 81h.01M50 89h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M38 16h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M52 16h.01M60 16h.01M67 23h.01M61 24h.01M81 38h.01M79 39h.01M80 39h.01M15 54h.01M16 54h.01M81 54h.01"/>
+<path stroke="#7b7572" stroke-width="1.05" d="M54 16h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M61 16h.01M57 21h.01M19 48h.01M76 51h.01M74 54h.01M81 58h.01M14 62h.01M77 64h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M65 16h.01M57 22h.01M71 25h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M23 17h.01M11 49h.01M78 51h.01M79 64h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M39 17h.01M62 17h.01M67 17h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M44 17h.01M48 20h.01M51 25h.01M58 25h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M52 17h.01M67 21h.01M14 42h.01M15 42h.01M77 51h.01M74 52h.01M84 54h.01M12 55h.01M18 56h.01M23 57h.01M77 57h.01M15 61h.01M20 67h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M63 17h.01M54 18h.01M74 20h.01M65 21h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M26 18h.01M39 22h.01M20 40h.01"/>
+<path stroke="#928c89" stroke-width="1.05" d="M29 18h.01"/>
+<path stroke="#605860" stroke-width="1.05" d="M50 18h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M60 18h.01M65 18h.01M23 50h.01"/>
+<path stroke="#574a49" stroke-width="1.05" d="M27 19h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M64 19h.01M18 43h.01M85 48h.01M76 49h.01M85 51h.01M23 54h.01M85 56h.01M17 62h.01M18 64h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M65 19h.01M78 37h.01M22 55h.01M84 59h.01M19 66h.01"/>
+<path stroke="#695d56" stroke-width="1.05" d="M26 20h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M41 20h.01M46 20h.01M35 22h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M58 20h.01M32 25h.01M77 30h.01M18 33h.01M19 35h.01M17 38h.01M76 63h.01M25 64h.01M76 64h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M62 20h.01M55 21h.01M16 56h.01M81 56h.01M75 58h.01M73 59h.01M73 61h.01M74 62h.01M25 65h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M55 22h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M34 23h.01M29 26h.01M50 26h.01M57 29h.01M61 29h.01M53 88h.01M52 89h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M70 23h.01M69 26h.01M22 35h.01M58 86h.01M57 87h.01"/>
+<path stroke="#6e5a56" stroke-width="1.05" d="M37 24h.01M47 50h.01"/>
+<path stroke="#645756" stroke-width="1.05" d="M39 24h.01"/>
+<path stroke="#694a3f" stroke-width="1.05" d="M36 25h.01"/>
+<path stroke="#49372d" stroke-width="1.05" d="M47 25h.01M51 69h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M53 25h.01"/>
+<path stroke="#20191b" stroke-width="1.05" d="M32 26h.01"/>
+<path stroke="#57565b" stroke-width="1.05" d="M80 26h.01M82 44h.01M16 50h.01"/>
+<path stroke="#a57f71" stroke-width="1.05" d="M37 27h.01M66 33h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M49 27h.01M49 28h.01M49 90h.01"/>
+<path stroke="#4e3b32" stroke-width="1.05" d="M52 27h.01M59 71h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M66 28h.01M25 41h.01"/>
+<path stroke="#493c3b" stroke-width="1.05" d="M28 29h.01M41 83h.01"/>
+<path stroke="#574440" stroke-width="1.05" d="M29 29h.01"/>
+<path stroke="#251e1b" stroke-width="1.05" d="M56 29h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M59 29h.01M50 68h.01"/>
+<path stroke="#3b2f29" stroke-width="1.05" d="M60 29h.01M75 32h.01"/>
+<path stroke="#7b7a80" stroke-width="1.05" d="M80 29h.01M79 43h.01"/>
+<path stroke="#a07a6d" stroke-width="1.05" d="M32 30h.01"/>
+<path stroke="#695049" stroke-width="1.05" d="M41 30h.01"/>
+<path stroke="#373229" stroke-width="1.05" d="M75 30h.01M52 87h.01"/>
+<path stroke="#5b4844" stroke-width="1.05" d="M27 31h.01M49 86h.01"/>
+<path stroke="#a98571" stroke-width="1.05" d="M31 31h.01M32 59h.01M57 75h.01"/>
+<path stroke="#806156" stroke-width="1.05" d="M33 31h.01M49 70h.01"/>
+<path stroke="#bf9584" stroke-width="1.05" d="M35 31h.01M42 34h.01M42 35h.01"/>
+<path stroke="#a57968" stroke-width="1.05" d="M40 31h.01M41 31h.01"/>
+<path stroke="#896551" stroke-width="1.05" d="M61 31h.01M47 65h.01"/>
+<path stroke="#60473f" stroke-width="1.05" d="M68 31h.01"/>
+<path stroke="#322d24" stroke-width="1.05" d="M75 31h.01M24 33h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M27 32h.01M72 39h.01M72 40h.01M52 67h.01M54 68h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M30 32h.01M29 34h.01M39 65h.01M37 88h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M36 32h.01"/>
+<path stroke="#a97e6d" stroke-width="1.05" d="M40 32h.01M60 32h.01M62 32h.01M59 75h.01"/>
+<path stroke="#b28872" stroke-width="1.05" d="M43 32h.01"/>
+<path stroke="#a0755f" stroke-width="1.05" d="M50 32h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M69 32h.01M69 70h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M74 32h.01M41 49h.01"/>
+<path stroke="#767676" stroke-width="1.05" d="M16 33h.01M16 34h.01M13 49h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M29 33h.01M45 43h.01"/>
+<path stroke="#b2816d" stroke-width="1.05" d="M33 33h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M35 33h.01M40 33h.01M62 33h.01"/>
+<path stroke="#bb907f" stroke-width="1.05" d="M44 33h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M46 33h.01M51 33h.01M38 89h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M65 33h.01"/>
+<path stroke="#855f51" stroke-width="1.05" d="M31 34h.01"/>
+<path stroke="#c89885" stroke-width="1.05" d="M33 34h.01M53 58h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M40 34h.01M58 40h.01M60 40h.01"/>
+<path stroke="#ad887b" stroke-width="1.05" d="M65 34h.01M66 37h.01M56 67h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M28 35h.01M62 90h.01M59 94h.01M42 96h.01"/>
+<path stroke="#d0a18e" stroke-width="1.05" d="M34 35h.01M55 40h.01M50 52h.01M43 66h.01"/>
+<path stroke="#d9b0a1" stroke-width="1.05" d="M40 35h.01"/>
+<path stroke="#d5ac9c" stroke-width="1.05" d="M45 35h.01"/>
+<path stroke="#cc9c8e" stroke-width="1.05" d="M48 35h.01M56 38h.01"/>
+<path stroke="#bb897b" stroke-width="1.05" d="M54 35h.01M56 35h.01"/>
+<path stroke="#e6bdb3" stroke-width="1.05" d="M40 36h.01"/>
+<path stroke="#d9b6aa" stroke-width="1.05" d="M43 36h.01"/>
+<path stroke="#d9b0a5" stroke-width="1.05" d="M45 36h.01"/>
+<path stroke="#bf8e7f" stroke-width="1.05" d="M52 36h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M59 36h.01"/>
+<path stroke="#ebd6ca" stroke-width="1.05" d="M41 37h.01"/>
+<path stroke="#e2c6bc" stroke-width="1.05" d="M42 37h.01"/>
+<path stroke="#e6c4b8" stroke-width="1.05" d="M44 37h.01"/>
+<path stroke="#c39284" stroke-width="1.05" d="M58 37h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M69 37h.01M26 41h.01M55 42h.01M40 77h.01"/>
+<path stroke="#848389" stroke-width="1.05" d="M82 37h.01"/>
+<path stroke="#e6b8aa" stroke-width="1.05" d="M36 38h.01"/>
+<path stroke="#e6beaf" stroke-width="1.05" d="M44 38h.01M41 39h.01"/>
+<path stroke="#ba9689" stroke-width="1.05" d="M65 38h.01M64 40h.01"/>
+<path stroke="#b28d7f" stroke-width="1.05" d="M67 38h.01M58 41h.01"/>
+<path stroke="#cc9c89" stroke-width="1.05" d="M31 39h.01"/>
+<path stroke="#e6b8a6" stroke-width="1.05" d="M36 39h.01M41 40h.01M50 55h.01"/>
+<path stroke="#eabcaf" stroke-width="1.05" d="M44 39h.01M50 59h.01M50 60h.01"/>
+<path stroke="#e1ae98" stroke-width="1.05" d="M51 39h.01"/>
+<path stroke="#c89789" stroke-width="1.05" d="M57 39h.01"/>
+<path stroke="#d0a797" stroke-width="1.05" d="M64 39h.01M43 74h.01"/>
+<path stroke="#cca99c" stroke-width="1.05" d="M65 39h.01"/>
+<path stroke="#ba9c92" stroke-width="1.05" d="M67 39h.01"/>
+<path stroke="#69686d" stroke-width="1.05" d="M82 39h.01"/>
+<path stroke="#e6b2a1" stroke-width="1.05" d="M48 40h.01M51 59h.01"/>
+<path stroke="#c89e8e" stroke-width="1.05" d="M59 40h.01M58 65h.01"/>
+<path stroke="#b69184" stroke-width="1.05" d="M63 40h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M83 40h.01M76 43h.01M75 46h.01"/>
+<path stroke="#d5b2a5" stroke-width="1.05" d="M32 41h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M45 41h.01M64 61h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M23 42h.01M75 61h.01M75 63h.01"/>
+<path stroke="#c89f89" stroke-width="1.05" d="M28 42h.01"/>
+<path stroke="#a4857b" stroke-width="1.05" d="M36 42h.01"/>
+<path stroke="#a08171" stroke-width="1.05" d="M40 42h.01"/>
+<path stroke="#d5a08a" stroke-width="1.05" d="M51 42h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M52 42h.01M34 87h.01M34 88h.01M34 93h.01"/>
+<path stroke="#64514d" stroke-width="1.05" d="M60 42h.01"/>
+<path stroke="#a98b7b" stroke-width="1.05" d="M70 42h.01"/>
+<path stroke="#121212" stroke-width="1.05" d="M73 42h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M75 42h.01M80 44h.01"/>
+<path stroke="#37363b" stroke-width="1.05" d="M78 42h.01"/>
+<path stroke="#695c5b" stroke-width="1.05" d="M62 43h.01"/>
+<path stroke="#3b3a40" stroke-width="1.05" d="M78 43h.01M80 46h.01M82 46h.01"/>
+<path stroke="#727176" stroke-width="1.05" d="M83 43h.01"/>
+<path stroke="#ba9e89" stroke-width="1.05" d="M28 44h.01"/>
+<path stroke="#a89c9b" stroke-width="1.05" d="M38 44h.01"/>
+<path stroke="#60483b" stroke-width="1.05" d="M54 44h.01"/>
+<path stroke="#c3b7b6" stroke-width="1.05" d="M58 44h.01M47 46h.01"/>
+<path stroke="#ada09f" stroke-width="1.05" d="M60 44h.01"/>
+<path stroke="#776969" stroke-width="1.05" d="M67 44h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M78 44h.01M84 51h.01"/>
+<path stroke="#807f84" stroke-width="1.05" d="M79 44h.01"/>
+<path stroke="#645852" stroke-width="1.05" d="M38 45h.01"/>
+<path stroke="#726564" stroke-width="1.05" d="M39 45h.01"/>
+<path stroke="#c3b1ad" stroke-width="1.05" d="M53 45h.01"/>
+<path stroke="#9f9292" stroke-width="1.05" d="M56 45h.01"/>
+<path stroke="#494028" stroke-width="1.05" d="M66 45h.01"/>
+<path stroke="#524d44" stroke-width="1.05" d="M71 45h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M41 46h.01M36 49h.01M45 50h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M58 46h.01M71 68h.01"/>
+<path stroke="#574632" stroke-width="1.05" d="M61 46h.01"/>
+<path stroke="#453b24" stroke-width="1.05" d="M66 46h.01M67 47h.01M67 48h.01"/>
+<path stroke="#525157" stroke-width="1.05" d="M85 46h.01"/>
+<path stroke="#7b6f69" stroke-width="1.05" d="M25 47h.01"/>
+<path stroke="#322620" stroke-width="1.05" d="M40 47h.01M56 51h.01"/>
+<path stroke="#403529" stroke-width="1.05" d="M57 47h.01"/>
+<path stroke="#776a64" stroke-width="1.05" d="M73 47h.01"/>
+<path stroke="#72665f" stroke-width="1.05" d="M25 48h.01"/>
+<path stroke="#734831" stroke-width="1.05" d="M27 48h.01M30 50h.01"/>
+<path stroke="#573928" stroke-width="1.05" d="M29 48h.01M62 56h.01"/>
+<path stroke="#452b24" stroke-width="1.05" d="M30 48h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M31 48h.01M54 49h.01M41 53h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M33 48h.01M58 72h.01"/>
+<path stroke="#45392d" stroke-width="1.05" d="M36 48h.01"/>
+<path stroke="#373324" stroke-width="1.05" d="M59 48h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M64 48h.01M65 48h.01M59 50h.01M64 50h.01"/>
+<path stroke="#6d6c72" stroke-width="1.05" d="M78 48h.01M18 52h.01"/>
+<path stroke="#605f64" stroke-width="1.05" d="M16 49h.01"/>
+<path stroke="#929196" stroke-width="1.05" d="M17 49h.01"/>
+<path stroke="#493124" stroke-width="1.05" d="M26 49h.01"/>
+<path stroke="#322e20" stroke-width="1.05" d="M39 49h.01M42 50h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M52 49h.01M30 75h.01M62 79h.01"/>
+<path stroke="#453a29" stroke-width="1.05" d="M59 49h.01"/>
+<path stroke="#45341f" stroke-width="1.05" d="M53 50h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M58 51h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M59 51h.01"/>
+<path stroke="#604936" stroke-width="1.05" d="M71 51h.01"/>
+<path stroke="#4e3c2d" stroke-width="1.05" d="M45 52h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M47 52h.01M67 54h.01"/>
+<path stroke="#5c3d2d" stroke-width="1.05" d="M68 52h.01"/>
+<path stroke="#a56848" stroke-width="1.05" d="M31 53h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M61 53h.01"/>
+<path stroke="#523329" stroke-width="1.05" d="M64 53h.01M38 55h.01"/>
+<path stroke="#77523f" stroke-width="1.05" d="M70 53h.01"/>
+<path stroke="#6e4936" stroke-width="1.05" d="M44 54h.01"/>
+<path stroke="#653f32" stroke-width="1.05" d="M68 54h.01"/>
+<path stroke="#804f3a" stroke-width="1.05" d="M35 55h.01"/>
+<path stroke="#523424" stroke-width="1.05" d="M61 55h.01M62 55h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M82 55h.01M16 58h.01M23 63h.01M75 66h.01"/>
+<path stroke="#6e4231" stroke-width="1.05" d="M40 56h.01"/>
+<path stroke="#855948" stroke-width="1.05" d="M43 56h.01"/>
+<path stroke="#efc8b9" stroke-width="1.05" d="M48 56h.01"/>
+<path stroke="#d9a493" stroke-width="1.05" d="M51 56h.01"/>
+<path stroke="#b28f76" stroke-width="1.05" d="M71 56h.01"/>
+<path stroke="#8e5d44" stroke-width="1.05" d="M37 57h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M47 57h.01"/>
+<path stroke="#77574d" stroke-width="1.05" d="M34 58h.01"/>
+<path stroke="#d5a185" stroke-width="1.05" d="M45 58h.01"/>
+<path stroke="#7c5744" stroke-width="1.05" d="M57 58h.01M49 66h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M29 59h.01M61 66h.01"/>
+<path stroke="#ddaf9d" stroke-width="1.05" d="M52 59h.01M52 60h.01"/>
+<path stroke="#d19c80" stroke-width="1.05" d="M62 59h.01"/>
+<path stroke="#c89980" stroke-width="1.05" d="M63 59h.01M62 62h.01M36 67h.01"/>
+<path stroke="#bf9680" stroke-width="1.05" d="M68 59h.01M67 62h.01M60 65h.01M32 85h.01"/>
+<path stroke="#cca38e" stroke-width="1.05" d="M27 60h.01M31 86h.01"/>
+<path stroke="#9c715a" stroke-width="1.05" d="M40 60h.01M44 79h.01"/>
+<path stroke="#bb8b72" stroke-width="1.05" d="M58 60h.01"/>
+<path stroke="#d9a58a" stroke-width="1.05" d="M62 60h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M68 60h.01"/>
+<path stroke="#5b4f49" stroke-width="1.05" d="M26 61h.01"/>
+<path stroke="#cca48a" stroke-width="1.05" d="M28 61h.01M36 88h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M35 61h.01M33 62h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M36 61h.01M34 63h.01M42 76h.01"/>
+<path stroke="#d9aa98" stroke-width="1.05" d="M53 61h.01M43 67h.01"/>
+<path stroke="#d4a693" stroke-width="1.05" d="M54 61h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M80 61h.01M81 61h.01"/>
+<path stroke="#403332" stroke-width="1.05" d="M26 62h.01"/>
+<path stroke="#e2ae98" stroke-width="1.05" d="M43 62h.01"/>
+<path stroke="#eab7a2" stroke-width="1.05" d="M45 62h.01"/>
+<path stroke="#cc9d89" stroke-width="1.05" d="M65 62h.01"/>
+<path stroke="#ba9880" stroke-width="1.05" d="M28 64h.01"/>
+<path stroke="#a57a63" stroke-width="1.05" d="M46 64h.01M43 93h.01"/>
+<path stroke="#926851" stroke-width="1.05" d="M56 64h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M64 64h.01"/>
+<path stroke="#ad8b6d" stroke-width="1.05" d="M70 64h.01"/>
+<path stroke="#20211b" stroke-width="1.05" d="M72 64h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M19 65h.01"/>
+<path stroke="#242520" stroke-width="1.05" d="M26 65h.01"/>
+<path stroke="#ad907b" stroke-width="1.05" d="M28 65h.01"/>
+<path stroke="#b28268" stroke-width="1.05" d="M35 65h.01"/>
+<path stroke="#b7866d" stroke-width="1.05" d="M64 65h.01"/>
+<path stroke="#b2896d" stroke-width="1.05" d="M67 65h.01"/>
+<path stroke="#ad8a71" stroke-width="1.05" d="M70 65h.01M35 84h.01"/>
+<path stroke="#977f6d" stroke-width="1.05" d="M28 66h.01"/>
+<path stroke="#805c48" stroke-width="1.05" d="M50 66h.01M56 79h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M53 66h.01M38 76h.01"/>
+<path stroke="#977868" stroke-width="1.05" d="M54 66h.01M55 82h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M67 66h.01M45 97h.01"/>
+<path stroke="#573f32" stroke-width="1.05" d="M49 67h.01"/>
+<path stroke="#897164" stroke-width="1.05" d="M55 67h.01M38 70h.01"/>
+<path stroke="#806856" stroke-width="1.05" d="M70 67h.01"/>
+<path stroke="#d4ad98" stroke-width="1.05" d="M40 68h.01"/>
+<path stroke="#493632" stroke-width="1.05" d="M47 68h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M53 68h.01M61 79h.01M50 87h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M32 69h.01M68 69h.01"/>
+<path stroke="#9b7764" stroke-width="1.05" d="M33 69h.01M58 77h.01M35 83h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M34 69h.01M40 91h.01M42 91h.01M64 91h.01"/>
+<path stroke="#c8a497" stroke-width="1.05" d="M42 69h.01"/>
+<path stroke="#8e7568" stroke-width="1.05" d="M44 69h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M60 69h.01"/>
+<path stroke="#ad8e84" stroke-width="1.05" d="M42 70h.01"/>
+<path stroke="#8e685b" stroke-width="1.05" d="M48 70h.01M51 70h.01"/>
+<path stroke="#725348" stroke-width="1.05" d="M53 70h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M54 70h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M62 70h.01M70 70h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M32 71h.01M55 85h.01"/>
+<path stroke="#654b44" stroke-width="1.05" d="M41 71h.01"/>
+<path stroke="#926d5f" stroke-width="1.05" d="M44 71h.01M45 71h.01"/>
+<path stroke="#9c6f64" stroke-width="1.05" d="M50 71h.01"/>
+<path stroke="#6e5548" stroke-width="1.05" d="M36 72h.01"/>
+<path stroke="#a07971" stroke-width="1.05" d="M46 73h.01"/>
+<path stroke="#a57e76" stroke-width="1.05" d="M47 73h.01"/>
+<path stroke="#8e6d68" stroke-width="1.05" d="M55 73h.01"/>
+<path stroke="#85645f" stroke-width="1.05" d="M57 73h.01"/>
+<path stroke="#d5aba0" stroke-width="1.05" d="M44 74h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M62 74h.01M65 80h.01"/>
+<path stroke="#896c56" stroke-width="1.05" d="M64 74h.01"/>
+<path stroke="#654c3f" stroke-width="1.05" d="M62 75h.01"/>
+<path stroke="#4e4236" stroke-width="1.05" d="M69 75h.01"/>
+<path stroke="#ae8271" stroke-width="1.05" d="M53 76h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M58 76h.01"/>
+<path stroke="#775f4d" stroke-width="1.05" d="M64 76h.01"/>
+<path stroke="#573e36" stroke-width="1.05" d="M48 78h.01"/>
+<path stroke="#60544d" stroke-width="1.05" d="M36 79h.01"/>
+<path stroke="#9b7f63" stroke-width="1.05" d="M67 79h.01"/>
+<path stroke="#bb9880" stroke-width="1.05" d="M32 80h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M36 80h.01M36 83h.01"/>
+<path stroke="#5b4e4d" stroke-width="1.05" d="M39 81h.01M45 87h.01"/>
+<path stroke="#726056" stroke-width="1.05" d="M41 81h.01"/>
+<path stroke="#7b695f" stroke-width="1.05" d="M42 82h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M50 82h.01M53 83h.01"/>
+<path stroke="#8e6f5f" stroke-width="1.05" d="M54 82h.01"/>
+<path stroke="#856656" stroke-width="1.05" d="M56 82h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M55 83h.01M37 85h.01"/>
+<path stroke="#c39b80" stroke-width="1.05" d="M34 84h.01M39 92h.01"/>
+<path stroke="#9b7c71" stroke-width="1.05" d="M46 84h.01"/>
+<path stroke="#846b64" stroke-width="1.05" d="M46 85h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M65 85h.01"/>
+<path stroke="#c8a085" stroke-width="1.05" d="M33 87h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M35 87h.01M33 90h.01"/>
+<path stroke="#a07b68" stroke-width="1.05" d="M38 87h.01"/>
+<path stroke="#926f56" stroke-width="1.05" d="M59 88h.01"/>
+<path stroke="#977964" stroke-width="1.05" d="M67 88h.01"/>
+<path stroke="#32332d" stroke-width="1.05" d="M45 89h.01"/>
+<path stroke="#69523f" stroke-width="1.05" d="M57 89h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M42 90h.01M65 92h.01M64 93h.01"/>
+<path stroke="#d5a78f" stroke-width="1.05" d="M32 91h.01"/>
+<path stroke="#976d51" stroke-width="1.05" d="M49 92h.01M54 92h.01"/>
+<path stroke="#92694d" stroke-width="1.05" d="M50 92h.01M50 93h.01M50 95h.01"/>
+<path stroke="#bb9276" stroke-width="1.05" d="M40 93h.01M36 96h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M46 93h.01M45 95h.01M53 96h.01M46 99h.01M48 99h.01M53 99h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M49 93h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M58 93h.01M56 97h.01M57 98h.01"/>
+<path stroke="#bb9372" stroke-width="1.05" d="M41 96h.01M41 97h.01"/>
+<path stroke="#a07756" stroke-width="1.05" d="M51 97h.01"/>
+</g>
+<g class="dots" style="animation-delay:140ms">
+<path stroke="#696264" stroke-width="1.05" d="M47 4h.01M60 7h.01M56 8h.01M42 10h.01M22 21h.01"/>
+<path stroke="#645e5b" stroke-width="1.05" d="M49 5h.01M42 6h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M37 6h.01M41 25h.01"/>
+<path stroke="#696969" stroke-width="1.05" d="M52 6h.01M35 8h.01M79 28h.01M11 50h.01M11 53h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M43 7h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M52 7h.01"/>
+<path stroke="#766f72" stroke-width="1.05" d="M54 7h.01"/>
+<path stroke="#7b7572" stroke-width="1.05" d="M48 8h.01"/>
+<path stroke="#8d8689" stroke-width="1.05" d="M49 8h.01"/>
+<path stroke="#848484" stroke-width="1.05" d="M36 9h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M50 9h.01M40 22h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M63 9h.01M44 10h.01M42 12h.01M28 19h.01M21 20h.01M50 22h.01"/>
+<path stroke="#605a56" stroke-width="1.05" d="M30 10h.01M24 22h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M38 10h.01M64 15h.01M45 18h.01M69 18h.01M68 19h.01"/>
+<path stroke="#645d60" stroke-width="1.05" d="M40 10h.01M56 12h.01"/>
+<path stroke="#847d80" stroke-width="1.05" d="M43 10h.01M34 11h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M53 10h.01M63 19h.01M51 20h.01M66 20h.01M50 21h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M41 11h.01M35 15h.01M37 15h.01M49 16h.01M41 21h.01M43 25h.01M45 28h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M44 11h.01M64 12h.01M66 14h.01M68 14h.01M67 15h.01M45 17h.01M69 20h.01M23 24h.01M40 24h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M53 11h.01M22 32h.01M22 34h.01M23 35h.01M34 79h.01M56 87h.01"/>
+<path stroke="#5b5552" stroke-width="1.05" d="M55 11h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M58 11h.01M66 11h.01"/>
+<path stroke="#928a92" stroke-width="1.05" d="M34 12h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M40 12h.01M39 15h.01M63 21h.01M81 50h.01M83 56h.01M12 57h.01M20 57h.01M73 57h.01M12 58h.01M24 67h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M31 13h.01M46 15h.01M70 20h.01M58 23h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M44 13h.01M51 17h.01"/>
+<path stroke="#5b5c56" stroke-width="1.05" d="M31 14h.01"/>
+<path stroke="#646369" stroke-width="1.05" d="M44 14h.01"/>
+<path stroke="#57565b" stroke-width="1.05" d="M71 15h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M25 16h.01M18 25h.01M15 46h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M68 16h.01M66 19h.01M26 26h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M24 17h.01M81 36h.01M83 37h.01M83 60h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M41 17h.01M42 18h.01M24 51h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M43 17h.01M44 21h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M55 17h.01M73 18h.01M74 19h.01M76 47h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M57 17h.01M14 38h.01M14 40h.01M11 48h.01M20 51h.01M14 54h.01M83 61h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M71 17h.01M53 24h.01M74 25h.01M68 27h.01M71 28h.01M24 32h.01M48 88h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M23 18h.01M83 51h.01M82 61h.01"/>
+<path stroke="#6d6764" stroke-width="1.05" d="M32 18h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M39 18h.01M46 19h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M48 18h.01M17 35h.01M80 36h.01M73 52h.01M22 60h.01M73 66h.01"/>
+<path stroke="#3b3a40" stroke-width="1.05" d="M57 18h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M74 18h.01M83 47h.01M79 48h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M40 19h.01M38 20h.01M18 32h.01M17 41h.01M23 45h.01M76 55h.01M20 56h.01M16 57h.01M13 58h.01M14 58h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M58 19h.01M62 22h.01M74 43h.01M77 47h.01M81 48h.01M83 54h.01M12 56h.01M22 58h.01M18 59h.01M77 60h.01M82 63h.01M80 64h.01M21 66h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M60 19h.01M81 53h.01M23 58h.01M15 60h.01M15 63h.01"/>
+<path stroke="#605f64" stroke-width="1.05" d="M75 19h.01"/>
+<path stroke="#5b535b" stroke-width="1.05" d="M52 20h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M72 20h.01M43 23h.01M73 24h.01M38 81h.01"/>
+<path stroke="#525157" stroke-width="1.05" d="M75 20h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M33 21h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M42 21h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M56 21h.01M74 22h.01M65 23h.01M61 26h.01M78 30h.01M79 32h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M33 22h.01M62 28h.01M73 34h.01M73 36h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M44 22h.01M67 22h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M73 22h.01M26 29h.01M26 31h.01M24 40h.01M47 88h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M35 23h.01M47 23h.01M48 30h.01"/>
+<path stroke="#695b60" stroke-width="1.05" d="M42 23h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M61 23h.01M77 24h.01M79 24h.01M22 43h.01M21 54h.01"/>
+<path stroke="#524544" stroke-width="1.05" d="M30 24h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M59 24h.01M20 53h.01M78 55h.01M78 57h.01M77 59h.01M18 60h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M31 25h.01M20 28h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M50 25h.01M43 26h.01M64 28h.01M25 33h.01M24 50h.01"/>
+<path stroke="#4e3a36" stroke-width="1.05" d="M54 26h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M76 26h.01M77 27h.01M18 35h.01M79 37h.01"/>
+<path stroke="#251e1b" stroke-width="1.05" d="M30 27h.01M53 30h.01"/>
+<path stroke="#20211b" stroke-width="1.05" d="M61 27h.01M20 32h.01"/>
+<path stroke="#605352" stroke-width="1.05" d="M33 28h.01M27 46h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M23 29h.01"/>
+<path stroke="#6e544d" stroke-width="1.05" d="M33 29h.01"/>
+<path stroke="#20191b" stroke-width="1.05" d="M47 29h.01"/>
+<path stroke="#49372d" stroke-width="1.05" d="M51 29h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M55 29h.01M26 34h.01M25 36h.01"/>
+<path stroke="#3b362d" stroke-width="1.05" d="M75 29h.01M60 85h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M79 29h.01M15 32h.01M15 43h.01M14 53h.01"/>
+<path stroke="#77574d" stroke-width="1.05" d="M34 30h.01M50 77h.01M51 77h.01M49 81h.01"/>
+<path stroke="#574440" stroke-width="1.05" d="M42 30h.01"/>
+<path stroke="#725444" stroke-width="1.05" d="M59 30h.01"/>
+<path stroke="#5b4336" stroke-width="1.05" d="M61 30h.01M61 58h.01"/>
+<path stroke="#3b2f29" stroke-width="1.05" d="M62 30h.01"/>
+<path stroke="#60473f" stroke-width="1.05" d="M64 30h.01"/>
+<path stroke="#725a4d" stroke-width="1.05" d="M65 30h.01"/>
+<path stroke="#806251" stroke-width="1.05" d="M66 30h.01M61 75h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M71 30h.01M33 76h.01M60 83h.01"/>
+<path stroke="#654c3f" stroke-width="1.05" d="M28 31h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M39 31h.01M63 63h.01"/>
+<path stroke="#976b5a" stroke-width="1.05" d="M42 31h.01"/>
+<path stroke="#85604d" stroke-width="1.05" d="M57 31h.01M62 31h.01M56 78h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M37 32h.01M62 64h.01"/>
+<path stroke="#a57968" stroke-width="1.05" d="M48 32h.01M51 76h.01"/>
+<path stroke="#9c715a" stroke-width="1.05" d="M54 32h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M71 32h.01M72 57h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M41 33h.01M52 35h.01M57 64h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M48 33h.01M56 60h.01M58 62h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M53 33h.01M55 33h.01M54 58h.01"/>
+<path stroke="#977164" stroke-width="1.05" d="M67 33h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M70 33h.01"/>
+<path stroke="#727272" stroke-width="1.05" d="M81 33h.01M15 38h.01"/>
+<path stroke="#8e6956" stroke-width="1.05" d="M28 34h.01M54 43h.01M45 78h.01M52 81h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M32 34h.01M64 87h.01"/>
+<path stroke="#bb9080" stroke-width="1.05" d="M41 34h.01M43 65h.01"/>
+<path stroke="#b78571" stroke-width="1.05" d="M55 34h.01M39 63h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M56 34h.01"/>
+<path stroke="#d5a693" stroke-width="1.05" d="M37 35h.01M50 37h.01M54 60h.01"/>
+<path stroke="#d9aa9c" stroke-width="1.05" d="M38 35h.01"/>
+<path stroke="#d9b0a1" stroke-width="1.05" d="M39 35h.01"/>
+<path stroke="#b78476" stroke-width="1.05" d="M55 35h.01"/>
+<path stroke="#b68a7f" stroke-width="1.05" d="M63 35h.01"/>
+<path stroke="#a98571" stroke-width="1.05" d="M69 35h.01"/>
+<path stroke="#403529" stroke-width="1.05" d="M26 36h.01M56 48h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M27 36h.01"/>
+<path stroke="#c3947b" stroke-width="1.05" d="M28 36h.01M47 43h.01M44 63h.01"/>
+<path stroke="#e2baaa" stroke-width="1.05" d="M38 36h.01"/>
+<path stroke="#d9b6aa" stroke-width="1.05" d="M42 36h.01M31 41h.01"/>
+<path stroke="#c39284" stroke-width="1.05" d="M50 36h.01M56 37h.01"/>
+<path stroke="#bb8f84" stroke-width="1.05" d="M62 36h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M76 36h.01M23 51h.01M19 59h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M77 36h.01M20 50h.01M22 53h.01M82 59h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M83 36h.01M21 40h.01M18 54h.01"/>
+<path stroke="#dda79c" stroke-width="1.05" d="M35 37h.01"/>
+<path stroke="#e6bdb3" stroke-width="1.05" d="M37 37h.01"/>
+<path stroke="#ebcfc6" stroke-width="1.05" d="M40 37h.01M41 38h.01"/>
+<path stroke="#bf8e80" stroke-width="1.05" d="M52 37h.01"/>
+<path stroke="#c49284" stroke-width="1.05" d="M53 37h.01"/>
+<path stroke="#bf9584" stroke-width="1.05" d="M60 37h.01M57 65h.01M46 76h.01"/>
+<path stroke="#eac8c1" stroke-width="1.05" d="M42 38h.01"/>
+<path stroke="#e6b8a6" stroke-width="1.05" d="M46 38h.01"/>
+<path stroke="#d9aa98" stroke-width="1.05" d="M54 38h.01"/>
+<path stroke="#bf9489" stroke-width="1.05" d="M63 38h.01"/>
+<path stroke="#6d6c72" stroke-width="1.05" d="M82 38h.01"/>
+<path stroke="#e1b4a1" stroke-width="1.05" d="M46 39h.01M40 67h.01M42 67h.01"/>
+<path stroke="#e2ad9c" stroke-width="1.05" d="M52 39h.01"/>
+<path stroke="#a9856d" stroke-width="1.05" d="M71 39h.01"/>
+<path stroke="#767676" stroke-width="1.05" d="M15 40h.01"/>
+<path stroke="#cca38e" stroke-width="1.05" d="M30 40h.01"/>
+<path stroke="#ddb5a6" stroke-width="1.05" d="M35 40h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M45 40h.01M44 62h.01"/>
+<path stroke="#e1ad9d" stroke-width="1.05" d="M47 40h.01M50 40h.01"/>
+<path stroke="#c89789" stroke-width="1.05" d="M57 40h.01M40 66h.01"/>
+<path stroke="#ba9d8d" stroke-width="1.05" d="M66 40h.01"/>
+<path stroke="#b6978d" stroke-width="1.05" d="M68 40h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M70 40h.01"/>
+<path stroke="#c89f89" stroke-width="1.05" d="M29 41h.01M42 74h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M49 41h.01M46 63h.01"/>
+<path stroke="#0e0e0e" stroke-width="1.05" d="M73 41h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M76 41h.01M82 45h.01M84 47h.01"/>
+<path stroke="#242329" stroke-width="1.05" d="M78 41h.01"/>
+<path stroke="#807f84" stroke-width="1.05" d="M82 41h.01M79 45h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M25 42h.01M25 43h.01M60 82h.01"/>
+<path stroke="#b28e7b" stroke-width="1.05" d="M26 42h.01M27 56h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M41 42h.01"/>
+<path stroke="#64514d" stroke-width="1.05" d="M61 42h.01M47 86h.01"/>
+<path stroke="#6e5b52" stroke-width="1.05" d="M66 42h.01M31 74h.01M41 80h.01M48 85h.01"/>
+<path stroke="#808080" stroke-width="1.05" d="M21 43h.01"/>
+<path stroke="#a4857b" stroke-width="1.05" d="M29 43h.01"/>
+<path stroke="#6e5a56" stroke-width="1.05" d="M36 43h.01M31 45h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M52 43h.01"/>
+<path stroke="#695049" stroke-width="1.05" d="M55 43h.01"/>
+<path stroke="#493c3b" stroke-width="1.05" d="M57 43h.01M51 86h.01"/>
+<path stroke="#847776" stroke-width="1.05" d="M66 43h.01"/>
+<path stroke="#8d7a76" stroke-width="1.05" d="M69 43h.01"/>
+<path stroke="#76757b" stroke-width="1.05" d="M85 43h.01"/>
+<path stroke="#a08d84" stroke-width="1.05" d="M29 44h.01"/>
+<path stroke="#9b8884" stroke-width="1.05" d="M30 44h.01"/>
+<path stroke="#a49796" stroke-width="1.05" d="M32 44h.01"/>
+<path stroke="#776969" stroke-width="1.05" d="M40 44h.01"/>
+<path stroke="#bfb3b2" stroke-width="1.05" d="M59 44h.01"/>
+<path stroke="#968989" stroke-width="1.05" d="M61 44h.01"/>
+<path stroke="#969696" stroke-width="1.05" d="M21 45h.01"/>
+<path stroke="#6d615b" stroke-width="1.05" d="M30 45h.01"/>
+<path stroke="#c3b7b6" stroke-width="1.05" d="M42 45h.01"/>
+<path stroke="#846b64" stroke-width="1.05" d="M46 45h.01"/>
+<path stroke="#494028" stroke-width="1.05" d="M64 45h.01"/>
+<path stroke="#726c69" stroke-width="1.05" d="M73 45h.01M73 46h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M33 46h.01M36 53h.01"/>
+<path stroke="#322620" stroke-width="1.05" d="M37 46h.01M56 50h.01"/>
+<path stroke="#d1c5c4" stroke-width="1.05" d="M49 46h.01"/>
+<path stroke="#60544d" stroke-width="1.05" d="M56 46h.01"/>
+<path stroke="#4e3c2d" stroke-width="1.05" d="M70 46h.01"/>
+<path stroke="#37363b" stroke-width="1.05" d="M81 46h.01"/>
+<path stroke="#6e4231" stroke-width="1.05" d="M28 47h.01"/>
+<path stroke="#3b2920" stroke-width="1.05" d="M31 47h.01"/>
+<path stroke="#322524" stroke-width="1.05" d="M54 47h.01"/>
+<path stroke="#453a29" stroke-width="1.05" d="M59 47h.01M62 47h.01M57 49h.01"/>
+<path stroke="#4e3d28" stroke-width="1.05" d="M64 47h.01M69 48h.01"/>
+<path stroke="#323137" stroke-width="1.05" d="M81 47h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M34 48h.01M36 52h.01"/>
+<path stroke="#29241b" stroke-width="1.05" d="M38 48h.01"/>
+<path stroke="#7b6e6d" stroke-width="1.05" d="M50 48h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M54 48h.01M56 89h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M80 48h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M82 48h.01"/>
+<path stroke="#7c4b31" stroke-width="1.05" d="M27 49h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M45 49h.01M42 51h.01M41 52h.01"/>
+<path stroke="#6d6060" stroke-width="1.05" d="M51 49h.01"/>
+<path stroke="#2e221b" stroke-width="1.05" d="M55 49h.01"/>
+<path stroke="#322e20" stroke-width="1.05" d="M61 49h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M62 49h.01M44 50h.01"/>
+<path stroke="#373324" stroke-width="1.05" d="M40 50h.01"/>
+<path stroke="#69686d" stroke-width="1.05" d="M83 50h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M62 51h.01M44 53h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M66 51h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M67 51h.01M64 52h.01"/>
+<path stroke="#5c3d2d" stroke-width="1.05" d="M69 51h.01"/>
+<path stroke="#694c36" stroke-width="1.05" d="M70 51h.01"/>
+<path stroke="#4e3b32" stroke-width="1.05" d="M26 52h.01"/>
+<path stroke="#935c3f" stroke-width="1.05" d="M29 52h.01"/>
+<path stroke="#6e4936" stroke-width="1.05" d="M69 52h.01M54 57h.01M36 59h.01"/>
+<path stroke="#a06343" stroke-width="1.05" d="M30 53h.01M31 54h.01"/>
+<path stroke="#573928" stroke-width="1.05" d="M67 53h.01M65 55h.01M62 57h.01"/>
+<path stroke="#724e3b" stroke-width="1.05" d="M69 53h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M77 53h.01M19 54h.01M78 54h.01M22 56h.01M16 63h.01"/>
+<path stroke="#452b24" stroke-width="1.05" d="M57 54h.01"/>
+<path stroke="#8e6f5f" stroke-width="1.05" d="M71 54h.01"/>
+<path stroke="#976043" stroke-width="1.05" d="M34 55h.01"/>
+<path stroke="#4e2e24" stroke-width="1.05" d="M39 55h.01"/>
+<path stroke="#573f32" stroke-width="1.05" d="M45 55h.01"/>
+<path stroke="#774b3b" stroke-width="1.05" d="M46 55h.01"/>
+<path stroke="#69574d" stroke-width="1.05" d="M72 55h.01"/>
+<path stroke="#8a523a" stroke-width="1.05" d="M35 56h.01"/>
+<path stroke="#89593f" stroke-width="1.05" d="M36 56h.01"/>
+<path stroke="#693e2d" stroke-width="1.05" d="M39 56h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M44 56h.01M54 69h.01"/>
+<path stroke="#c39380" stroke-width="1.05" d="M52 56h.01"/>
+<path stroke="#492a1f" stroke-width="1.05" d="M59 56h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M32 57h.01"/>
+<path stroke="#452c1f" stroke-width="1.05" d="M55 57h.01"/>
+<path stroke="#b6937b" stroke-width="1.05" d="M70 57h.01M71 58h.01M32 81h.01"/>
+<path stroke="#e6ac94" stroke-width="1.05" d="M46 58h.01"/>
+<path stroke="#80563a" stroke-width="1.05" d="M56 58h.01"/>
+<path stroke="#bf9680" stroke-width="1.05" d="M68 58h.01M30 60h.01"/>
+<path stroke="#80685b" stroke-width="1.05" d="M26 59h.01"/>
+<path stroke="#734736" stroke-width="1.05" d="M39 59h.01"/>
+<path stroke="#c39a84" stroke-width="1.05" d="M65 59h.01"/>
+<path stroke="#b28f76" stroke-width="1.05" d="M71 59h.01"/>
+<path stroke="#a97863" stroke-width="1.05" d="M43 60h.01"/>
+<path stroke="#d9a58a" stroke-width="1.05" d="M60 60h.01M63 60h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M70 60h.01"/>
+<path stroke="#eab6a6" stroke-width="1.05" d="M50 61h.01"/>
+<path stroke="#d19b85" stroke-width="1.05" d="M60 61h.01"/>
+<path stroke="#d9a48f" stroke-width="1.05" d="M62 61h.01"/>
+<path stroke="#e1ae98" stroke-width="1.05" d="M50 62h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M60 62h.01"/>
+<path stroke="#ad8a72" stroke-width="1.05" d="M71 62h.01"/>
+<path stroke="#927a6d" stroke-width="1.05" d="M27 64h.01M45 84h.01"/>
+<path stroke="#b2896d" stroke-width="1.05" d="M31 64h.01"/>
+<path stroke="#c89980" stroke-width="1.05" d="M49 64h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M30 65h.01"/>
+<path stroke="#895e4d" stroke-width="1.05" d="M44 65h.01"/>
+<path stroke="#896551" stroke-width="1.05" d="M45 65h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M49 65h.01M59 92h.01M58 95h.01M59 96h.01M45 98h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M59 65h.01M60 66h.01"/>
+<path stroke="#775144" stroke-width="1.05" d="M48 66h.01"/>
+<path stroke="#b28d7f" stroke-width="1.05" d="M55 66h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M31 67h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M47 67h.01M63 72h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M67 67h.01M59 91h.01M47 92h.01M59 97h.01M56 99h.01"/>
+<path stroke="#726056" stroke-width="1.05" d="M29 68h.01"/>
+<path stroke="#d0a893" stroke-width="1.05" d="M39 68h.01"/>
+<path stroke="#ddaf9d" stroke-width="1.05" d="M41 68h.01"/>
+<path stroke="#b69280" stroke-width="1.05" d="M61 68h.01"/>
+<path stroke="#846d5b" stroke-width="1.05" d="M69 68h.01"/>
+<path stroke="#cca997" stroke-width="1.05" d="M41 69h.01"/>
+<path stroke="#80675f" stroke-width="1.05" d="M45 69h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M53 69h.01"/>
+<path stroke="#a98b7b" stroke-width="1.05" d="M61 69h.01"/>
+<path stroke="#7b695f" stroke-width="1.05" d="M29 70h.01M40 79h.01"/>
+<path stroke="#92755f" stroke-width="1.05" d="M33 70h.01"/>
+<path stroke="#97776d" stroke-width="1.05" d="M40 70h.01"/>
+<path stroke="#977868" stroke-width="1.05" d="M43 70h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M44 70h.01"/>
+<path stroke="#524836" stroke-width="1.05" d="M71 70h.01"/>
+<path stroke="#7b625b" stroke-width="1.05" d="M31 71h.01M37 75h.01"/>
+<path stroke="#855f51" stroke-width="1.05" d="M55 71h.01"/>
+<path stroke="#60483b" stroke-width="1.05" d="M63 71h.01"/>
+<path stroke="#a08076" stroke-width="1.05" d="M46 72h.01"/>
+<path stroke="#8e6e64" stroke-width="1.05" d="M48 72h.01"/>
+<path stroke="#856656" stroke-width="1.05" d="M39 73h.01"/>
+<path stroke="#a07a6d" stroke-width="1.05" d="M40 73h.01"/>
+<path stroke="#9b756d" stroke-width="1.05" d="M42 73h.01M45 73h.01"/>
+<path stroke="#a07971" stroke-width="1.05" d="M44 73h.01"/>
+<path stroke="#775848" stroke-width="1.05" d="M61 73h.01"/>
+<path stroke="#896c56" stroke-width="1.05" d="M65 73h.01"/>
+<path stroke="#4e4236" stroke-width="1.05" d="M70 73h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M36 74h.01M46 77h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M58 74h.01M59 74h.01"/>
+<path stroke="#a07b68" stroke-width="1.05" d="M60 74h.01M44 77h.01M66 84h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M63 74h.01"/>
+<path stroke="#846c5f" stroke-width="1.05" d="M36 75h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M40 75h.01"/>
+<path stroke="#d9afa9" stroke-width="1.05" d="M47 75h.01"/>
+<path stroke="#ae807b" stroke-width="1.05" d="M52 75h.01"/>
+<path stroke="#b2867b" stroke-width="1.05" d="M54 75h.01"/>
+<path stroke="#695848" stroke-width="1.05" d="M66 75h.01"/>
+<path stroke="#77645b" stroke-width="1.05" d="M38 77h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M48 77h.01M53 84h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M66 77h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M60 78h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M37 80h.01M54 86h.01"/>
+<path stroke="#897164" stroke-width="1.05" d="M42 80h.01"/>
+<path stroke="#976c56" stroke-width="1.05" d="M45 80h.01"/>
+<path stroke="#9b785f" stroke-width="1.05" d="M45 81h.01"/>
+<path stroke="#45392d" stroke-width="1.05" d="M64 81h.01"/>
+<path stroke="#9b7668" stroke-width="1.05" d="M46 82h.01"/>
+<path stroke="#403b32" stroke-width="1.05" d="M62 82h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M65 82h.01M64 85h.01"/>
+<path stroke="#9b7e68" stroke-width="1.05" d="M67 82h.01M67 83h.01"/>
+<path stroke="#c39b80" stroke-width="1.05" d="M33 83h.01"/>
+<path stroke="#a0877b" stroke-width="1.05" d="M44 83h.01"/>
+<path stroke="#c8a085" stroke-width="1.05" d="M34 85h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M42 85h.01M46 88h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M34 86h.01M35 91h.01"/>
+<path stroke="#7b6864" stroke-width="1.05" d="M45 86h.01"/>
+<path stroke="#97735a" stroke-width="1.05" d="M60 87h.01"/>
+<path stroke="#d5ae93" stroke-width="1.05" d="M30 88h.01"/>
+<path stroke="#cca48a" stroke-width="1.05" d="M32 89h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M35 89h.01M38 91h.01M33 93h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M47 90h.01"/>
+<path stroke="#8e6b4d" stroke-width="1.05" d="M51 92h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M57 92h.01M52 99h.01M54 99h.01M55 99h.01"/>
+<path stroke="#a58263" stroke-width="1.05" d="M63 93h.01"/>
+<path stroke="#c89a7c" stroke-width="1.05" d="M37 94h.01M39 94h.01"/>
+<path stroke="#bf967b" stroke-width="1.05" d="M40 94h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M42 94h.01M42 95h.01"/>
+<path stroke="#92694d" stroke-width="1.05" d="M50 94h.01M51 94h.01"/>
+<path stroke="#976d51" stroke-width="1.05" d="M52 94h.01M51 95h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M52 95h.01M54 96h.01"/>
+<path stroke="#9c7351" stroke-width="1.05" d="M50 96h.01"/>
+<path stroke="#a07756" stroke-width="1.05" d="M52 96h.01"/>
+<path stroke="#bf9777" stroke-width="1.05" d="M40 97h.01"/>
+</g>
+<g class="dots" style="animation-delay:210ms">
+<path stroke="#645d60" stroke-width="1.05" d="M52 4h.01M57 6h.01M59 12h.01M55 14h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M41 5h.01M47 5h.01M51 11h.01M66 15h.01"/>
+<path stroke="#696360" stroke-width="1.05" d="M43 5h.01M31 18h.01"/>
+<path stroke="#5b5552" stroke-width="1.05" d="M36 6h.01M28 13h.01M29 13h.01M57 13h.01M20 21h.01"/>
+<path stroke="#605a56" stroke-width="1.05" d="M41 6h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M47 7h.01M36 12h.01M42 13h.01M29 15h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M59 7h.01M45 10h.01M61 12h.01M47 15h.01"/>
+<path stroke="#847d80" stroke-width="1.05" d="M37 8h.01M47 9h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M57 8h.01M64 8h.01M35 18h.01"/>
+<path stroke="#848389" stroke-width="1.05" d="M35 9h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M42 9h.01M43 12h.01M43 13h.01"/>
+<path stroke="#80797b" stroke-width="1.05" d="M62 9h.01M35 11h.01M26 22h.01"/>
+<path stroke="#4e454e" stroke-width="1.05" d="M37 10h.01"/>
+<path stroke="#6d656d" stroke-width="1.05" d="M51 10h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M32 12h.01M57 14h.01M42 22h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M44 12h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M46 12h.01M31 20h.01M22 31h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M51 12h.01M29 16h.01M25 19h.01M39 23h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M68 12h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M64 13h.01M42 15h.01M53 15h.01M38 18h.01M23 21h.01"/>
+<path stroke="#645e5b" stroke-width="1.05" d="M32 14h.01M59 15h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M41 14h.01M49 17h.01M38 21h.01M68 26h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M25 15h.01M21 39h.01M82 60h.01M80 62h.01"/>
+<path stroke="#5b4e4d" stroke-width="1.05" d="M31 15h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M51 15h.01M37 20h.01M54 22h.01M76 54h.01M16 55h.01M17 57h.01M75 57h.01M80 57h.01M74 60h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M69 15h.01M38 17h.01"/>
+<path stroke="#605f64" stroke-width="1.05" d="M72 15h.01M77 22h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M33 16h.01M70 25h.01M27 29h.01M45 88h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M43 16h.01M49 20h.01"/>
+<path stroke="#696169" stroke-width="1.05" d="M47 16h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M50 16h.01M64 17h.01M19 28h.01M78 38h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M53 16h.01M46 18h.01M68 21h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M62 16h.01M66 18h.01M17 55h.01M79 59h.01M14 61h.01M18 65h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M71 16h.01M77 40h.01M77 41h.01M81 44h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M73 16h.01M78 22h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M69 17h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M43 18h.01M57 26h.01M58 26h.01M46 29h.01"/>
+<path stroke="#726c69" stroke-width="1.05" d="M23 19h.01M28 22h.01M41 22h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M42 19h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M73 19h.01M57 20h.01M63 20h.01M14 50h.01M76 53h.01M20 54h.01M21 57h.01M76 58h.01M14 63h.01M16 64h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M34 20h.01M28 25h.01M71 26h.01M22 29h.01M73 49h.01M39 83h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M36 20h.01M49 23h.01M42 25h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M40 20h.01M60 23h.01M63 24h.01M78 28h.01M73 56h.01M16 59h.01M23 60h.01M76 60h.01M24 66h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M36 21h.01M24 53h.01"/>
+<path stroke="#525157" stroke-width="1.05" d="M60 21h.01M19 43h.01M79 51h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M22 23h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M45 23h.01M43 27h.01M24 35h.01M23 37h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M55 23h.01M23 53h.01M85 59h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M66 23h.01M78 32h.01M79 35h.01M17 37h.01M17 39h.01M79 57h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M77 23h.01M76 42h.01M83 46h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M32 24h.01M30 25h.01M49 25h.01M45 27h.01M58 28h.01M25 34h.01"/>
+<path stroke="#524544" stroke-width="1.05" d="M44 24h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M76 24h.01M67 25h.01M73 60h.01M23 64h.01M21 65h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M55 25h.01M52 28h.01M35 48h.01M51 68h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M30 26h.01M47 28h.01M56 30h.01M72 63h.01"/>
+<path stroke="#7c5648" stroke-width="1.05" d="M36 26h.01"/>
+<path stroke="#77635f" stroke-width="1.05" d="M40 26h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M44 26h.01M68 28h.01M51 88h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M53 26h.01M67 29h.01M45 54h.01M56 57h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M73 26h.01"/>
+<path stroke="#57565b" stroke-width="1.05" d="M79 26h.01M84 48h.01"/>
+<path stroke="#694a3f" stroke-width="1.05" d="M35 27h.01"/>
+<path stroke="#4e3a36" stroke-width="1.05" d="M55 27h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M56 27h.01M72 35h.01M25 37h.01M72 43h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M36 28h.01"/>
+<path stroke="#372a29" stroke-width="1.05" d="M48 28h.01M53 29h.01"/>
+<path stroke="#251e1b" stroke-width="1.05" d="M50 28h.01M20 30h.01"/>
+<path stroke="#654b44" stroke-width="1.05" d="M53 28h.01"/>
+<path stroke="#725f5b" stroke-width="1.05" d="M34 29h.01M50 49h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M37 29h.01M31 32h.01M60 33h.01M57 34h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M16 30h.01M83 34h.01M12 46h.01M85 57h.01M84 58h.01M85 58h.01M20 61h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M23 30h.01M27 30h.01M35 45h.01M36 45h.01M66 78h.01M57 86h.01"/>
+<path stroke="#4e342d" stroke-width="1.05" d="M51 30h.01"/>
+<path stroke="#727176" stroke-width="1.05" d="M81 30h.01"/>
+<path stroke="#9b7764" stroke-width="1.05" d="M34 31h.01M54 81h.01"/>
+<path stroke="#c89885" stroke-width="1.05" d="M37 31h.01M38 32h.01"/>
+<path stroke="#6e4e44" stroke-width="1.05" d="M46 31h.01M44 72h.01M56 72h.01"/>
+<path stroke="#77523f" stroke-width="1.05" d="M50 31h.01M69 55h.01"/>
+<path stroke="#322524" stroke-width="1.05" d="M26 32h.01"/>
+<path stroke="#725444" stroke-width="1.05" d="M28 32h.01M44 55h.01M52 66h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M42 32h.01M31 66h.01M64 69h.01M40 90h.01"/>
+<path stroke="#9c715a" stroke-width="1.05" d="M44 32h.01M55 32h.01"/>
+<path stroke="#977164" stroke-width="1.05" d="M67 32h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M70 32h.01M60 80h.01M58 81h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M19 33h.01M18 38h.01M80 38h.01M17 40h.01M75 64h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M56 33h.01M63 88h.01"/>
+<path stroke="#977868" stroke-width="1.05" d="M69 33h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M74 33h.01M74 34h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M24 34h.01M42 87h.01M55 88h.01"/>
+<path stroke="#ae8271" stroke-width="1.05" d="M30 34h.01"/>
+<path stroke="#bf9584" stroke-width="1.05" d="M35 34h.01M59 64h.01M40 65h.01M61 67h.01"/>
+<path stroke="#cc9c8e" stroke-width="1.05" d="M38 34h.01"/>
+<path stroke="#d5ac9c" stroke-width="1.05" d="M43 34h.01M38 68h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M50 34h.01M61 34h.01M42 42h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M53 34h.01M31 35h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M67 34h.01M67 35h.01"/>
+<path stroke="#322d24" stroke-width="1.05" d="M25 35h.01"/>
+<path stroke="#bb907f" stroke-width="1.05" d="M51 35h.01"/>
+<path stroke="#bb8f84" stroke-width="1.05" d="M62 35h.01M63 36h.01"/>
+<path stroke="#b68a7f" stroke-width="1.05" d="M64 35h.01"/>
+<path stroke="#a98571" stroke-width="1.05" d="M68 35h.01M35 72h.01"/>
+<path stroke="#bf9077" stroke-width="1.05" d="M31 36h.01M30 37h.01"/>
+<path stroke="#e6c3bc" stroke-width="1.05" d="M41 36h.01"/>
+<path stroke="#ddbbaf" stroke-width="1.05" d="M44 36h.01"/>
+<path stroke="#d09b85" stroke-width="1.05" d="M33 37h.01"/>
+<path stroke="#e6bdb3" stroke-width="1.05" d="M45 37h.01"/>
+<path stroke="#e1baaa" stroke-width="1.05" d="M46 37h.01"/>
+<path stroke="#c89789" stroke-width="1.05" d="M55 37h.01M57 37h.01M59 38h.01"/>
+<path stroke="#b28d7f" stroke-width="1.05" d="M64 37h.01M65 37h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M76 37h.01M16 53h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M81 37h.01M85 42h.01M81 60h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M16 38h.01M12 53h.01"/>
+<path stroke="#eac3b4" stroke-width="1.05" d="M38 38h.01"/>
+<path stroke="#eac9bd" stroke-width="1.05" d="M39 38h.01M48 59h.01"/>
+<path stroke="#efcec1" stroke-width="1.05" d="M40 38h.01"/>
+<path stroke="#e1ad9d" stroke-width="1.05" d="M47 38h.01M51 58h.01"/>
+<path stroke="#e6b2a1" stroke-width="1.05" d="M48 38h.01M48 39h.01M42 40h.01M49 40h.01"/>
+<path stroke="#dda898" stroke-width="1.05" d="M50 38h.01"/>
+<path stroke="#ddaf9c" stroke-width="1.05" d="M51 38h.01"/>
+<path stroke="#ba9689" stroke-width="1.05" d="M64 38h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M70 38h.01M26 44h.01M33 80h.01"/>
+<path stroke="#a98471" stroke-width="1.05" d="M71 38h.01"/>
+<path stroke="#d5a693" stroke-width="1.05" d="M55 39h.01"/>
+<path stroke="#d0a093" stroke-width="1.05" d="M60 39h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M62 39h.01"/>
+<path stroke="#b29484" stroke-width="1.05" d="M68 39h.01"/>
+<path stroke="#2e2d32" stroke-width="1.05" d="M75 39h.01"/>
+<path stroke="#e1ae98" stroke-width="1.05" d="M46 40h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M51 40h.01M50 41h.01M47 54h.01"/>
+<path stroke="#b69184" stroke-width="1.05" d="M61 40h.01"/>
+<path stroke="#cca997" stroke-width="1.05" d="M36 41h.01"/>
+<path stroke="#c39380" stroke-width="1.05" d="M55 41h.01"/>
+<path stroke="#a08076" stroke-width="1.05" d="M64 41h.01"/>
+<path stroke="#9b8376" stroke-width="1.05" d="M66 41h.01"/>
+<path stroke="#6d6c72" stroke-width="1.05" d="M83 41h.01M78 46h.01M83 49h.01"/>
+<path stroke="#a99184" stroke-width="1.05" d="M30 42h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M53 42h.01M64 62h.01M34 89h.01M35 92h.01"/>
+<path stroke="#604d49" stroke-width="1.05" d="M63 42h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M14 43h.01M78 53h.01M83 53h.01M18 61h.01M17 63h.01"/>
+<path stroke="#806e64" stroke-width="1.05" d="M33 43h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M43 43h.01M64 58h.01M51 81h.01"/>
+<path stroke="#976b5a" stroke-width="1.05" d="M44 43h.01M55 65h.01"/>
+<path stroke="#7b6e6d" stroke-width="1.05" d="M64 43h.01M68 44h.01"/>
+<path stroke="#847776" stroke-width="1.05" d="M67 43h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M14 44h.01"/>
+<path stroke="#9b9b9b" stroke-width="1.05" d="M17 44h.01"/>
+<path stroke="#898284" stroke-width="1.05" d="M69 44h.01"/>
+<path stroke="#a8a2a4" stroke-width="1.05" d="M72 44h.01"/>
+<path stroke="#968f92" stroke-width="1.05" d="M73 44h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M34 45h.01"/>
+<path stroke="#896456" stroke-width="1.05" d="M47 45h.01M52 71h.01"/>
+<path stroke="#a57968" stroke-width="1.05" d="M50 45h.01"/>
+<path stroke="#a99088" stroke-width="1.05" d="M52 45h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M59 45h.01M45 47h.01M46 51h.01M32 76h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M69 45h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M70 45h.01M35 49h.01M67 76h.01M63 80h.01"/>
+<path stroke="#847872" stroke-width="1.05" d="M26 46h.01"/>
+<path stroke="#695c5b" stroke-width="1.05" d="M54 46h.01"/>
+<path stroke="#4e3d28" stroke-width="1.05" d="M69 46h.01"/>
+<path stroke="#7b7a80" stroke-width="1.05" d="M79 46h.01"/>
+<path stroke="#c8c8c8" stroke-width="1.05" d="M17 47h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M33 47h.01M35 52h.01M41 54h.01"/>
+<path stroke="#403529" stroke-width="1.05" d="M56 47h.01M34 50h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M70 47h.01M71 47h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M18 48h.01"/>
+<path stroke="#767676" stroke-width="1.05" d="M22 48h.01"/>
+<path stroke="#493124" stroke-width="1.05" d="M26 48h.01M26 50h.01M55 53h.01M59 53h.01M39 54h.01"/>
+<path stroke="#6e432d" stroke-width="1.05" d="M28 48h.01"/>
+<path stroke="#372c20" stroke-width="1.05" d="M43 48h.01M45 48h.01"/>
+<path stroke="#453a29" stroke-width="1.05" d="M66 48h.01M58 50h.01"/>
+<path stroke="#734831" stroke-width="1.05" d="M28 49h.01"/>
+<path stroke="#493029" stroke-width="1.05" d="M31 49h.01"/>
+<path stroke="#322e20" stroke-width="1.05" d="M42 49h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M64 49h.01M65 49h.01M66 49h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M80 49h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M82 49h.01M82 52h.01M19 62h.01"/>
+<path stroke="#805036" stroke-width="1.05" d="M27 50h.01"/>
+<path stroke="#373324" stroke-width="1.05" d="M39 50h.01"/>
+<path stroke="#5c3c32" stroke-width="1.05" d="M50 50h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M54 50h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M67 50h.01M60 52h.01M42 54h.01"/>
+<path stroke="#89593f" stroke-width="1.05" d="M30 51h.01"/>
+<path stroke="#523a2d" stroke-width="1.05" d="M68 51h.01"/>
+<path stroke="#654636" stroke-width="1.05" d="M33 52h.01"/>
+<path stroke="#7c513a" stroke-width="1.05" d="M28 53h.01"/>
+<path stroke="#5b423b" stroke-width="1.05" d="M46 53h.01"/>
+<path stroke="#3b2920" stroke-width="1.05" d="M57 53h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M62 53h.01M53 55h.01"/>
+<path stroke="#653f32" stroke-width="1.05" d="M68 53h.01"/>
+<path stroke="#573f32" stroke-width="1.05" d="M71 53h.01M58 71h.01"/>
+<path stroke="#a48676" stroke-width="1.05" d="M26 54h.01"/>
+<path stroke="#5b4432" stroke-width="1.05" d="M27 54h.01"/>
+<path stroke="#97613f" stroke-width="1.05" d="M30 54h.01M33 54h.01"/>
+<path stroke="#523329" stroke-width="1.05" d="M55 54h.01M60 54h.01M62 54h.01M63 54h.01M63 55h.01M61 56h.01"/>
+<path stroke="#573928" stroke-width="1.05" d="M61 54h.01M37 55h.01M65 56h.01"/>
+<path stroke="#9c6643" stroke-width="1.05" d="M32 55h.01"/>
+<path stroke="#492a1f" stroke-width="1.05" d="M58 55h.01M60 55h.01"/>
+<path stroke="#b6927f" stroke-width="1.05" d="M71 55h.01"/>
+<path stroke="#775d56" stroke-width="1.05" d="M28 56h.01"/>
+<path stroke="#e2ae98" stroke-width="1.05" d="M47 56h.01"/>
+<path stroke="#523932" stroke-width="1.05" d="M68 56h.01"/>
+<path stroke="#b28f76" stroke-width="1.05" d="M70 56h.01M32 79h.01"/>
+<path stroke="#b69280" stroke-width="1.05" d="M26 57h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M33 57h.01"/>
+<path stroke="#7c4a36" stroke-width="1.05" d="M35 57h.01"/>
+<path stroke="#85543a" stroke-width="1.05" d="M38 57h.01"/>
+<path stroke="#ddaa8f" stroke-width="1.05" d="M46 57h.01"/>
+<path stroke="#4e2e24" stroke-width="1.05" d="M60 57h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M69 57h.01M32 60h.01M37 68h.01"/>
+<path stroke="#80563f" stroke-width="1.05" d="M55 58h.01"/>
+<path stroke="#775848" stroke-width="1.05" d="M59 58h.01M52 80h.01"/>
+<path stroke="#b6937b" stroke-width="1.05" d="M70 58h.01"/>
+<path stroke="#6e4936" stroke-width="1.05" d="M37 59h.01"/>
+<path stroke="#f0e0d8" stroke-width="1.05" d="M49 59h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M35 60h.01M63 67h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M46 60h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M33 61h.01M61 65h.01"/>
+<path stroke="#b78571" stroke-width="1.05" d="M38 61h.01M38 63h.01M35 64h.01M37 66h.01"/>
+<path stroke="#ad8a71" stroke-width="1.05" d="M71 61h.01M35 71h.01"/>
+<path stroke="#b2816d" stroke-width="1.05" d="M39 62h.01M37 64h.01M38 64h.01"/>
+<path stroke="#c8a085" stroke-width="1.05" d="M28 63h.01M33 88h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M62 63h.01"/>
+<path stroke="#bb9276" stroke-width="1.05" d="M68 63h.01"/>
+<path stroke="#b29072" stroke-width="1.05" d="M70 63h.01"/>
+<path stroke="#774b3b" stroke-width="1.05" d="M44 64h.01"/>
+<path stroke="#7c503f" stroke-width="1.05" d="M45 64h.01"/>
+<path stroke="#89725f" stroke-width="1.05" d="M71 64h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M32 65h.01M39 91h.01"/>
+<path stroke="#b28268" stroke-width="1.05" d="M34 65h.01"/>
+<path stroke="#9c705f" stroke-width="1.05" d="M54 65h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M69 65h.01M64 67h.01M44 96h.01"/>
+<path stroke="#20211b" stroke-width="1.05" d="M72 65h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M38 66h.01M63 66h.01M35 70h.01"/>
+<path stroke="#ae887b" stroke-width="1.05" d="M44 66h.01"/>
+<path stroke="#a58263" stroke-width="1.05" d="M69 66h.01M62 94h.01"/>
+<path stroke="#9b7e68" stroke-width="1.05" d="M70 66h.01M67 90h.01M67 91h.01"/>
+<path stroke="#d5ad98" stroke-width="1.05" d="M39 67h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M54 67h.01M68 72h.01M60 79h.01"/>
+<path stroke="#c89e8e" stroke-width="1.05" d="M43 68h.01"/>
+<path stroke="#3b2f29" stroke-width="1.05" d="M52 68h.01"/>
+<path stroke="#80685b" stroke-width="1.05" d="M31 69h.01"/>
+<path stroke="#bb9689" stroke-width="1.05" d="M38 69h.01"/>
+<path stroke="#69574d" stroke-width="1.05" d="M46 69h.01"/>
+<path stroke="#523f3b" stroke-width="1.05" d="M47 69h.01"/>
+<path stroke="#9b7d6d" stroke-width="1.05" d="M59 69h.01M68 88h.01"/>
+<path stroke="#8e705a" stroke-width="1.05" d="M67 69h.01"/>
+<path stroke="#896a5f" stroke-width="1.05" d="M36 70h.01"/>
+<path stroke="#695049" stroke-width="1.05" d="M58 70h.01"/>
+<path stroke="#a57a63" stroke-width="1.05" d="M65 70h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M40 71h.01M49 78h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M39 72h.01"/>
+<path stroke="#926c64" stroke-width="1.05" d="M51 72h.01"/>
+<path stroke="#5b4336" stroke-width="1.05" d="M57 72h.01M47 78h.01"/>
+<path stroke="#a07272" stroke-width="1.05" d="M53 73h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M60 73h.01"/>
+<path stroke="#604f3f" stroke-width="1.05" d="M68 73h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M33 74h.01M38 86h.01"/>
+<path stroke="#d09f97" stroke-width="1.05" d="M47 74h.01"/>
+<path stroke="#896c56" stroke-width="1.05" d="M65 74h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M33 75h.01M57 83h.01"/>
+<path stroke="#695848" stroke-width="1.05" d="M34 75h.01"/>
+<path stroke="#8e7568" stroke-width="1.05" d="M35 75h.01"/>
+<path stroke="#d9a9a0" stroke-width="1.05" d="M46 75h.01"/>
+<path stroke="#d5a3a0" stroke-width="1.05" d="M48 75h.01"/>
+<path stroke="#a07b68" stroke-width="1.05" d="M60 75h.01M66 81h.01M66 82h.01"/>
+<path stroke="#856656" stroke-width="1.05" d="M65 75h.01"/>
+<path stroke="#b78476" stroke-width="1.05" d="M47 76h.01M48 76h.01"/>
+<path stroke="#4e4236" stroke-width="1.05" d="M66 76h.01"/>
+<path stroke="#97776d" stroke-width="1.05" d="M40 78h.01"/>
+<path stroke="#805c48" stroke-width="1.05" d="M55 78h.01"/>
+<path stroke="#724e3b" stroke-width="1.05" d="M47 79h.01"/>
+<path stroke="#694b3b" stroke-width="1.05" d="M48 79h.01"/>
+<path stroke="#4e3b32" stroke-width="1.05" d="M49 79h.01M49 80h.01"/>
+<path stroke="#60483b" stroke-width="1.05" d="M50 79h.01M44 90h.01"/>
+<path stroke="#6e4f3f" stroke-width="1.05" d="M51 79h.01"/>
+<path stroke="#403b32" stroke-width="1.05" d="M64 79h.01"/>
+<path stroke="#725b48" stroke-width="1.05" d="M66 79h.01"/>
+<path stroke="#695d56" stroke-width="1.05" d="M40 80h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M34 81h.01"/>
+<path stroke="#92755f" stroke-width="1.05" d="M65 81h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M33 82h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M51 83h.01"/>
+<path stroke="#89776d" stroke-width="1.05" d="M48 84h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M36 85h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M66 85h.01M40 89h.01M65 90h.01"/>
+<path stroke="#c89f89" stroke-width="1.05" d="M32 87h.01"/>
+<path stroke="#a9856d" stroke-width="1.05" d="M38 88h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M39 88h.01"/>
+<path stroke="#d4a78f" stroke-width="1.05" d="M31 89h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M41 89h.01"/>
+<path stroke="#d9ab93" stroke-width="1.05" d="M31 90h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M59 90h.01"/>
+<path stroke="#805c44" stroke-width="1.05" d="M48 91h.01M53 91h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M60 91h.01M61 94h.01M43 97h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M45 92h.01M47 93h.01M53 97h.01M50 99h.01"/>
+<path stroke="#976d51" stroke-width="1.05" d="M53 92h.01"/>
+<path stroke="#cc9e80" stroke-width="1.05" d="M38 93h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M46 94h.01M46 95h.01M47 96h.01"/>
+<path stroke="#c89a7c" stroke-width="1.05" d="M38 95h.01"/>
+<path stroke="#c39577" stroke-width="1.05" d="M39 96h.01"/>
+</g>
+<g class="dots" style="animation-delay:280ms">
+<path stroke="#645d60" stroke-width="1.05" d="M44 4h.01M60 6h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M45 5h.01M44 6h.01M49 6h.01M60 8h.01M28 18h.01M51 18h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M38 6h.01M30 16h.01M32 20h.01"/>
+<path stroke="#696969" stroke-width="1.05" d="M51 6h.01M17 43h.01M78 63h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M61 7h.01M55 16h.01"/>
+<path stroke="#766f72" stroke-width="1.05" d="M36 8h.01"/>
+<path stroke="#80797b" stroke-width="1.05" d="M41 8h.01M29 17h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M45 8h.01M20 22h.01"/>
+<path stroke="#7b7b7b" stroke-width="1.05" d="M51 8h.01"/>
+<path stroke="#605a56" stroke-width="1.05" d="M31 9h.01M36 18h.01"/>
+<path stroke="#76706d" stroke-width="1.05" d="M40 9h.01"/>
+<path stroke="#726a72" stroke-width="1.05" d="M45 9h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M52 9h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M56 9h.01M69 21h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M61 9h.01M25 25h.01"/>
+<path stroke="#696360" stroke-width="1.05" d="M49 10h.01M22 28h.01"/>
+<path stroke="#695b60" stroke-width="1.05" d="M57 10h.01"/>
+<path stroke="#5b5552" stroke-width="1.05" d="M66 10h.01M74 46h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M43 11h.01M63 11h.01"/>
+<path stroke="#7b7572" stroke-width="1.05" d="M60 11h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M67 11h.01M25 27h.01M74 47h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M38 12h.01M60 25h.01M60 27h.01M75 36h.01M73 54h.01M76 57h.01M22 67h.01M23 67h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M41 12h.01M37 14h.01M50 20h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M45 12h.01M47 12h.01M52 14h.01M63 14h.01M59 16h.01"/>
+<path stroke="#726c69" stroke-width="1.05" d="M58 12h.01M33 13h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M39 13h.01M61 20h.01M73 50h.01M83 55h.01M21 58h.01M74 59h.01M23 61h.01M76 61h.01M23 62h.01M24 62h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M40 13h.01M39 14h.01M41 19h.01M19 34h.01M79 34h.01M19 36h.01M80 37h.01M23 44h.01M80 54h.01M80 55h.01M21 60h.01M76 62h.01M76 65h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M46 13h.01M59 17h.01M37 19h.01M21 26h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M49 13h.01M70 19h.01M21 27h.01M21 31h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M50 13h.01M68 20h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M52 13h.01M72 18h.01M43 28h.01M23 33h.01M23 38h.01M55 87h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M26 14h.01M82 31h.01M83 38h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M34 14h.01M33 17h.01M53 22h.01M24 24h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M47 14h.01M68 15h.01M58 16h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M48 14h.01M59 26h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M49 14h.01M31 21h.01M34 22h.01M49 24h.01M28 27h.01M73 30h.01M26 63h.01M37 84h.01M58 87h.01M44 89h.01"/>
+<path stroke="#8d8689" stroke-width="1.05" d="M45 15h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M31 16h.01M46 17h.01M72 26h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M34 16h.01M25 23h.01M24 26h.01M75 28h.01M70 29h.01"/>
+<path stroke="#6d6c72" stroke-width="1.05" d="M45 16h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M53 17h.01M54 17h.01M19 25h.01M80 33h.01M23 55h.01M83 58h.01M79 60h.01M20 65h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M65 17h.01M53 18h.01M80 34h.01M22 42h.01M19 49h.01M13 55h.01M14 55h.01M78 56h.01M23 68h.01"/>
+<path stroke="#8d8784" stroke-width="1.05" d="M29 19h.01"/>
+<path stroke="#7b6e6d" stroke-width="1.05" d="M30 19h.01"/>
+<path stroke="#726564" stroke-width="1.05" d="M31 19h.01M42 24h.01M51 47h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M72 19h.01M73 21h.01M66 27h.01M70 27h.01M26 28h.01M69 28h.01M23 32h.01M58 43h.01M59 43h.01M35 81h.01M38 84h.01M52 86h.01M54 88h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M53 20h.01"/>
+<path stroke="#646369" stroke-width="1.05" d="M76 20h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M26 21h.01M27 24h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M48 21h.01M36 22h.01M32 23h.01M33 23h.01"/>
+<path stroke="#525157" stroke-width="1.05" d="M53 21h.01M54 21h.01M78 25h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M32 22h.01M46 22h.01M48 23h.01M45 30h.01M74 36h.01M48 89h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M47 22h.01M24 52h.01"/>
+<path stroke="#3b3a40" stroke-width="1.05" d="M56 22h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M20 23h.01M12 54h.01M22 54h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M75 23h.01M18 36h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M19 24h.01M84 42h.01M21 51h.01"/>
+<path stroke="#372a29" stroke-width="1.05" d="M35 24h.01"/>
+<path stroke="#7b6d72" stroke-width="1.05" d="M38 24h.01"/>
+<path stroke="#3b2e2d" stroke-width="1.05" d="M45 24h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M60 24h.01M80 35h.01M24 55h.01M13 56h.01M75 56h.01M82 57h.01M78 66h.01M26 68h.01"/>
+<path stroke="#897672" stroke-width="1.05" d="M38 25h.01"/>
+<path stroke="#322524" stroke-width="1.05" d="M45 25h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M55 26h.01M53 53h.01M37 71h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M78 26h.01M14 39h.01M14 41h.01M18 55h.01M84 60h.01"/>
+<path stroke="#654b44" stroke-width="1.05" d="M53 27h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M54 27h.01M69 31h.01M25 54h.01M51 87h.01"/>
+<path stroke="#20211b" stroke-width="1.05" d="M62 27h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M72 27h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M61 28h.01M74 31h.01M50 90h.01"/>
+<path stroke="#a57f71" stroke-width="1.05" d="M38 29h.01"/>
+<path stroke="#695652" stroke-width="1.05" d="M41 29h.01"/>
+<path stroke="#403332" stroke-width="1.05" d="M69 29h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M78 29h.01M17 36h.01M73 62h.01M77 62h.01M22 65h.01"/>
+<path stroke="#d5a693" stroke-width="1.05" d="M37 30h.01M43 75h.01"/>
+<path stroke="#251e1b" stroke-width="1.05" d="M47 30h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M49 30h.01M57 50h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M67 30h.01"/>
+<path stroke="#cc9d89" stroke-width="1.05" d="M36 31h.01"/>
+<path stroke="#60483b" stroke-width="1.05" d="M45 31h.01"/>
+<path stroke="#77523f" stroke-width="1.05" d="M51 31h.01M70 52h.01"/>
+<path stroke="#806251" stroke-width="1.05" d="M67 31h.01M59 79h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M80 31h.01M85 53h.01"/>
+<path stroke="#896456" stroke-width="1.05" d="M33 32h.01M47 71h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M41 32h.01M52 33h.01M54 63h.01M34 70h.01"/>
+<path stroke="#9c705f" stroke-width="1.05" d="M47 32h.01"/>
+<path stroke="#a0755f" stroke-width="1.05" d="M51 32h.01"/>
+<path stroke="#ae8271" stroke-width="1.05" d="M59 32h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M68 32h.01"/>
+<path stroke="#bf9680" stroke-width="1.05" d="M34 33h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M43 33h.01M30 35h.01M40 63h.01M38 65h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M47 33h.01M61 33h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M49 33h.01M30 63h.01"/>
+<path stroke="#ae8176" stroke-width="1.05" d="M63 33h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M73 33h.01M39 86h.01M46 89h.01"/>
+<path stroke="#403b32" stroke-width="1.05" d="M21 34h.01M35 80h.01"/>
+<path stroke="#d9b0a1" stroke-width="1.05" d="M45 34h.01"/>
+<path stroke="#d0a797" stroke-width="1.05" d="M47 34h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M60 34h.01M62 34h.01"/>
+<path stroke="#b68a7f" stroke-width="1.05" d="M63 34h.01M61 35h.01"/>
+<path stroke="#b28d7f" stroke-width="1.05" d="M64 34h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M72 34h.01M25 51h.01M34 77h.01M63 77h.01M62 78h.01"/>
+<path stroke="#775848" stroke-width="1.05" d="M27 35h.01"/>
+<path stroke="#ad887b" stroke-width="1.05" d="M65 35h.01M68 38h.01"/>
+<path stroke="#322d24" stroke-width="1.05" d="M74 35h.01M63 82h.01"/>
+<path stroke="#ddb5a6" stroke-width="1.05" d="M37 36h.01"/>
+<path stroke="#cca393" stroke-width="1.05" d="M48 36h.01"/>
+<path stroke="#bb8f84" stroke-width="1.05" d="M61 36h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M67 36h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M68 36h.01"/>
+<path stroke="#bf9077" stroke-width="1.05" d="M28 37h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M31 37h.01M33 65h.01M35 68h.01"/>
+<path stroke="#d59f8e" stroke-width="1.05" d="M34 37h.01"/>
+<path stroke="#e1b4a1" stroke-width="1.05" d="M47 37h.01"/>
+<path stroke="#cc9c8e" stroke-width="1.05" d="M51 37h.01"/>
+<path stroke="#c49284" stroke-width="1.05" d="M59 37h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M69 38h.01M69 39h.01"/>
+<path stroke="#977964" stroke-width="1.05" d="M26 39h.01M67 86h.01"/>
+<path stroke="#c89885" stroke-width="1.05" d="M30 39h.01"/>
+<path stroke="#dda898" stroke-width="1.05" d="M54 39h.01"/>
+<path stroke="#201a17" stroke-width="1.05" d="M73 39h.01M25 58h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M26 40h.01M64 86h.01M64 92h.01"/>
+<path stroke="#ddb6a1" stroke-width="1.05" d="M34 40h.01"/>
+<path stroke="#e6b8a6" stroke-width="1.05" d="M43 40h.01M47 61h.01M42 66h.01"/>
+<path stroke="#b69184" stroke-width="1.05" d="M62 40h.01M29 42h.01"/>
+<path stroke="#1b1417" stroke-width="1.05" d="M73 40h.01M24 44h.01"/>
+<path stroke="#69686d" stroke-width="1.05" d="M20 41h.01M78 49h.01"/>
+<path stroke="#c7a497" stroke-width="1.05" d="M35 41h.01"/>
+<path stroke="#c8a593" stroke-width="1.05" d="M37 41h.01"/>
+<path stroke="#d5ad98" stroke-width="1.05" d="M39 41h.01"/>
+<path stroke="#d0a893" stroke-width="1.05" d="M40 41h.01"/>
+<path stroke="#d9a58f" stroke-width="1.05" d="M43 41h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M51 41h.01M63 61h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M53 41h.01"/>
+<path stroke="#a98b7b" stroke-width="1.05" d="M60 41h.01"/>
+<path stroke="#927a6d" stroke-width="1.05" d="M65 41h.01"/>
+<path stroke="#a48c7f" stroke-width="1.05" d="M69 41h.01M70 43h.01"/>
+<path stroke="#a08076" stroke-width="1.05" d="M38 42h.01"/>
+<path stroke="#97776d" stroke-width="1.05" d="M39 42h.01M49 72h.01"/>
+<path stroke="#cc9680" stroke-width="1.05" d="M45 42h.01"/>
+<path stroke="#77635f" stroke-width="1.05" d="M68 42h.01"/>
+<path stroke="#d09c80" stroke-width="1.05" d="M49 43h.01"/>
+<path stroke="#7b7a80" stroke-width="1.05" d="M84 43h.01"/>
+<path stroke="#848389" stroke-width="1.05" d="M20 44h.01"/>
+<path stroke="#bb8b72" stroke-width="1.05" d="M48 44h.01"/>
+<path stroke="#80746d" stroke-width="1.05" d="M63 44h.01M24 47h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M84 44h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M19 45h.01"/>
+<path stroke="#96888d" stroke-width="1.05" d="M25 45h.01"/>
+<path stroke="#928584" stroke-width="1.05" d="M29 45h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M32 45h.01"/>
+<path stroke="#968989" stroke-width="1.05" d="M40 45h.01"/>
+<path stroke="#baaead" stroke-width="1.05" d="M43 45h.01"/>
+<path stroke="#a07464" stroke-width="1.05" d="M48 45h.01"/>
+<path stroke="#4e3d28" stroke-width="1.05" d="M63 45h.01M64 46h.01"/>
+<path stroke="#524132" stroke-width="1.05" d="M67 45h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M80 45h.01M81 45h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M83 45h.01"/>
+<path stroke="#727272" stroke-width="1.05" d="M13 46h.01"/>
+<path stroke="#dbdbdb" stroke-width="1.05" d="M17 46h.01"/>
+<path stroke="#3b2824" stroke-width="1.05" d="M30 46h.01"/>
+<path stroke="#3b2920" stroke-width="1.05" d="M34 46h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M35 46h.01M61 72h.01"/>
+<path stroke="#60544d" stroke-width="1.05" d="M43 46h.01M36 78h.01M46 87h.01"/>
+<path stroke="#9f9292" stroke-width="1.05" d="M45 46h.01"/>
+<path stroke="#ccc0c0" stroke-width="1.05" d="M48 46h.01"/>
+<path stroke="#5b564d" stroke-width="1.05" d="M72 46h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M26 47h.01M58 85h.01"/>
+<path stroke="#2e221b" stroke-width="1.05" d="M44 47h.01"/>
+<path stroke="#6d615b" stroke-width="1.05" d="M52 47h.01"/>
+<path stroke="#493924" stroke-width="1.05" d="M68 47h.01"/>
+<path stroke="#727176" stroke-width="1.05" d="M79 47h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M42 48h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M63 48h.01M65 50h.01"/>
+<path stroke="#45392d" stroke-width="1.05" d="M34 49h.01"/>
+<path stroke="#72665f" stroke-width="1.05" d="M47 49h.01"/>
+<path stroke="#6e5a56" stroke-width="1.05" d="M49 49h.01"/>
+<path stroke="#523a2d" stroke-width="1.05" d="M70 49h.01"/>
+<path stroke="#89888d" stroke-width="1.05" d="M13 50h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M15 50h.01M19 50h.01M24 56h.01M17 60h.01"/>
+<path stroke="#774531" stroke-width="1.05" d="M29 50h.01"/>
+<path stroke="#322e20" stroke-width="1.05" d="M38 50h.01"/>
+<path stroke="#373324" stroke-width="1.05" d="M41 50h.01"/>
+<path stroke="#5c3c32" stroke-width="1.05" d="M48 50h.01M43 72h.01"/>
+<path stroke="#523b28" stroke-width="1.05" d="M69 50h.01"/>
+<path stroke="#5c3d2d" stroke-width="1.05" d="M70 50h.01"/>
+<path stroke="#85543a" stroke-width="1.05" d="M28 51h.01"/>
+<path stroke="#5b423b" stroke-width="1.05" d="M47 51h.01M51 78h.01"/>
+<path stroke="#7c5744" stroke-width="1.05" d="M48 51h.01"/>
+<path stroke="#926756" stroke-width="1.05" d="M50 51h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M64 51h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M65 51h.01M59 52h.01M61 52h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M86 51h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M14 52h.01M20 64h.01"/>
+<path stroke="#7c513a" stroke-width="1.05" d="M27 52h.01"/>
+<path stroke="#9c6643" stroke-width="1.05" d="M31 52h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M38 52h.01M39 52h.01M38 72h.01"/>
+<path stroke="#64514d" stroke-width="1.05" d="M46 52h.01M52 52h.01"/>
+<path stroke="#372420" stroke-width="1.05" d="M57 52h.01"/>
+<path stroke="#573928" stroke-width="1.05" d="M67 52h.01M65 53h.01M66 53h.01M65 54h.01M66 55h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M77 52h.01M77 65h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M18 53h.01M79 62h.01"/>
+<path stroke="#a96d4c" stroke-width="1.05" d="M32 53h.01"/>
+<path stroke="#c89980" stroke-width="1.05" d="M51 53h.01M43 63h.01M35 95h.01"/>
+<path stroke="#774c36" stroke-width="1.05" d="M28 54h.01"/>
+<path stroke="#a56848" stroke-width="1.05" d="M32 54h.01"/>
+<path stroke="#976043" stroke-width="1.05" d="M34 54h.01"/>
+<path stroke="#452b24" stroke-width="1.05" d="M40 54h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M43 54h.01"/>
+<path stroke="#eabdab" stroke-width="1.05" d="M50 54h.01"/>
+<path stroke="#724e3b" stroke-width="1.05" d="M69 54h.01"/>
+<path stroke="#bf9c89" stroke-width="1.05" d="M26 55h.01"/>
+<path stroke="#694531" stroke-width="1.05" d="M28 55h.01"/>
+<path stroke="#734736" stroke-width="1.05" d="M36 55h.01M43 55h.01M41 56h.01"/>
+<path stroke="#e1ae98" stroke-width="1.05" d="M47 55h.01M46 59h.01"/>
+<path stroke="#492a1f" stroke-width="1.05" d="M57 55h.01M59 55h.01"/>
+<path stroke="#5c3628" stroke-width="1.05" d="M64 55h.01"/>
+<path stroke="#7c4a36" stroke-width="1.05" d="M37 56h.01"/>
+<path stroke="#c48d76" stroke-width="1.05" d="M46 56h.01"/>
+<path stroke="#805c48" stroke-width="1.05" d="M53 56h.01"/>
+<path stroke="#bf9c84" stroke-width="1.05" d="M27 57h.01"/>
+<path stroke="#4e2f1f" stroke-width="1.05" d="M44 57h.01"/>
+<path stroke="#493124" stroke-width="1.05" d="M64 57h.01"/>
+<path stroke="#a08171" stroke-width="1.05" d="M26 58h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M27 58h.01"/>
+<path stroke="#6e4231" stroke-width="1.05" d="M43 58h.01"/>
+<path stroke="#eac3b4" stroke-width="1.05" d="M48 58h.01"/>
+<path stroke="#f4e5dc" stroke-width="1.05" d="M49 58h.01"/>
+<path stroke="#c89f89" stroke-width="1.05" d="M27 59h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M33 59h.01"/>
+<path stroke="#855948" stroke-width="1.05" d="M34 59h.01"/>
+<path stroke="#6e4936" stroke-width="1.05" d="M38 59h.01"/>
+<path stroke="#eab6a6" stroke-width="1.05" d="M47 59h.01"/>
+<path stroke="#a57a63" stroke-width="1.05" d="M55 59h.01M41 61h.01M42 61h.01M33 68h.01M43 77h.01M44 92h.01"/>
+<path stroke="#b6937b" stroke-width="1.05" d="M70 59h.01M32 84h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M31 60h.01M29 61h.01M31 62h.01M62 66h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M36 60h.01M61 90h.01M42 93h.01M62 93h.01M44 94h.01M59 95h.01M61 95h.01M46 98h.01"/>
+<path stroke="#976c56" stroke-width="1.05" d="M41 60h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M45 60h.01M46 61h.01"/>
+<path stroke="#e6b2a1" stroke-width="1.05" d="M51 60h.01"/>
+<path stroke="#b78571" stroke-width="1.05" d="M37 61h.01M58 61h.01"/>
+<path stroke="#e1ad9d" stroke-width="1.05" d="M51 61h.01"/>
+<path stroke="#3b362d" stroke-width="1.05" d="M72 61h.01"/>
+<path stroke="#ae7c68" stroke-width="1.05" d="M40 62h.01"/>
+<path stroke="#cca38e" stroke-width="1.05" d="M54 62h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M61 62h.01"/>
+<path stroke="#d9a48f" stroke-width="1.05" d="M45 63h.01"/>
+<path stroke="#c89884" stroke-width="1.05" d="M52 63h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M61 63h.01"/>
+<path stroke="#c39380" stroke-width="1.05" d="M66 63h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M33 64h.01M34 64h.01"/>
+<path stroke="#726056" stroke-width="1.05" d="M27 65h.01M43 84h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M36 66h.01"/>
+<path stroke="#b2896d" stroke-width="1.05" d="M64 66h.01"/>
+<path stroke="#c4947b" stroke-width="1.05" d="M35 67h.01"/>
+<path stroke="#cc9c89" stroke-width="1.05" d="M37 67h.01"/>
+<path stroke="#bf9584" stroke-width="1.05" d="M60 67h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M71 67h.01"/>
+<path stroke="#846c5f" stroke-width="1.05" d="M30 68h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M65 68h.01M60 89h.01M58 90h.01M55 96h.01M56 98h.01M44 99h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M52 69h.01M59 87h.01"/>
+<path stroke="#4e4236" stroke-width="1.05" d="M71 69h.01"/>
+<path stroke="#a0877b" stroke-width="1.05" d="M41 70h.01"/>
+<path stroke="#8e6e64" stroke-width="1.05" d="M45 70h.01"/>
+<path stroke="#896a5f" stroke-width="1.05" d="M47 70h.01M50 72h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M64 70h.01M63 84h.01M66 90h.01M64 94h.01"/>
+<path stroke="#775f4d" stroke-width="1.05" d="M68 70h.01M62 84h.01"/>
+<path stroke="#5b4f49" stroke-width="1.05" d="M28 71h.01M35 78h.01"/>
+<path stroke="#a07b68" stroke-width="1.05" d="M34 71h.01M66 83h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M36 71h.01M47 82h.01"/>
+<path stroke="#8e685b" stroke-width="1.05" d="M46 71h.01"/>
+<path stroke="#92755f" stroke-width="1.05" d="M66 71h.01"/>
+<path stroke="#574b3f" stroke-width="1.05" d="M28 72h.01"/>
+<path stroke="#6e5b52" stroke-width="1.05" d="M32 72h.01M56 83h.01"/>
+<path stroke="#49372d" stroke-width="1.05" d="M40 72h.01"/>
+<path stroke="#896c56" stroke-width="1.05" d="M64 72h.01"/>
+<path stroke="#654c3f" stroke-width="1.05" d="M67 72h.01"/>
+<path stroke="#69574d" stroke-width="1.05" d="M30 73h.01M36 76h.01"/>
+<path stroke="#64594d" stroke-width="1.05" d="M30 74h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M34 74h.01"/>
+<path stroke="#977868" stroke-width="1.05" d="M35 74h.01"/>
+<path stroke="#c79d92" stroke-width="1.05" d="M46 74h.01"/>
+<path stroke="#a07971" stroke-width="1.05" d="M54 74h.01"/>
+<path stroke="#605549" stroke-width="1.05" d="M31 75h.01"/>
+<path stroke="#cc9a97" stroke-width="1.05" d="M49 75h.01"/>
+<path stroke="#ae807b" stroke-width="1.05" d="M50 75h.01"/>
+<path stroke="#b2867b" stroke-width="1.05" d="M55 75h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M31 76h.01"/>
+<path stroke="#a97e6d" stroke-width="1.05" d="M59 76h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M33 77h.01"/>
+<path stroke="#856656" stroke-width="1.05" d="M52 77h.01M53 77h.01M52 82h.01"/>
+<path stroke="#645852" stroke-width="1.05" d="M37 78h.01"/>
+<path stroke="#b28e7b" stroke-width="1.05" d="M41 78h.01"/>
+<path stroke="#6e4e44" stroke-width="1.05" d="M52 78h.01"/>
+<path stroke="#805c44" stroke-width="1.05" d="M54 79h.01M52 91h.01"/>
+<path stroke="#573f32" stroke-width="1.05" d="M51 80h.01"/>
+<path stroke="#856148" stroke-width="1.05" d="M55 80h.01M56 80h.01"/>
+<path stroke="#645344" stroke-width="1.05" d="M59 80h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M43 81h.01"/>
+<path stroke="#9b7e68" stroke-width="1.05" d="M67 81h.01M67 89h.01"/>
+<path stroke="#ba9784" stroke-width="1.05" d="M44 82h.01"/>
+<path stroke="#7b5c52" stroke-width="1.05" d="M51 82h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M53 82h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M51 84h.01"/>
+<path stroke="#c3a189" stroke-width="1.05" d="M31 85h.01"/>
+<path stroke="#6d6060" stroke-width="1.05" d="M43 85h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M50 85h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M54 85h.01"/>
+<path stroke="#443f36" stroke-width="1.05" d="M59 85h.01"/>
+<path stroke="#c8a085" stroke-width="1.05" d="M35 86h.01"/>
+<path stroke="#9b785f" stroke-width="1.05" d="M61 86h.01"/>
+<path stroke="#806856" stroke-width="1.05" d="M40 88h.01"/>
+<path stroke="#c7a085" stroke-width="1.05" d="M33 89h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M39 89h.01M41 92h.01"/>
+<path stroke="#9b7d6d" stroke-width="1.05" d="M68 89h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M46 90h.01"/>
+<path stroke="#d5a78f" stroke-width="1.05" d="M31 91h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M61 91h.01M62 91h.01M60 92h.01M43 95h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M48 92h.01M45 93h.01M56 94h.01M46 96h.01M47 99h.01"/>
+<path stroke="#92694d" stroke-width="1.05" d="M52 92h.01M52 93h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M55 92h.01"/>
+<path stroke="#cc9e80" stroke-width="1.05" d="M37 93h.01"/>
+<path stroke="#c39577" stroke-width="1.05" d="M37 95h.01"/>
+<path stroke="#a07756" stroke-width="1.05" d="M51 96h.01"/>
+<path stroke="#bf9072" stroke-width="1.05" d="M38 97h.01"/>
+<path stroke="#9c7351" stroke-width="1.05" d="M49 97h.01"/>
+<path stroke="#a57c5a" stroke-width="1.05" d="M51 98h.01"/>
+<path stroke="#b68e6d" stroke-width="1.05" d="M42 99h.01"/>
+</g>
+<g class="dots" style="animation-delay:350ms">
+<path stroke="#605a56" stroke-width="1.05" d="M47 3h.01M29 14h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M35 6h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M39 6h.01M33 8h.01M50 11h.01M58 13h.01M32 15h.01M50 17h.01M52 21h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M40 6h.01M43 6h.01M24 29h.01"/>
+<path stroke="#645d60" stroke-width="1.05" d="M47 6h.01M63 7h.01M67 14h.01M28 15h.01M24 28h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M56 6h.01M25 17h.01M81 35h.01"/>
+<path stroke="#80797b" stroke-width="1.05" d="M42 8h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M58 8h.01"/>
+<path stroke="#727272" stroke-width="1.05" d="M39 9h.01M86 53h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M57 9h.01M66 12h.01M33 14h.01M56 14h.01M30 17h.01M56 17h.01"/>
+<path stroke="#5b5552" stroke-width="1.05" d="M31 10h.01M41 84h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M54 10h.01M66 17h.01M39 21h.01M72 25h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M28 11h.01M30 20h.01M71 21h.01M24 23h.01M73 23h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M54 12h.01M32 19h.01M72 21h.01M41 85h.01"/>
+<path stroke="#6d6764" stroke-width="1.05" d="M57 12h.01M60 14h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M63 12h.01M67 19h.01M25 26h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M30 13h.01M62 14h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M45 13h.01M47 13h.01M51 13h.01M47 18h.01M57 24h.01M27 27h.01M40 86h.01"/>
+<path stroke="#645756" stroke-width="1.05" d="M53 13h.01M53 14h.01"/>
+<path stroke="#76706d" stroke-width="1.05" d="M54 14h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M33 15h.01M21 29h.01M71 29h.01M22 37h.01M25 44h.01"/>
+<path stroke="#766f72" stroke-width="1.05" d="M54 15h.01M23 20h.01M21 21h.01"/>
+<path stroke="#807372" stroke-width="1.05" d="M57 15h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M63 15h.01M58 22h.01M19 26h.01M23 47h.01M15 49h.01M23 49h.01M74 51h.01M84 56h.01M21 62h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M26 16h.01M24 18h.01M28 20h.01M40 23h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M32 16h.01M20 48h.01M82 51h.01M86 55h.01M83 59h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M35 16h.01M43 88h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M51 16h.01M39 19h.01M18 31h.01M81 49h.01M73 51h.01M73 55h.01M20 58h.01M79 58h.01M24 60h.01M21 61h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M63 16h.01M77 25h.01M14 48h.01M76 50h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M27 17h.01M17 31h.01M16 39h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M72 17h.01M77 38h.01M80 41h.01M75 43h.01M80 43h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M73 17h.01"/>
+<path stroke="#8d807f" stroke-width="1.05" d="M34 18h.01M25 46h.01M44 46h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M44 18h.01M44 19h.01M43 21h.01M58 27h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M55 18h.01M52 19h.01M55 20h.01M62 21h.01M63 26h.01M14 56h.01M23 59h.01M13 60h.01M15 64h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M61 18h.01M59 20h.01M16 42h.01M17 42h.01M19 57h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M62 18h.01M20 24h.01M17 28h.01M19 46h.01M74 48h.01M20 62h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M63 18h.01M75 21h.01M19 47h.01M23 48h.01M75 52h.01M82 53h.01M82 58h.01M19 60h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M45 19h.01M47 19h.01M48 19h.01M58 24h.01M69 25h.01M67 26h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M55 19h.01M66 22h.01M75 38h.01M81 55h.01M74 65h.01M25 66h.01M76 66h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M62 19h.01M56 23h.01M22 41h.01M74 55h.01M18 57h.01M24 57h.01M83 57h.01M14 60h.01"/>
+<path stroke="#847e7b" stroke-width="1.05" d="M29 20h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M44 20h.01M24 43h.01M24 54h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M47 20h.01M46 24h.01M60 28h.01M51 90h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M54 20h.01M75 41h.01M77 43h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M59 21h.01M74 41h.01M76 56h.01M25 62h.01M73 65h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M74 21h.01M66 24h.01M67 24h.01M78 33h.01M79 36h.01M80 56h.01M75 59h.01M22 66h.01"/>
+<path stroke="#69686d" stroke-width="1.05" d="M77 21h.01M83 48h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M52 22h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M23 23h.01M27 25h.01M25 29h.01M40 83h.01"/>
+<path stroke="#847776" stroke-width="1.05" d="M41 23h.01M62 44h.01M24 46h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M53 23h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M59 23h.01M80 40h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M31 24h.01M52 25h.01M71 27h.01M28 28h.01M72 29h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M34 24h.01"/>
+<path stroke="#453737" stroke-width="1.05" d="M36 24h.01"/>
+<path stroke="#726564" stroke-width="1.05" d="M41 24h.01M63 43h.01M47 48h.01"/>
+<path stroke="#5b4e4d" stroke-width="1.05" d="M43 24h.01"/>
+<path stroke="#403332" stroke-width="1.05" d="M47 24h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M69 24h.01M20 29h.01M22 36h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M21 25h.01M65 28h.01M72 28h.01M23 39h.01"/>
+<path stroke="#9b7c71" stroke-width="1.05" d="M37 25h.01"/>
+<path stroke="#3b2f29" stroke-width="1.05" d="M54 25h.01M67 28h.01M26 35h.01M53 90h.01"/>
+<path stroke="#251e1b" stroke-width="1.05" d="M34 26h.01M52 90h.01"/>
+<path stroke="#4e342d" stroke-width="1.05" d="M35 26h.01"/>
+<path stroke="#7b615f" stroke-width="1.05" d="M39 26h.01"/>
+<path stroke="#9b7764" stroke-width="1.05" d="M47 26h.01M44 81h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M49 26h.01M75 26h.01M29 27h.01M61 84h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M56 26h.01M70 31h.01M72 36h.01M42 46h.01M71 46h.01M33 78h.01"/>
+<path stroke="#242520" stroke-width="1.05" d="M62 26h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M44 27h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M50 27h.01M73 35h.01M72 62h.01M61 83h.01M56 88h.01M47 89h.01"/>
+<path stroke="#443f36" stroke-width="1.05" d="M75 27h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M76 27h.01M77 28h.01M79 38h.01M23 43h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M32 28h.01M46 68h.01M57 84h.01"/>
+<path stroke="#7b6864" stroke-width="1.05" d="M34 28h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M42 28h.01M37 77h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M55 28h.01M72 38h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M17 29h.01M17 33h.01M12 48h.01M85 49h.01M85 50h.01M21 52h.01"/>
+<path stroke="#8e6e64" stroke-width="1.05" d="M35 29h.01M50 83h.01"/>
+<path stroke="#574a49" stroke-width="1.05" d="M43 29h.01M69 30h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M62 29h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M17 30h.01M75 45h.01"/>
+<path stroke="#cc9d89" stroke-width="1.05" d="M36 30h.01M53 40h.01M52 57h.01"/>
+<path stroke="#775d56" stroke-width="1.05" d="M43 30h.01M49 84h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M50 30h.01M43 44h.01M55 52h.01M54 56h.01"/>
+<path stroke="#a07464" stroke-width="1.05" d="M29 31h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M38 31h.01M60 63h.01"/>
+<path stroke="#604232" stroke-width="1.05" d="M53 31h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M54 31h.01"/>
+<path stroke="#8e6956" stroke-width="1.05" d="M60 31h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M29 32h.01"/>
+<path stroke="#ae8176" stroke-width="1.05" d="M32 32h.01M53 75h.01"/>
+<path stroke="#9c715a" stroke-width="1.05" d="M53 32h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M57 32h.01M47 44h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M66 32h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M26 33h.01"/>
+<path stroke="#775848" stroke-width="1.05" d="M28 33h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M36 33h.01M45 33h.01M56 65h.01"/>
+<path stroke="#ae8271" stroke-width="1.05" d="M58 33h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M82 33h.01M16 36h.01M18 46h.01"/>
+<path stroke="#ddb5a6" stroke-width="1.05" d="M46 34h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M69 34h.01"/>
+<path stroke="#3b362d" stroke-width="1.05" d="M21 35h.01M72 47h.01"/>
+<path stroke="#d0a69c" stroke-width="1.05" d="M41 35h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M43 35h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M58 35h.01M58 36h.01"/>
+<path stroke="#6e5548" stroke-width="1.05" d="M71 35h.01M61 70h.01"/>
+<path stroke="#bf8e80" stroke-width="1.05" d="M53 36h.01"/>
+<path stroke="#bb897b" stroke-width="1.05" d="M56 36h.01"/>
+<path stroke="#bf8e7f" stroke-width="1.05" d="M57 36h.01"/>
+<path stroke="#ad887b" stroke-width="1.05" d="M65 36h.01M66 36h.01M67 37h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M27 37h.01M70 62h.01M41 95h.01"/>
+<path stroke="#c3947b" stroke-width="1.05" d="M32 37h.01M44 42h.01M41 76h.01"/>
+<path stroke="#ddaf9d" stroke-width="1.05" d="M49 37h.01"/>
+<path stroke="#bb8f84" stroke-width="1.05" d="M63 37h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M30 38h.01M29 39h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M31 38h.01M34 62h.01M42 63h.01"/>
+<path stroke="#eac3b4" stroke-width="1.05" d="M37 38h.01"/>
+<path stroke="#d0a18e" stroke-width="1.05" d="M52 38h.01"/>
+<path stroke="#d5a693" stroke-width="1.05" d="M55 38h.01M52 58h.01M53 60h.01M56 61h.01"/>
+<path stroke="#121212" stroke-width="1.05" d="M74 38h.01"/>
+<path stroke="#eabdab" stroke-width="1.05" d="M37 39h.01"/>
+<path stroke="#e6b8aa" stroke-width="1.05" d="M42 39h.01"/>
+<path stroke="#e6b1a1" stroke-width="1.05" d="M49 39h.01"/>
+<path stroke="#c4947b" stroke-width="1.05" d="M28 40h.01"/>
+<path stroke="#c39b80" stroke-width="1.05" d="M29 40h.01M29 62h.01M33 84h.01"/>
+<path stroke="#d9b0a1" stroke-width="1.05" d="M31 40h.01"/>
+<path stroke="#e1b4a1" stroke-width="1.05" d="M38 40h.01"/>
+<path stroke="#c89885" stroke-width="1.05" d="M56 40h.01M55 62h.01"/>
+<path stroke="#bf9b8e" stroke-width="1.05" d="M65 40h.01"/>
+<path stroke="#37363b" stroke-width="1.05" d="M75 40h.01"/>
+<path stroke="#d9a58f" stroke-width="1.05" d="M46 41h.01"/>
+<path stroke="#d9a48f" stroke-width="1.05" d="M52 41h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M70 41h.01M71 41h.01"/>
+<path stroke="#a48c7f" stroke-width="1.05" d="M32 42h.01"/>
+<path stroke="#9b8376" stroke-width="1.05" d="M35 42h.01"/>
+<path stroke="#897164" stroke-width="1.05" d="M57 42h.01"/>
+<path stroke="#64514d" stroke-width="1.05" d="M62 42h.01M55 44h.01"/>
+<path stroke="#80675f" stroke-width="1.05" d="M64 42h.01"/>
+<path stroke="#695652" stroke-width="1.05" d="M67 42h.01"/>
+<path stroke="#727176" stroke-width="1.05" d="M79 42h.01M85 45h.01M78 47h.01"/>
+<path stroke="#89888d" stroke-width="1.05" d="M83 42h.01M85 44h.01"/>
+<path stroke="#76757b" stroke-width="1.05" d="M20 43h.01"/>
+<path stroke="#8e746d" stroke-width="1.05" d="M31 43h.01"/>
+<path stroke="#b7866d" stroke-width="1.05" d="M46 43h.01M50 44h.01M34 66h.01"/>
+<path stroke="#bf9077" stroke-width="1.05" d="M51 43h.01"/>
+<path stroke="#b29484" stroke-width="1.05" d="M71 43h.01"/>
+<path stroke="#929292" stroke-width="1.05" d="M21 44h.01M16 46h.01"/>
+<path stroke="#968a84" stroke-width="1.05" d="M31 44h.01"/>
+<path stroke="#a57a63" stroke-width="1.05" d="M52 44h.01M48 65h.01M41 91h.01M42 92h.01"/>
+<path stroke="#9f9292" stroke-width="1.05" d="M57 44h.01M53 46h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M22 45h.01M20 49h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M33 45h.01M62 80h.01M61 81h.01"/>
+<path stroke="#a89692" stroke-width="1.05" d="M44 45h.01"/>
+<path stroke="#e3d7d6" stroke-width="1.05" d="M54 45h.01"/>
+<path stroke="#ccbabb" stroke-width="1.05" d="M55 45h.01"/>
+<path stroke="#494028" stroke-width="1.05" d="M65 45h.01"/>
+<path stroke="#969696" stroke-width="1.05" d="M21 46h.01"/>
+<path stroke="#573e36" stroke-width="1.05" d="M28 46h.01M52 53h.01"/>
+<path stroke="#322620" stroke-width="1.05" d="M36 46h.01"/>
+<path stroke="#52422d" stroke-width="1.05" d="M63 46h.01"/>
+<path stroke="#696969" stroke-width="1.05" d="M20 47h.01"/>
+<path stroke="#523a2d" stroke-width="1.05" d="M35 47h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M37 47h.01M32 49h.01M33 49h.01M34 51h.01M40 53h.01M42 53h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M38 47h.01M41 47h.01M42 47h.01M40 51h.01"/>
+<path stroke="#372c20" stroke-width="1.05" d="M39 47h.01"/>
+<path stroke="#4e3d28" stroke-width="1.05" d="M65 47h.01"/>
+<path stroke="#453b24" stroke-width="1.05" d="M66 47h.01"/>
+<path stroke="#7b6e6d" stroke-width="1.05" d="M48 48h.01"/>
+<path stroke="#453a29" stroke-width="1.05" d="M57 48h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M70 48h.01M33 51h.01"/>
+<path stroke="#322e20" stroke-width="1.05" d="M37 49h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M46 49h.01M46 50h.01M61 80h.01"/>
+<path stroke="#525157" stroke-width="1.05" d="M79 49h.01"/>
+<path stroke="#646369" stroke-width="1.05" d="M84 49h.01"/>
+<path stroke="#848484" stroke-width="1.05" d="M12 50h.01"/>
+<path stroke="#805036" stroke-width="1.05" d="M28 50h.01M28 52h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M62 50h.01M63 50h.01M43 51h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M86 50h.01M80 60h.01"/>
+<path stroke="#80563f" stroke-width="1.05" d="M31 51h.01M42 59h.01"/>
+<path stroke="#493924" stroke-width="1.05" d="M54 51h.01"/>
+<path stroke="#2e221b" stroke-width="1.05" d="M57 51h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M63 52h.01"/>
+<path stroke="#523f3b" stroke-width="1.05" d="M25 53h.01"/>
+<path stroke="#6e4936" stroke-width="1.05" d="M27 53h.01M35 54h.01"/>
+<path stroke="#976043" stroke-width="1.05" d="M33 53h.01"/>
+<path stroke="#a06e5a" stroke-width="1.05" d="M47 53h.01M38 60h.01"/>
+<path stroke="#ebd0bd" stroke-width="1.05" d="M48 53h.01"/>
+<path stroke="#3b2920" stroke-width="1.05" d="M56 53h.01M60 72h.01"/>
+<path stroke="#523b28" stroke-width="1.05" d="M60 53h.01"/>
+<path stroke="#523424" stroke-width="1.05" d="M63 53h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M72 53h.01M58 82h.01M58 83h.01"/>
+<path stroke="#523329" stroke-width="1.05" d="M36 54h.01M57 56h.01"/>
+<path stroke="#eacab9" stroke-width="1.05" d="M48 54h.01"/>
+<path stroke="#d9a48e" stroke-width="1.05" d="M51 54h.01"/>
+<path stroke="#65453b" stroke-width="1.05" d="M54 54h.01"/>
+<path stroke="#493124" stroke-width="1.05" d="M56 54h.01M58 57h.01"/>
+<path stroke="#402720" stroke-width="1.05" d="M58 54h.01"/>
+<path stroke="#f4e5dc" stroke-width="1.05" d="M49 55h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M52 55h.01M64 89h.01M39 90h.01"/>
+<path stroke="#6e4231" stroke-width="1.05" d="M32 56h.01"/>
+<path stroke="#85543a" stroke-width="1.05" d="M33 56h.01"/>
+<path stroke="#e6b8a6" stroke-width="1.05" d="M50 56h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M34 57h.01M42 58h.01"/>
+<path stroke="#8e5c48" stroke-width="1.05" d="M41 57h.01"/>
+<path stroke="#dda898" stroke-width="1.05" d="M51 57h.01"/>
+<path stroke="#492a1f" stroke-width="1.05" d="M59 57h.01"/>
+<path stroke="#4e3b32" stroke-width="1.05" d="M66 57h.01M51 67h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M67 57h.01"/>
+<path stroke="#b6937b" stroke-width="1.05" d="M71 57h.01"/>
+<path stroke="#806156" stroke-width="1.05" d="M35 58h.01M40 58h.01"/>
+<path stroke="#896a5f" stroke-width="1.05" d="M37 58h.01M50 70h.01"/>
+<path stroke="#806251" stroke-width="1.05" d="M39 58h.01M67 70h.01M58 80h.01M57 81h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M67 58h.01M31 61h.01"/>
+<path stroke="#774b3b" stroke-width="1.05" d="M35 59h.01"/>
+<path stroke="#895f48" stroke-width="1.05" d="M43 59h.01"/>
+<path stroke="#ae7d63" stroke-width="1.05" d="M57 59h.01"/>
+<path stroke="#cc977c" stroke-width="1.05" d="M59 59h.01"/>
+<path stroke="#976c56" stroke-width="1.05" d="M42 60h.01M45 79h.01"/>
+<path stroke="#eab6a6" stroke-width="1.05" d="M47 60h.01"/>
+<path stroke="#b2816d" stroke-width="1.05" d="M39 61h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M67 61h.01M41 74h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M35 62h.01M61 64h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M49 62h.01"/>
+<path stroke="#b78572" stroke-width="1.05" d="M37 63h.01"/>
+<path stroke="#d5a08a" stroke-width="1.05" d="M50 63h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M39 64h.01M37 65h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M52 64h.01M50 65h.01M66 66h.01M33 67h.01M65 67h.01M61 89h.01M63 92h.01M60 95h.01M60 96h.01"/>
+<path stroke="#bb9080" stroke-width="1.05" d="M39 66h.01"/>
+<path stroke="#c89e8e" stroke-width="1.05" d="M57 66h.01M58 66h.01M45 76h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M65 66h.01M62 92h.01M41 93h.01M42 97h.01"/>
+<path stroke="#49443b" stroke-width="1.05" d="M27 67h.01"/>
+<path stroke="#847268" stroke-width="1.05" d="M28 67h.01"/>
+<path stroke="#8e7568" stroke-width="1.05" d="M29 67h.01M37 70h.01"/>
+<path stroke="#c89f89" stroke-width="1.05" d="M38 67h.01M44 76h.01"/>
+<path stroke="#77645b" stroke-width="1.05" d="M28 68h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M31 68h.01"/>
+<path stroke="#846c5f" stroke-width="1.05" d="M45 68h.01"/>
+<path stroke="#a48676" stroke-width="1.05" d="M57 68h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M66 68h.01"/>
+<path stroke="#726056" stroke-width="1.05" d="M29 69h.01M30 69h.01M31 73h.01"/>
+<path stroke="#493632" stroke-width="1.05" d="M48 69h.01"/>
+<path stroke="#654b44" stroke-width="1.05" d="M55 69h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M63 69h.01M57 76h.01M46 81h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M66 69h.01M61 87h.01M66 88h.01M66 91h.01M65 93h.01"/>
+<path stroke="#97776d" stroke-width="1.05" d="M46 70h.01M39 77h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M42 71h.01M61 74h.01"/>
+<path stroke="#a57f71" stroke-width="1.05" d="M49 71h.01"/>
+<path stroke="#855f51" stroke-width="1.05" d="M53 71h.01"/>
+<path stroke="#805b4d" stroke-width="1.05" d="M54 71h.01"/>
+<path stroke="#6e4f3f" stroke-width="1.05" d="M57 71h.01M56 77h.01"/>
+<path stroke="#926e5a" stroke-width="1.05" d="M64 71h.01"/>
+<path stroke="#645344" stroke-width="1.05" d="M68 71h.01"/>
+<path stroke="#725a4d" stroke-width="1.05" d="M33 72h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M37 72h.01"/>
+<path stroke="#a07a6d" stroke-width="1.05" d="M53 72h.01"/>
+<path stroke="#8e685b" stroke-width="1.05" d="M54 72h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M34 73h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M37 73h.01M62 76h.01M63 76h.01"/>
+<path stroke="#855e56" stroke-width="1.05" d="M50 73h.01"/>
+<path stroke="#976868" stroke-width="1.05" d="M52 73h.01"/>
+<path stroke="#5b4336" stroke-width="1.05" d="M63 73h.01"/>
+<path stroke="#896c56" stroke-width="1.05" d="M64 73h.01"/>
+<path stroke="#856656" stroke-width="1.05" d="M66 73h.01M54 77h.01"/>
+<path stroke="#b68888" stroke-width="1.05" d="M51 74h.01"/>
+<path stroke="#b28484" stroke-width="1.05" d="M52 74h.01"/>
+<path stroke="#b28e7b" stroke-width="1.05" d="M39 75h.01M34 82h.01"/>
+<path stroke="#6e5b52" stroke-width="1.05" d="M37 76h.01"/>
+<path stroke="#a97d71" stroke-width="1.05" d="M50 76h.01"/>
+<path stroke="#a0755f" stroke-width="1.05" d="M44 78h.01"/>
+<path stroke="#9b785f" stroke-width="1.05" d="M58 78h.01M61 97h.01"/>
+<path stroke="#5b4f49" stroke-width="1.05" d="M35 79h.01"/>
+<path stroke="#77635f" stroke-width="1.05" d="M39 79h.01"/>
+<path stroke="#856148" stroke-width="1.05" d="M46 79h.01M47 91h.01"/>
+<path stroke="#8e6a51" stroke-width="1.05" d="M57 79h.01M46 91h.01"/>
+<path stroke="#725348" stroke-width="1.05" d="M50 81h.01"/>
+<path stroke="#574b3f" stroke-width="1.05" d="M60 81h.01"/>
+<path stroke="#b29072" stroke-width="1.05" d="M32 82h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M59 83h.01"/>
+<path stroke="#89776d" stroke-width="1.05" d="M45 85h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M63 86h.01"/>
+<path stroke="#d0a893" stroke-width="1.05" d="M31 87h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M39 87h.01"/>
+<path stroke="#977964" stroke-width="1.05" d="M67 87h.01"/>
+<path stroke="#977868" stroke-width="1.05" d="M68 87h.01"/>
+<path stroke="#d0a98f" stroke-width="1.05" d="M31 88h.01"/>
+<path stroke="#cca38e" stroke-width="1.05" d="M32 88h.01"/>
+<path stroke="#a07d5f" stroke-width="1.05" d="M59 89h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M36 90h.01M34 91h.01M36 91h.01"/>
+<path stroke="#60483b" stroke-width="1.05" d="M55 90h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M33 91h.01"/>
+<path stroke="#97735a" stroke-width="1.05" d="M45 91h.01"/>
+<path stroke="#9b795a" stroke-width="1.05" d="M56 91h.01"/>
+<path stroke="#976d51" stroke-width="1.05" d="M48 94h.01M49 94h.01"/>
+<path stroke="#896044" stroke-width="1.05" d="M49 95h.01"/>
+<path stroke="#bf9072" stroke-width="1.05" d="M37 96h.01M39 97h.01"/>
+<path stroke="#c39577" stroke-width="1.05" d="M40 96h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M45 96h.01M52 98h.01M54 98h.01M45 99h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M48 96h.01"/>
+<path stroke="#9c7351" stroke-width="1.05" d="M50 97h.01"/>
+<path stroke="#a07756" stroke-width="1.05" d="M50 98h.01"/>
+</g>
+<g class="dots" style="animation-delay:420ms">
+<path stroke="#6d6764" stroke-width="1.05" d="M46 3h.01M55 13h.01"/>
+<path stroke="#696360" stroke-width="1.05" d="M48 4h.01M41 9h.01"/>
+<path stroke="#524c49" stroke-width="1.05" d="M42 5h.01M27 13h.01M33 19h.01M41 26h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M48 5h.01M63 8h.01M31 11h.01M36 11h.01"/>
+<path stroke="#645e5b" stroke-width="1.05" d="M52 5h.01M30 11h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M53 5h.01M58 6h.01M34 8h.01M61 10h.01M42 11h.01"/>
+<path stroke="#645d60" stroke-width="1.05" d="M45 6h.01M48 10h.01M50 10h.01M55 12h.01M35 13h.01M37 18h.01M22 22h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M42 7h.01M36 13h.01M68 13h.01"/>
+<path stroke="#767676" stroke-width="1.05" d="M49 7h.01M28 16h.01"/>
+<path stroke="#726b6d" stroke-width="1.05" d="M57 7h.01M46 9h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M62 7h.01M22 27h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M62 8h.01M44 15h.01M82 32h.01M22 46h.01M22 51h.01"/>
+<path stroke="#76706d" stroke-width="1.05" d="M37 9h.01"/>
+<path stroke="#928b8d" stroke-width="1.05" d="M43 9h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M52 10h.01M61 14h.01M68 17h.01M52 18h.01M21 22h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M37 11h.01M76 40h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M49 11h.01M54 11h.01M28 24h.01M23 27h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M52 11h.01M65 13h.01M67 13h.01M40 16h.01M51 19h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M34 13h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M37 13h.01M53 19h.01M54 19h.01M80 50h.01M74 53h.01M77 54h.01M77 55h.01M21 56h.01M22 57h.01M20 59h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M35 14h.01M36 14h.01M40 17h.01M59 18h.01M35 21h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M51 14h.01M42 16h.01M37 22h.01M54 24h.01M55 24h.01"/>
+<path stroke="#5b5552" stroke-width="1.05" d="M58 14h.01"/>
+<path stroke="#7b6f69" stroke-width="1.05" d="M59 14h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M69 14h.01M24 16h.01M15 47h.01M81 62h.01M20 66h.01"/>
+<path stroke="#5b5a60" stroke-width="1.05" d="M70 14h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M38 15h.01M56 20h.01M64 22h.01M18 41h.01M82 56h.01M17 58h.01M21 59h.01M74 61h.01M73 64h.01M74 64h.01M23 66h.01M26 66h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M41 15h.01M16 41h.01M15 48h.01M80 59h.01M20 60h.01M20 63h.01M78 65h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M52 15h.01M63 23h.01M81 51h.01M76 52h.01M82 54h.01M18 58h.01M24 58h.01M25 67h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M62 15h.01M62 24h.01M18 42h.01M77 58h.01M15 62h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M39 16h.01M57 25h.01M62 25h.01M33 26h.01M65 26h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M41 16h.01"/>
+<path stroke="#6d656d" stroke-width="1.05" d="M46 16h.01"/>
+<path stroke="#57565b" stroke-width="1.05" d="M72 16h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M26 17h.01M18 26h.01M19 63h.01"/>
+<path stroke="#727272" stroke-width="1.05" d="M28 17h.01M80 30h.01M16 35h.01"/>
+<path stroke="#605a56" stroke-width="1.05" d="M34 17h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M35 17h.01M27 18h.01M30 21h.01M57 23h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M48 17h.01M76 23h.01M19 27h.01M23 46h.01M79 54h.01M13 61h.01M81 63h.01M17 64h.01M77 66h.01M25 68h.01"/>
+<path stroke="#605f64" stroke-width="1.05" d="M74 17h.01M79 41h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M41 18h.01M47 21h.01M51 26h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M49 18h.01M35 19h.01M40 21h.01M42 26h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M64 18h.01M84 41h.01M20 52h.01M21 55h.01M16 62h.01M21 67h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M68 18h.01M38 22h.01M68 22h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M56 19h.01M60 26h.01M79 31h.01M77 48h.01M73 53h.01M17 56h.01M15 57h.01M24 59h.01M74 66h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M35 20h.01"/>
+<path stroke="#37363b" stroke-width="1.05" d="M60 20h.01M81 40h.01M82 47h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M64 21h.01M23 41h.01M80 52h.01M15 53h.01M14 57h.01M15 58h.01M73 58h.01M22 61h.01M24 61h.01M77 61h.01M24 65h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M70 21h.01M71 23h.01M24 31h.01M22 33h.01"/>
+<path stroke="#57514d" stroke-width="1.05" d="M25 22h.01M61 43h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M31 22h.01M45 22h.01M44 23h.01M50 88h.01M53 89h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M65 22h.01M78 31h.01M79 33h.01M75 60h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M69 22h.01M75 25h.01M24 39h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M76 22h.01M77 39h.01M75 48h.01"/>
+<path stroke="#524544" stroke-width="1.05" d="M36 23h.01M40 28h.01M44 87h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M37 23h.01M29 25h.01M70 26h.01M69 27h.01M73 29h.01M24 37h.01M24 42h.01M37 83h.01M60 84h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M74 24h.01M73 27h.01M74 28h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M78 24h.01M81 42h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M22 25h.01M27 26h.01"/>
+<path stroke="#3b2824" stroke-width="1.05" d="M46 25h.01M32 47h.01"/>
+<path stroke="#3b2e2d" stroke-width="1.05" d="M45 26h.01M56 28h.01"/>
+<path stroke="#322524" stroke-width="1.05" d="M31 27h.01"/>
+<path stroke="#574440" stroke-width="1.05" d="M34 27h.01M54 55h.01M50 86h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M57 27h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M63 27h.01M57 28h.01M63 28h.01M58 29h.01M73 37h.01"/>
+<path stroke="#8e6e64" stroke-width="1.05" d="M37 28h.01"/>
+<path stroke="#775d56" stroke-width="1.05" d="M38 28h.01M65 42h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M39 28h.01M52 50h.01M49 87h.01"/>
+<path stroke="#77635f" stroke-width="1.05" d="M41 28h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M54 28h.01M57 30h.01M72 48h.01M72 50h.01M34 80h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M76 28h.01M19 31h.01M18 39h.01M74 39h.01M75 62h.01"/>
+<path stroke="#6e5548" stroke-width="1.05" d="M30 29h.01"/>
+<path stroke="#806251" stroke-width="1.05" d="M39 29h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M40 29h.01M72 52h.01M67 77h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M63 29h.01M55 56h.01M49 69h.01"/>
+<path stroke="#696969" stroke-width="1.05" d="M81 29h.01M78 64h.01"/>
+<path stroke="#695049" stroke-width="1.05" d="M28 30h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M33 30h.01M49 82h.01"/>
+<path stroke="#9b7764" stroke-width="1.05" d="M35 30h.01M34 72h.01"/>
+<path stroke="#493c3b" stroke-width="1.05" d="M44 30h.01M41 88h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M54 30h.01M55 30h.01M48 90h.01"/>
+<path stroke="#775848" stroke-width="1.05" d="M58 30h.01M55 77h.01"/>
+<path stroke="#694b3b" stroke-width="1.05" d="M60 30h.01M47 31h.01M53 78h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M70 30h.01M25 39h.01M68 75h.01M53 86h.01"/>
+<path stroke="#77574d" stroke-width="1.05" d="M44 31h.01M45 67h.01M55 70h.01"/>
+<path stroke="#7c5648" stroke-width="1.05" d="M48 31h.01"/>
+<path stroke="#523a2d" stroke-width="1.05" d="M55 31h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M58 31h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M71 31h.01"/>
+<path stroke="#9c715a" stroke-width="1.05" d="M52 32h.01"/>
+<path stroke="#7b7a80" stroke-width="1.05" d="M81 32h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M15 33h.01M83 35h.01M22 39h.01M84 52h.01M81 59h.01M18 62h.01"/>
+<path stroke="#60483b" stroke-width="1.05" d="M27 33h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M30 33h.01M37 33h.01M60 35h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M39 33h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M59 33h.01"/>
+<path stroke="#ad887b" stroke-width="1.05" d="M64 33h.01"/>
+<path stroke="#927464" stroke-width="1.05" d="M68 33h.01M70 55h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M71 33h.01M32 74h.01M62 77h.01M58 84h.01M53 85h.01"/>
+<path stroke="#725444" stroke-width="1.05" d="M27 34h.01"/>
+<path stroke="#cc9c89" stroke-width="1.05" d="M34 34h.01"/>
+<path stroke="#d5ac9c" stroke-width="1.05" d="M44 34h.01"/>
+<path stroke="#cca393" stroke-width="1.05" d="M48 34h.01M59 67h.01"/>
+<path stroke="#bf8e7f" stroke-width="1.05" d="M49 34h.01"/>
+<path stroke="#bb897b" stroke-width="1.05" d="M51 34h.01M55 36h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M29 35h.01M29 38h.01M50 64h.01"/>
+<path stroke="#d0a18e" stroke-width="1.05" d="M35 35h.01M65 60h.01"/>
+<path stroke="#d0a093" stroke-width="1.05" d="M44 35h.01M59 39h.01"/>
+<path stroke="#d0a797" stroke-width="1.05" d="M46 35h.01M47 36h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M66 35h.01"/>
+<path stroke="#807f84" stroke-width="1.05" d="M82 35h.01M86 45h.01"/>
+<path stroke="#bb8b72" stroke-width="1.05" d="M30 36h.01M47 64h.01M65 65h.01"/>
+<path stroke="#ddaea1" stroke-width="1.05" d="M36 36h.01"/>
+<path stroke="#d0a092" stroke-width="1.05" d="M49 36h.01"/>
+<path stroke="#bf8e80" stroke-width="1.05" d="M51 36h.01"/>
+<path stroke="#b68a7f" stroke-width="1.05" d="M60 36h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M70 36h.01M26 43h.01M45 82h.01"/>
+<path stroke="#bf9077" stroke-width="1.05" d="M29 37h.01M28 39h.01"/>
+<path stroke="#eac2b8" stroke-width="1.05" d="M38 37h.01"/>
+<path stroke="#e6b8a6" stroke-width="1.05" d="M48 37h.01M35 39h.01M45 39h.01"/>
+<path stroke="#493e32" stroke-width="1.05" d="M72 37h.01"/>
+<path stroke="#dda898" stroke-width="1.05" d="M35 38h.01"/>
+<path stroke="#e6beaf" stroke-width="1.05" d="M45 38h.01M39 39h.01"/>
+<path stroke="#cc9c8e" stroke-width="1.05" d="M58 38h.01M60 38h.01M58 39h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M61 38h.01M62 38h.01M59 66h.01"/>
+<path stroke="#d5a693" stroke-width="1.05" d="M32 39h.01M53 62h.01M41 66h.01M42 75h.01"/>
+<path stroke="#e2b4a1" stroke-width="1.05" d="M34 39h.01"/>
+<path stroke="#e1ad9d" stroke-width="1.05" d="M50 39h.01"/>
+<path stroke="#c89e8e" stroke-width="1.05" d="M61 39h.01M63 39h.01"/>
+<path stroke="#ddb5a6" stroke-width="1.05" d="M32 40h.01"/>
+<path stroke="#e2bba6" stroke-width="1.05" d="M36 40h.01"/>
+<path stroke="#e1b4a1" stroke-width="1.05" d="M37 40h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M52 40h.01M44 41h.01M64 60h.01"/>
+<path stroke="#cc9d89" stroke-width="1.05" d="M54 40h.01M54 59h.01"/>
+<path stroke="#c3a59b" stroke-width="1.05" d="M67 40h.01"/>
+<path stroke="#ad8f7f" stroke-width="1.05" d="M69 40h.01M59 41h.01"/>
+<path stroke="#927368" stroke-width="1.05" d="M62 41h.01M58 69h.01"/>
+<path stroke="#977d76" stroke-width="1.05" d="M67 41h.01"/>
+<path stroke="#b6937b" stroke-width="1.05" d="M27 42h.01"/>
+<path stroke="#bf9680" stroke-width="1.05" d="M43 42h.01M54 42h.01M40 76h.01"/>
+<path stroke="#d5a08a" stroke-width="1.05" d="M47 42h.01M61 61h.01"/>
+<path stroke="#d5a185" stroke-width="1.05" d="M48 42h.01M50 42h.01"/>
+<path stroke="#725f5b" stroke-width="1.05" d="M59 42h.01M40 43h.01M44 85h.01"/>
+<path stroke="#8e746d" stroke-width="1.05" d="M69 42h.01"/>
+<path stroke="#807372" stroke-width="1.05" d="M65 43h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M15 44h.01M18 47h.01"/>
+<path stroke="#b1a5a4" stroke-width="1.05" d="M37 44h.01M46 46h.01"/>
+<path stroke="#897c7b" stroke-width="1.05" d="M39 44h.01"/>
+<path stroke="#4e3a36" stroke-width="1.05" d="M42 44h.01"/>
+<path stroke="#805c48" stroke-width="1.05" d="M45 44h.01"/>
+<path stroke="#8e6956" stroke-width="1.05" d="M46 44h.01M32 68h.01"/>
+<path stroke="#7b6e6d" stroke-width="1.05" d="M56 44h.01M57 45h.01"/>
+<path stroke="#72665f" stroke-width="1.05" d="M65 44h.01M73 48h.01"/>
+<path stroke="#776a64" stroke-width="1.05" d="M66 44h.01M24 48h.01"/>
+<path stroke="#9b9496" stroke-width="1.05" d="M71 44h.01"/>
+<path stroke="#baaead" stroke-width="1.05" d="M27 45h.01"/>
+<path stroke="#ad9fa4" stroke-width="1.05" d="M28 45h.01"/>
+<path stroke="#a57a63" stroke-width="1.05" d="M49 45h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M62 45h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M38 46h.01M40 48h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M40 46h.01M55 50h.01"/>
+<path stroke="#d5c9c9" stroke-width="1.05" d="M50 46h.01"/>
+<path stroke="#d1c5c4" stroke-width="1.05" d="M51 46h.01"/>
+<path stroke="#bfb3b2" stroke-width="1.05" d="M52 46h.01"/>
+<path stroke="#4e3d28" stroke-width="1.05" d="M60 46h.01"/>
+<path stroke="#453b24" stroke-width="1.05" d="M67 46h.01"/>
+<path stroke="#493924" stroke-width="1.05" d="M68 46h.01M54 52h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M84 46h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M12 47h.01M86 47h.01M79 52h.01M21 53h.01M86 56h.01"/>
+<path stroke="#694531" stroke-width="1.05" d="M27 47h.01M29 49h.01"/>
+<path stroke="#726564" stroke-width="1.05" d="M47 47h.01"/>
+<path stroke="#897576" stroke-width="1.05" d="M49 47h.01"/>
+<path stroke="#7b6769" stroke-width="1.05" d="M50 47h.01"/>
+<path stroke="#453a29" stroke-width="1.05" d="M60 47h.01M63 49h.01M45 51h.01"/>
+<path stroke="#52422d" stroke-width="1.05" d="M69 47h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M13 48h.01M13 53h.01"/>
+<path stroke="#808080" stroke-width="1.05" d="M21 48h.01M86 52h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M58 48h.01M44 51h.01"/>
+<path stroke="#6d615b" stroke-width="1.05" d="M24 49h.01"/>
+<path stroke="#695d56" stroke-width="1.05" d="M25 49h.01"/>
+<path stroke="#57382d" stroke-width="1.05" d="M30 49h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M43 49h.01M56 49h.01M60 49h.01M41 51h.01M40 52h.01"/>
+<path stroke="#372c20" stroke-width="1.05" d="M44 49h.01M35 50h.01M36 50h.01"/>
+<path stroke="#5b4432" stroke-width="1.05" d="M71 49h.01"/>
+<path stroke="#5b4f49" stroke-width="1.05" d="M25 50h.01"/>
+<path stroke="#5c3c32" stroke-width="1.05" d="M31 50h.01"/>
+<path stroke="#573f32" stroke-width="1.05" d="M32 50h.01"/>
+<path stroke="#322620" stroke-width="1.05" d="M37 50h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M61 50h.01M66 50h.01M61 51h.01M63 51h.01"/>
+<path stroke="#646369" stroke-width="1.05" d="M84 50h.01"/>
+<path stroke="#848389" stroke-width="1.05" d="M12 51h.01"/>
+<path stroke="#6d6c72" stroke-width="1.05" d="M17 51h.01"/>
+<path stroke="#69686d" stroke-width="1.05" d="M18 51h.01"/>
+<path stroke="#805036" stroke-width="1.05" d="M27 51h.01"/>
+<path stroke="#89593f" stroke-width="1.05" d="M29 51h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M35 51h.01M39 53h.01M54 90h.01"/>
+<path stroke="#403529" stroke-width="1.05" d="M39 51h.01"/>
+<path stroke="#322d24" stroke-width="1.05" d="M72 51h.01"/>
+<path stroke="#7b7b7b" stroke-width="1.05" d="M12 52h.01"/>
+<path stroke="#4e3c2d" stroke-width="1.05" d="M53 52h.01"/>
+<path stroke="#efdacf" stroke-width="1.05" d="M49 53h.01M49 56h.01"/>
+<path stroke="#523329" stroke-width="1.05" d="M46 54h.01"/>
+<path stroke="#775144" stroke-width="1.05" d="M52 54h.01"/>
+<path stroke="#573928" stroke-width="1.05" d="M64 54h.01M67 56h.01M31 57h.01"/>
+<path stroke="#935c3f" stroke-width="1.05" d="M31 55h.01"/>
+<path stroke="#d9a493" stroke-width="1.05" d="M51 55h.01"/>
+<path stroke="#969696" stroke-width="1.05" d="M85 55h.01"/>
+<path stroke="#65402d" stroke-width="1.05" d="M30 56h.01"/>
+<path stroke="#693e2d" stroke-width="1.05" d="M31 56h.01M38 56h.01"/>
+<path stroke="#8e573a" stroke-width="1.05" d="M34 56h.01"/>
+<path stroke="#492a1f" stroke-width="1.05" d="M60 56h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M66 56h.01"/>
+<path stroke="#b28e7b" stroke-width="1.05" d="M28 57h.01"/>
+<path stroke="#97776d" stroke-width="1.05" d="M29 57h.01"/>
+<path stroke="#8a523a" stroke-width="1.05" d="M40 57h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M42 57h.01M48 81h.01M36 84h.01"/>
+<path stroke="#60473f" stroke-width="1.05" d="M43 57h.01"/>
+<path stroke="#eac3b4" stroke-width="1.05" d="M48 57h.01M48 60h.01"/>
+<path stroke="#f4dfd4" stroke-width="1.05" d="M49 57h.01"/>
+<path stroke="#eabcaf" stroke-width="1.05" d="M50 57h.01M50 58h.01M48 61h.01"/>
+<path stroke="#654b44" stroke-width="1.05" d="M57 57h.01"/>
+<path stroke="#523932" stroke-width="1.05" d="M65 57h.01"/>
+<path stroke="#a07b68" stroke-width="1.05" d="M30 58h.01M56 76h.01M66 92h.01"/>
+<path stroke="#806156" stroke-width="1.05" d="M32 58h.01"/>
+<path stroke="#eab7a2" stroke-width="1.05" d="M47 58h.01"/>
+<path stroke="#654c3f" stroke-width="1.05" d="M60 58h.01"/>
+<path stroke="#725348" stroke-width="1.05" d="M63 58h.01"/>
+<path stroke="#926e5a" stroke-width="1.05" d="M65 58h.01M59 78h.01"/>
+<path stroke="#574b3f" stroke-width="1.05" d="M72 58h.01M71 66h.01M32 75h.01M59 84h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M28 59h.01M69 59h.01M69 60h.01M30 61h.01M69 61h.01M30 62h.01M68 62h.01M31 63h.01M32 63h.01M41 77h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M30 59h.01M70 61h.01M35 69h.01"/>
+<path stroke="#7c513a" stroke-width="1.05" d="M41 59h.01"/>
+<path stroke="#d19c80" stroke-width="1.05" d="M61 59h.01"/>
+<path stroke="#c39a84" stroke-width="1.05" d="M67 59h.01M68 61h.01"/>
+<path stroke="#6e5b52" stroke-width="1.05" d="M26 60h.01M34 76h.01"/>
+<path stroke="#a5735f" stroke-width="1.05" d="M39 60h.01"/>
+<path stroke="#eac9bd" stroke-width="1.05" d="M49 60h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M57 60h.01M34 68h.01M64 90h.01"/>
+<path stroke="#c89f89" stroke-width="1.05" d="M66 60h.01"/>
+<path stroke="#ddaf9d" stroke-width="1.05" d="M52 61h.01"/>
+<path stroke="#d9aa98" stroke-width="1.05" d="M55 61h.01"/>
+<path stroke="#bf9c84" stroke-width="1.05" d="M27 62h.01"/>
+<path stroke="#cca48a" stroke-width="1.05" d="M28 62h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M46 62h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M63 62h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M35 63h.01M63 64h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M51 63h.01M33 92h.01"/>
+<path stroke="#c39380" stroke-width="1.05" d="M65 63h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M69 63h.01M68 64h.01"/>
+<path stroke="#bf977b" stroke-width="1.05" d="M29 64h.01M38 90h.01"/>
+<path stroke="#b78571" stroke-width="1.05" d="M36 64h.01"/>
+<path stroke="#6e4936" stroke-width="1.05" d="M54 64h.01"/>
+<path stroke="#c3947b" stroke-width="1.05" d="M65 64h.01"/>
+<path stroke="#b28f76" stroke-width="1.05" d="M29 65h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M62 65h.01"/>
+<path stroke="#b2896d" stroke-width="1.05" d="M68 65h.01M40 92h.01M42 98h.01"/>
+<path stroke="#9b7668" stroke-width="1.05" d="M45 66h.01M52 72h.01"/>
+<path stroke="#bb9080" stroke-width="1.05" d="M56 66h.01"/>
+<path stroke="#242520" stroke-width="1.05" d="M72 66h.01"/>
+<path stroke="#977964" stroke-width="1.05" d="M30 67h.01M67 84h.01"/>
+<path stroke="#b69280" stroke-width="1.05" d="M59 68h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M63 68h.01M63 89h.01"/>
+<path stroke="#6e5c4d" stroke-width="1.05" d="M70 68h.01"/>
+<path stroke="#5b5044" stroke-width="1.05" d="M27 69h.01"/>
+<path stroke="#726056" stroke-width="1.05" d="M28 69h.01M30 70h.01"/>
+<path stroke="#b69184" stroke-width="1.05" d="M39 69h.01"/>
+<path stroke="#8e6f5f" stroke-width="1.05" d="M62 69h.01M33 71h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M65 69h.01M62 88h.01M58 94h.01M60 94h.01M56 96h.01M58 96h.01M43 98h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M32 70h.01"/>
+<path stroke="#725a4d" stroke-width="1.05" d="M60 70h.01M63 70h.01M57 82h.01"/>
+<path stroke="#97735a" stroke-width="1.05" d="M66 70h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M30 71h.01M31 72h.01M38 74h.01"/>
+<path stroke="#926d5f" stroke-width="1.05" d="M48 71h.01"/>
+<path stroke="#49372d" stroke-width="1.05" d="M61 71h.01"/>
+<path stroke="#775f4d" stroke-width="1.05" d="M67 71h.01"/>
+<path stroke="#725952" stroke-width="1.05" d="M30 72h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M41 72h.01"/>
+<path stroke="#573e36" stroke-width="1.05" d="M42 72h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M70 72h.01"/>
+<path stroke="#80675f" stroke-width="1.05" d="M32 73h.01M48 82h.01M47 84h.01"/>
+<path stroke="#856656" stroke-width="1.05" d="M36 73h.01"/>
+<path stroke="#92655f" stroke-width="1.05" d="M49 73h.01"/>
+<path stroke="#7b6451" stroke-width="1.05" d="M67 73h.01"/>
+<path stroke="#605644" stroke-width="1.05" d="M29 74h.01"/>
+<path stroke="#80685b" stroke-width="1.05" d="M37 74h.01"/>
+<path stroke="#a98571" stroke-width="1.05" d="M39 74h.01"/>
+<path stroke="#ae807b" stroke-width="1.05" d="M53 74h.01M51 75h.01"/>
+<path stroke="#a4857b" stroke-width="1.05" d="M56 74h.01"/>
+<path stroke="#897068" stroke-width="1.05" d="M38 75h.01M44 84h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M63 75h.01M64 75h.01"/>
+<path stroke="#69574d" stroke-width="1.05" d="M35 76h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M43 76h.01"/>
+<path stroke="#a57968" stroke-width="1.05" d="M52 76h.01"/>
+<path stroke="#4e4236" stroke-width="1.05" d="M68 76h.01"/>
+<path stroke="#9b7d6d" stroke-width="1.05" d="M45 77h.01"/>
+<path stroke="#695848" stroke-width="1.05" d="M32 78h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M50 78h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M37 79h.01M56 85h.01"/>
+<path stroke="#724e3b" stroke-width="1.05" d="M52 79h.01"/>
+<path stroke="#605352" stroke-width="1.05" d="M38 80h.01"/>
+<path stroke="#4e4040" stroke-width="1.05" d="M39 80h.01"/>
+<path stroke="#926f56" stroke-width="1.05" d="M44 80h.01"/>
+<path stroke="#926851" stroke-width="1.05" d="M46 80h.01"/>
+<path stroke="#9b7e68" stroke-width="1.05" d="M67 80h.01"/>
+<path stroke="#8e685b" stroke-width="1.05" d="M47 81h.01"/>
+<path stroke="#60544d" stroke-width="1.05" d="M41 82h.01M42 83h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M59 82h.01"/>
+<path stroke="#92755f" stroke-width="1.05" d="M64 82h.01"/>
+<path stroke="#9b7c71" stroke-width="1.05" d="M46 83h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M65 83h.01M64 84h.01M65 86h.01M65 88h.01"/>
+<path stroke="#846c5f" stroke-width="1.05" d="M50 84h.01"/>
+<path stroke="#7b625b" stroke-width="1.05" d="M47 85h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M61 85h.01"/>
+<path stroke="#9b785f" stroke-width="1.05" d="M62 85h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M63 85h.01M60 88h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M32 86h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M37 86h.01"/>
+<path stroke="#6d6060" stroke-width="1.05" d="M44 86h.01"/>
+<path stroke="#5b4a3b" stroke-width="1.05" d="M60 86h.01"/>
+<path stroke="#d0a98f" stroke-width="1.05" d="M30 87h.01"/>
+<path stroke="#a9856d" stroke-width="1.05" d="M37 87h.01"/>
+<path stroke="#5b4e4d" stroke-width="1.05" d="M47 87h.01"/>
+<path stroke="#373229" stroke-width="1.05" d="M49 88h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M61 88h.01M60 90h.01M46 92h.01M58 92h.01M54 97h.01M48 98h.01M55 98h.01"/>
+<path stroke="#d9ab93" stroke-width="1.05" d="M30 89h.01"/>
+<path stroke="#d5a78e" stroke-width="1.05" d="M32 90h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M63 90h.01M59 93h.01"/>
+<path stroke="#cc9e81" stroke-width="1.05" d="M37 91h.01"/>
+<path stroke="#775944" stroke-width="1.05" d="M50 91h.01"/>
+<path stroke="#cc9e80" stroke-width="1.05" d="M37 92h.01"/>
+<path stroke="#c89a7c" stroke-width="1.05" d="M39 93h.01M36 94h.01"/>
+<path stroke="#976d51" stroke-width="1.05" d="M53 93h.01M47 95h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M54 93h.01M49 96h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M57 93h.01M54 94h.01M55 94h.01M53 95h.01M47 97h.01"/>
+<path stroke="#c39577" stroke-width="1.05" d="M38 96h.01"/>
+<path stroke="#a07d5f" stroke-width="1.05" d="M61 96h.01M62 96h.01"/>
+<path stroke="#bf9072" stroke-width="1.05" d="M41 98h.01"/>
+</g>
+<g class="dots" style="animation-delay:490ms">
+<path stroke="#5b5552" stroke-width="1.05" d="M48 3h.01M56 11h.01M42 86h.01"/>
+<path stroke="#5b5457" stroke-width="1.05" d="M50 4h.01M50 5h.01M56 10h.01M58 10h.01M46 11h.01M47 11h.01M69 16h.01M25 28h.01"/>
+<path stroke="#80797b" stroke-width="1.05" d="M54 6h.01M46 8h.01M51 21h.01"/>
+<path stroke="#6d6669" stroke-width="1.05" d="M55 6h.01M38 7h.01M41 7h.01M64 9h.01M60 10h.01M54 13h.01M38 23h.01M24 25h.01"/>
+<path stroke="#7b7476" stroke-width="1.05" d="M39 7h.01M47 10h.01"/>
+<path stroke="#6d656d" stroke-width="1.05" d="M40 7h.01"/>
+<path stroke="#575052" stroke-width="1.05" d="M45 7h.01M42 14h.01M25 24h.01M51 24h.01M23 25h.01"/>
+<path stroke="#696969" stroke-width="1.05" d="M51 7h.01M16 32h.01M16 37h.01M15 41h.01M12 49h.01"/>
+<path stroke="#766f72" stroke-width="1.05" d="M56 7h.01M62 11h.01M35 12h.01"/>
+<path stroke="#807276" stroke-width="1.05" d="M47 8h.01"/>
+<path stroke="#7b7b7b" stroke-width="1.05" d="M50 8h.01M44 9h.01M11 51h.01"/>
+<path stroke="#575757" stroke-width="1.05" d="M53 8h.01M69 13h.01M30 14h.01M27 15h.01M15 34h.01M13 47h.01M79 61h.01"/>
+<path stroke="#645e5b" stroke-width="1.05" d="M32 9h.01M29 23h.01M24 30h.01"/>
+<path stroke="#60595b" stroke-width="1.05" d="M33 9h.01M30 12h.01M67 12h.01"/>
+<path stroke="#727176" stroke-width="1.05" d="M34 9h.01M82 40h.01"/>
+<path stroke="#847776" stroke-width="1.05" d="M48 9h.01M56 15h.01"/>
+<path stroke="#645d60" stroke-width="1.05" d="M51 9h.01"/>
+<path stroke="#4e4649" stroke-width="1.05" d="M55 9h.01M46 14h.01M65 15h.01M66 16h.01M21 23h.01M40 85h.01"/>
+<path stroke="#524b4d" stroke-width="1.05" d="M41 10h.01M57 11h.01M65 12h.01M62 13h.01"/>
+<path stroke="#443d40" stroke-width="1.05" d="M38 11h.01M24 20h.01"/>
+<path stroke="#242424" stroke-width="1.05" d="M38 13h.01M38 14h.01M73 20h.01M64 25h.01M59 27h.01M74 42h.01M13 59h.01M17 59h.01M26 67h.01"/>
+<path stroke="#696264" stroke-width="1.05" d="M61 13h.01M31 17h.01M50 19h.01M27 21h.01"/>
+<path stroke="#404040" stroke-width="1.05" d="M63 13h.01M58 18h.01M75 51h.01M17 54h.01M19 58h.01"/>
+<path stroke="#5b5b5b" stroke-width="1.05" d="M27 14h.01M80 27h.01M78 62h.01"/>
+<path stroke="#646464" stroke-width="1.05" d="M64 14h.01M18 45h.01"/>
+<path stroke="#40393b" stroke-width="1.05" d="M43 15h.01"/>
+<path stroke="#4d4c52" stroke-width="1.05" d="M70 15h.01M79 27h.01M75 44h.01M76 46h.01M75 47h.01"/>
+<path stroke="#494244" stroke-width="1.05" d="M44 16h.01M67 20h.01M71 20h.01M54 23h.01M25 32h.01"/>
+<path stroke="#373737" stroke-width="1.05" d="M64 16h.01M60 17h.01M59 19h.01M65 20h.01M59 22h.01M22 40h.01M84 55h.01M78 58h.01M78 59h.01M22 68h.01"/>
+<path stroke="#494340" stroke-width="1.05" d="M70 16h.01M70 18h.01M71 19h.01M72 24h.01M73 25h.01"/>
+<path stroke="#3b3437" stroke-width="1.05" d="M36 17h.01M66 21h.01"/>
+<path stroke="#292224" stroke-width="1.05" d="M42 17h.01M42 20h.01M48 22h.01"/>
+<path stroke="#3b3b3b" stroke-width="1.05" d="M47 17h.01M79 30h.01M19 41h.01M75 54h.01M19 55h.01M82 62h.01"/>
+<path stroke="#6d6d6d" stroke-width="1.05" d="M25 18h.01M22 47h.01"/>
+<path stroke="#76706d" stroke-width="1.05" d="M30 18h.01"/>
+<path stroke="#8d807f" stroke-width="1.05" d="M33 18h.01"/>
+<path stroke="#202020" stroke-width="1.05" d="M40 18h.01M80 53h.01M79 56h.01M22 62h.01M74 63h.01M75 65h.01"/>
+<path stroke="#2e2e2e" stroke-width="1.05" d="M56 18h.01M61 21h.01M62 23h.01M20 27h.01M14 49h.01M15 51h.01M80 51h.01M15 52h.01M74 56h.01M76 59h.01M17 65h.01"/>
+<path stroke="#847e7b" stroke-width="1.05" d="M24 19h.01"/>
+<path stroke="#251d20" stroke-width="1.05" d="M38 19h.01M31 26h.01"/>
+<path stroke="#373032" stroke-width="1.05" d="M49 19h.01"/>
+<path stroke="#323232" stroke-width="1.05" d="M61 19h.01M78 27h.01M18 30h.01M81 39h.01M16 52h.01M83 62h.01M79 65h.01"/>
+<path stroke="#7b7572" stroke-width="1.05" d="M22 20h.01"/>
+<path stroke="#4e4744" stroke-width="1.05" d="M33 20h.01M23 22h.01M72 22h.01M23 34h.01"/>
+<path stroke="#6d615b" stroke-width="1.05" d="M25 21h.01"/>
+<path stroke="#443e3b" stroke-width="1.05" d="M32 21h.01M30 23h.01M22 24h.01M70 24h.01M44 28h.01M44 29h.01M21 33h.01M38 83h.01"/>
+<path stroke="#2e2729" stroke-width="1.05" d="M49 21h.01M76 25h.01"/>
+<path stroke="#37312d" stroke-width="1.05" d="M30 22h.01M70 22h.01M28 26h.01M74 26h.01M65 27h.01M72 30h.01M23 40h.01M36 82h.01M53 87h.01"/>
+<path stroke="#403a37" stroke-width="1.05" d="M49 22h.01M68 23h.01M72 23h.01M56 24h.01M22 38h.01M38 82h.01M44 88h.01"/>
+<path stroke="#89837f" stroke-width="1.05" d="M51 22h.01"/>
+<path stroke="#444444" stroke-width="1.05" d="M60 22h.01M78 52h.01"/>
+<path stroke="#292929" stroke-width="1.05" d="M63 22h.01M64 26h.01M15 56h.01M74 57h.01M14 59h.01M15 59h.01"/>
+<path stroke="#3b3532" stroke-width="1.05" d="M31 23h.01M68 24h.01M64 27h.01M45 29h.01M72 31h.01M24 36h.01M24 38h.01M37 82h.01"/>
+<path stroke="#322c29" stroke-width="1.05" d="M48 24h.01M42 27h.01M19 29h.01M74 30h.01M73 31h.01M42 88h.01"/>
+<path stroke="#292320" stroke-width="1.05" d="M75 24h.01M49 29h.01M52 29h.01M51 89h.01"/>
+<path stroke="#322620" stroke-width="1.05" d="M35 25h.01M55 48h.01"/>
+<path stroke="#84716d" stroke-width="1.05" d="M39 25h.01"/>
+<path stroke="#695c5b" stroke-width="1.05" d="M40 25h.01"/>
+<path stroke="#2e2824" stroke-width="1.05" d="M56 25h.01M73 32h.01M43 89h.01M54 89h.01"/>
+<path stroke="#322b2e" stroke-width="1.05" d="M20 26h.01M66 26h.01"/>
+<path stroke="#977164" stroke-width="1.05" d="M37 26h.01M31 30h.01"/>
+<path stroke="#49372d" stroke-width="1.05" d="M46 26h.01M31 28h.01M48 67h.01"/>
+<path stroke="#40342d" stroke-width="1.05" d="M48 26h.01M54 29h.01M72 41h.01"/>
+<path stroke="#3b2e2d" stroke-width="1.05" d="M52 26h.01"/>
+<path stroke="#897068" stroke-width="1.05" d="M38 27h.01M32 43h.01"/>
+<path stroke="#524544" stroke-width="1.05" d="M41 27h.01"/>
+<path stroke="#4e3a36" stroke-width="1.05" d="M46 27h.01"/>
+<path stroke="#57453b" stroke-width="1.05" d="M47 27h.01M64 29h.01M58 88h.01"/>
+<path stroke="#4d4d4d" stroke-width="1.05" d="M18 28h.01M80 32h.01M77 37h.01M86 49h.01M16 51h.01M83 52h.01M17 53h.01M78 61h.01"/>
+<path stroke="#493c3b" stroke-width="1.05" d="M29 28h.01"/>
+<path stroke="#20211b" stroke-width="1.05" d="M59 28h.01"/>
+<path stroke="#525252" stroke-width="1.05" d="M16 29h.01M82 50h.01"/>
+<path stroke="#7b5c52" stroke-width="1.05" d="M31 29h.01"/>
+<path stroke="#a07a6d" stroke-width="1.05" d="M36 29h.01"/>
+<path stroke="#846b64" stroke-width="1.05" d="M42 29h.01M57 69h.01"/>
+<path stroke="#695144" stroke-width="1.05" d="M66 29h.01"/>
+<path stroke="#1b1b1b" stroke-width="1.05" d="M77 29h.01M18 37h.01M25 60h.01M22 64h.01"/>
+<path stroke="#171717" stroke-width="1.05" d="M19 30h.01M19 32h.01M74 37h.01M22 63h.01"/>
+<path stroke="#a5806d" stroke-width="1.05" d="M30 30h.01M70 35h.01M59 77h.01"/>
+<path stroke="#bb8a76" stroke-width="1.05" d="M38 30h.01M36 62h.01M37 62h.01M59 62h.01"/>
+<path stroke="#a97e6d" stroke-width="1.05" d="M39 30h.01M57 33h.01M54 76h.01"/>
+<path stroke="#3b2f29" stroke-width="1.05" d="M52 30h.01M45 90h.01"/>
+<path stroke="#a98571" stroke-width="1.05" d="M32 31h.01M62 68h.01"/>
+<path stroke="#7c5648" stroke-width="1.05" d="M43 31h.01"/>
+<path stroke="#7c5744" stroke-width="1.05" d="M49 31h.01M46 78h.01M53 79h.01"/>
+<path stroke="#6e483b" stroke-width="1.05" d="M52 31h.01M49 50h.01M34 53h.01"/>
+<path stroke="#97725f" stroke-width="1.05" d="M59 31h.01M60 77h.01M58 79h.01"/>
+<path stroke="#7b6356" stroke-width="1.05" d="M64 31h.01M47 77h.01M61 77h.01"/>
+<path stroke="#8e685b" stroke-width="1.05" d="M66 31h.01M43 71h.01"/>
+<path stroke="#b28776" stroke-width="1.05" d="M34 32h.01"/>
+<path stroke="#ae8271" stroke-width="1.05" d="M45 32h.01M31 33h.01M38 33h.01"/>
+<path stroke="#a07464" stroke-width="1.05" d="M46 32h.01M49 32h.01"/>
+<path stroke="#b68b7b" stroke-width="1.05" d="M42 33h.01M36 34h.01M59 35h.01M57 62h.01M41 63h.01"/>
+<path stroke="#b28871" stroke-width="1.05" d="M50 33h.01M36 65h.01M64 68h.01"/>
+<path stroke="#ae836d" stroke-width="1.05" d="M54 33h.01M42 77h.01M64 88h.01"/>
+<path stroke="#493d36" stroke-width="1.05" d="M72 33h.01M72 60h.01M48 87h.01"/>
+<path stroke="#bf8e80" stroke-width="1.05" d="M37 34h.01"/>
+<path stroke="#606060" stroke-width="1.05" d="M15 35h.01"/>
+<path stroke="#cc9c8e" stroke-width="1.05" d="M36 35h.01M56 39h.01"/>
+<path stroke="#bb9080" stroke-width="1.05" d="M50 35h.01M56 41h.01"/>
+<path stroke="#bb897b" stroke-width="1.05" d="M57 35h.01"/>
+<path stroke="#c8927b" stroke-width="1.05" d="M29 36h.01"/>
+<path stroke="#c89980" stroke-width="1.05" d="M32 36h.01M35 94h.01"/>
+<path stroke="#d0a28a" stroke-width="1.05" d="M33 36h.01M36 89h.01"/>
+<path stroke="#d5a693" stroke-width="1.05" d="M34 36h.01M65 61h.01M44 75h.01"/>
+<path stroke="#ad8976" stroke-width="1.05" d="M69 36h.01M70 37h.01M31 59h.01"/>
+<path stroke="#5b4336" stroke-width="1.05" d="M26 37h.01M62 73h.01"/>
+<path stroke="#e1b3a6" stroke-width="1.05" d="M36 37h.01"/>
+<path stroke="#eac8c1" stroke-width="1.05" d="M39 37h.01"/>
+<path stroke="#e2c0b3" stroke-width="1.05" d="M43 37h.01"/>
+<path stroke="#c39284" stroke-width="1.05" d="M54 37h.01"/>
+<path stroke="#a07b68" stroke-width="1.05" d="M71 37h.01M66 80h.01"/>
+<path stroke="#453832" stroke-width="1.05" d="M25 38h.01M72 42h.01M55 86h.01M54 87h.01"/>
+<path stroke="#b68d72" stroke-width="1.05" d="M27 38h.01M69 64h.01M32 66h.01"/>
+<path stroke="#bf9076" stroke-width="1.05" d="M28 38h.01"/>
+<path stroke="#c89885" stroke-width="1.05" d="M32 38h.01M66 62h.01"/>
+<path stroke="#e1baaa" stroke-width="1.05" d="M43 38h.01"/>
+<path stroke="#e1b4a1" stroke-width="1.05" d="M49 38h.01"/>
+<path stroke="#cc9c89" stroke-width="1.05" d="M53 38h.01"/>
+<path stroke="#c89789" stroke-width="1.05" d="M57 38h.01"/>
+<path stroke="#403f44" stroke-width="1.05" d="M76 38h.01"/>
+<path stroke="#b29072" stroke-width="1.05" d="M27 39h.01"/>
+<path stroke="#e6beaf" stroke-width="1.05" d="M40 39h.01"/>
+<path stroke="#e6b8aa" stroke-width="1.05" d="M43 39h.01"/>
+<path stroke="#494949" stroke-width="1.05" d="M83 39h.01M19 61h.01"/>
+<path stroke="#493e32" stroke-width="1.05" d="M25 40h.01"/>
+<path stroke="#b28f76" stroke-width="1.05" d="M27 40h.01M32 83h.01"/>
+<path stroke="#b6937b" stroke-width="1.05" d="M27 41h.01"/>
+<path stroke="#c39b80" stroke-width="1.05" d="M28 41h.01M29 63h.01M33 85h.01M33 86h.01M35 93h.01"/>
+<path stroke="#d5b3a1" stroke-width="1.05" d="M30 41h.01"/>
+<path stroke="#c8a497" stroke-width="1.05" d="M34 41h.01"/>
+<path stroke="#cca393" stroke-width="1.05" d="M38 41h.01"/>
+<path stroke="#d9aa98" stroke-width="1.05" d="M41 41h.01M52 62h.01"/>
+<path stroke="#c89884" stroke-width="1.05" d="M54 41h.01M64 59h.01"/>
+<path stroke="#9b7c71" stroke-width="1.05" d="M61 41h.01M63 41h.01"/>
+<path stroke="#a0867f" stroke-width="1.05" d="M68 41h.01"/>
+<path stroke="#49484e" stroke-width="1.05" d="M81 41h.01M80 42h.01M79 50h.01"/>
+<path stroke="#ad8e84" stroke-width="1.05" d="M31 42h.01"/>
+<path stroke="#9b8376" stroke-width="1.05" d="M33 42h.01"/>
+<path stroke="#a48c7f" stroke-width="1.05" d="M34 42h.01"/>
+<path stroke="#a98a7f" stroke-width="1.05" d="M37 42h.01"/>
+<path stroke="#cc9680" stroke-width="1.05" d="M46 42h.01"/>
+<path stroke="#d9a58a" stroke-width="1.05" d="M49 42h.01"/>
+<path stroke="#a08171" stroke-width="1.05" d="M56 42h.01"/>
+<path stroke="#6e5b52" stroke-width="1.05" d="M58 42h.01M26 53h.01M27 55h.01"/>
+<path stroke="#444349" stroke-width="1.05" d="M77 42h.01M75 50h.01"/>
+<path stroke="#76757b" stroke-width="1.05" d="M82 42h.01"/>
+<path stroke="#8e7568" stroke-width="1.05" d="M30 43h.01"/>
+<path stroke="#6e5a56" stroke-width="1.05" d="M35 43h.01"/>
+<path stroke="#695d56" stroke-width="1.05" d="M37 43h.01M28 70h.01"/>
+<path stroke="#654c3f" stroke-width="1.05" d="M42 43h.01"/>
+<path stroke="#cc977c" stroke-width="1.05" d="M50 43h.01"/>
+<path stroke="#a97e68" stroke-width="1.05" d="M53 43h.01M32 67h.01M62 87h.01M43 91h.01"/>
+<path stroke="#1b1c17" stroke-width="1.05" d="M73 43h.01"/>
+<path stroke="#646369" stroke-width="1.05" d="M82 43h.01"/>
+<path stroke="#c39a85" stroke-width="1.05" d="M27 44h.01M67 60h.01"/>
+<path stroke="#b6a9a9" stroke-width="1.05" d="M34 44h.01M36 44h.01"/>
+<path stroke="#bf8f76" stroke-width="1.05" d="M49 44h.01"/>
+<path stroke="#605f64" stroke-width="1.05" d="M86 44h.01"/>
+<path stroke="#727272" stroke-width="1.05" d="M13 45h.01M13 52h.01"/>
+<path stroke="#898989" stroke-width="1.05" d="M16 45h.01"/>
+<path stroke="#c8c8c8" stroke-width="1.05" d="M17 45h.01"/>
+<path stroke="#ada09f" stroke-width="1.05" d="M41 45h.01"/>
+<path stroke="#977d76" stroke-width="1.05" d="M45 45h.01"/>
+<path stroke="#5b4a3b" stroke-width="1.05" d="M68 45h.01"/>
+<path stroke="#3b3a40" stroke-width="1.05" d="M77 45h.01M80 47h.01"/>
+<path stroke="#767676" stroke-width="1.05" d="M20 46h.01M22 49h.01"/>
+<path stroke="#493029" stroke-width="1.05" d="M29 46h.01"/>
+<path stroke="#453229" stroke-width="1.05" d="M32 46h.01"/>
+<path stroke="#2e2920" stroke-width="1.05" d="M39 46h.01M43 47h.01"/>
+<path stroke="#5b4f49" stroke-width="1.05" d="M57 46h.01"/>
+<path stroke="#574632" stroke-width="1.05" d="M62 46h.01"/>
+<path stroke="#323137" stroke-width="1.05" d="M77 46h.01"/>
+<path stroke="#726564" stroke-width="1.05" d="M46 47h.01"/>
+<path stroke="#806d69" stroke-width="1.05" d="M48 47h.01"/>
+<path stroke="#453a29" stroke-width="1.05" d="M58 47h.01"/>
+<path stroke="#adadad" stroke-width="1.05" d="M17 48h.01"/>
+<path stroke="#29241b" stroke-width="1.05" d="M44 48h.01"/>
+<path stroke="#373324" stroke-width="1.05" d="M60 48h.01"/>
+<path stroke="#493924" stroke-width="1.05" d="M68 48h.01"/>
+<path stroke="#77635f" stroke-width="1.05" d="M48 49h.01"/>
+<path stroke="#4e3c2d" stroke-width="1.05" d="M58 49h.01"/>
+<path stroke="#403624" stroke-width="1.05" d="M67 49h.01M44 52h.01"/>
+<path stroke="#372b24" stroke-width="1.05" d="M72 49h.01"/>
+<path stroke="#807f84" stroke-width="1.05" d="M17 50h.01"/>
+<path stroke="#524036" stroke-width="1.05" d="M33 50h.01M50 80h.01"/>
+<path stroke="#3b311f" stroke-width="1.05" d="M43 50h.01"/>
+<path stroke="#64514d" stroke-width="1.05" d="M51 50h.01M38 78h.01"/>
+<path stroke="#604936" stroke-width="1.05" d="M71 50h.01"/>
+<path stroke="#4e3529" stroke-width="1.05" d="M32 51h.01M34 52h.01M65 52h.01M35 53h.01"/>
+<path stroke="#402e24" stroke-width="1.05" d="M36 51h.01M37 52h.01M38 53h.01"/>
+<path stroke="#3b3024" stroke-width="1.05" d="M37 51h.01M38 51h.01"/>
+<path stroke="#493829" stroke-width="1.05" d="M60 51h.01"/>
+<path stroke="#9c6643" stroke-width="1.05" d="M30 52h.01"/>
+<path stroke="#8e6448" stroke-width="1.05" d="M32 52h.01M51 93h.01M48 95h.01"/>
+<path stroke="#c39989" stroke-width="1.05" d="M48 52h.01"/>
+<path stroke="#ddbbaf" stroke-width="1.05" d="M49 52h.01"/>
+<path stroke="#855948" stroke-width="1.05" d="M51 52h.01"/>
+<path stroke="#453324" stroke-width="1.05" d="M43 53h.01"/>
+<path stroke="#e6b8a6" stroke-width="1.05" d="M50 53h.01M41 67h.01"/>
+<path stroke="#523a2d" stroke-width="1.05" d="M54 53h.01"/>
+<path stroke="#3b2920" stroke-width="1.05" d="M58 53h.01"/>
+<path stroke="#89593f" stroke-width="1.05" d="M29 54h.01"/>
+<path stroke="#493124" stroke-width="1.05" d="M38 54h.01M40 55h.01"/>
+<path stroke="#f4e5dc" stroke-width="1.05" d="M49 54h.01"/>
+<path stroke="#402720" stroke-width="1.05" d="M59 54h.01"/>
+<path stroke="#5c3d2d" stroke-width="1.05" d="M66 54h.01M55 55h.01"/>
+<path stroke="#72553f" stroke-width="1.05" d="M70 54h.01M49 91h.01"/>
+<path stroke="#372a29" stroke-width="1.05" d="M25 55h.01"/>
+<path stroke="#7c4a36" stroke-width="1.05" d="M30 55h.01"/>
+<path stroke="#523424" stroke-width="1.05" d="M42 55h.01M56 55h.01"/>
+<path stroke="#eacab9" stroke-width="1.05" d="M48 55h.01"/>
+<path stroke="#603b2d" stroke-width="1.05" d="M67 55h.01"/>
+<path stroke="#694436" stroke-width="1.05" d="M68 55h.01"/>
+<path stroke="#ba9784" stroke-width="1.05" d="M26 56h.01M40 69h.01"/>
+<path stroke="#806156" stroke-width="1.05" d="M30 57h.01"/>
+<path stroke="#9c6a56" stroke-width="1.05" d="M45 57h.01M43 64h.01"/>
+<path stroke="#c49380" stroke-width="1.05" d="M53 57h.01M34 61h.01M42 62h.01"/>
+<path stroke="#4e2e24" stroke-width="1.05" d="M61 57h.01"/>
+<path stroke="#80563f" stroke-width="1.05" d="M44 58h.01"/>
+<path stroke="#7b5d4d" stroke-width="1.05" d="M58 58h.01"/>
+<path stroke="#694a3f" stroke-width="1.05" d="M62 58h.01"/>
+<path stroke="#bb917b" stroke-width="1.05" d="M69 58h.01M33 60h.01M32 61h.01M32 62h.01M53 63h.01"/>
+<path stroke="#20191b" stroke-width="1.05" d="M25 59h.01"/>
+<path stroke="#7c513a" stroke-width="1.05" d="M40 59h.01"/>
+<path stroke="#e1a88f" stroke-width="1.05" d="M45 59h.01"/>
+<path stroke="#cc9d89" stroke-width="1.05" d="M53 59h.01"/>
+<path stroke="#c0896d" stroke-width="1.05" d="M58 59h.01"/>
+<path stroke="#c8a085" stroke-width="1.05" d="M28 60h.01"/>
+<path stroke="#a5735f" stroke-width="1.05" d="M37 60h.01"/>
+<path stroke="#e2ae98" stroke-width="1.05" d="M44 60h.01"/>
+<path stroke="#d19b85" stroke-width="1.05" d="M59 60h.01"/>
+<path stroke="#c3a189" stroke-width="1.05" d="M27 61h.01"/>
+<path stroke="#eab7a2" stroke-width="1.05" d="M44 61h.01"/>
+<path stroke="#eab6a6" stroke-width="1.05" d="M45 61h.01"/>
+<path stroke="#eac3b4" stroke-width="1.05" d="M49 61h.01"/>
+<path stroke="#d0a18e" stroke-width="1.05" d="M66 61h.01"/>
+<path stroke="#b78572" stroke-width="1.05" d="M38 62h.01"/>
+<path stroke="#e6b29d" stroke-width="1.05" d="M47 62h.01M48 62h.01"/>
+<path stroke="#c39380" stroke-width="1.05" d="M56 62h.01M64 63h.01"/>
+<path stroke="#e1ae98" stroke-width="1.05" d="M47 63h.01"/>
+<path stroke="#dda993" stroke-width="1.05" d="M48 63h.01"/>
+<path stroke="#a97f63" stroke-width="1.05" d="M56 63h.01M57 96h.01M57 97h.01M43 99h.01"/>
+<path stroke="#b68c76" stroke-width="1.05" d="M59 63h.01M62 67h.01"/>
+<path stroke="#bb907f" stroke-width="1.05" d="M40 64h.01"/>
+<path stroke="#c4947b" stroke-width="1.05" d="M48 64h.01"/>
+<path stroke="#bf8f7b" stroke-width="1.05" d="M60 64h.01"/>
+<path stroke="#bf967b" stroke-width="1.05" d="M66 64h.01"/>
+<path stroke="#805b4d" stroke-width="1.05" d="M46 65h.01"/>
+<path stroke="#9b7764" stroke-width="1.05" d="M53 65h.01M58 75h.01M53 81h.01"/>
+<path stroke="#bb8b72" stroke-width="1.05" d="M63 65h.01M35 66h.01"/>
+<path stroke="#6e5c4d" stroke-width="1.05" d="M71 65h.01"/>
+<path stroke="#a98b76" stroke-width="1.05" d="M29 66h.01"/>
+<path stroke="#b2896d" stroke-width="1.05" d="M34 67h.01M41 94h.01"/>
+<path stroke="#bf9584" stroke-width="1.05" d="M57 67h.01M58 67h.01"/>
+<path stroke="#a57b5f" stroke-width="1.05" d="M66 67h.01M48 93h.01M45 94h.01M57 94h.01M55 97h.01M47 98h.01M59 98h.01"/>
+<path stroke="#9b7f63" stroke-width="1.05" d="M69 67h.01"/>
+<path stroke="#b69184" stroke-width="1.05" d="M44 68h.01"/>
+<path stroke="#927368" stroke-width="1.05" d="M56 68h.01"/>
+<path stroke="#ad887b" stroke-width="1.05" d="M58 68h.01"/>
+<path stroke="#bf9c89" stroke-width="1.05" d="M60 68h.01"/>
+<path stroke="#97735a" stroke-width="1.05" d="M67 68h.01M58 89h.01"/>
+<path stroke="#926e5a" stroke-width="1.05" d="M68 68h.01"/>
+<path stroke="#775e52" stroke-width="1.05" d="M69 69h.01M67 74h.01"/>
+<path stroke="#645249" stroke-width="1.05" d="M70 69h.01M67 75h.01M48 86h.01"/>
+<path stroke="#4e3b32" stroke-width="1.05" d="M38 71h.01"/>
+<path stroke="#896456" stroke-width="1.05" d="M51 71h.01"/>
+<path stroke="#52473b" stroke-width="1.05" d="M69 71h.01M69 73h.01"/>
+<path stroke="#97776d" stroke-width="1.05" d="M47 72h.01"/>
+<path stroke="#5b493f" stroke-width="1.05" d="M69 72h.01M61 78h.01"/>
+<path stroke="#895c56" stroke-width="1.05" d="M51 73h.01"/>
+<path stroke="#a07876" stroke-width="1.05" d="M54 73h.01"/>
+<path stroke="#92726d" stroke-width="1.05" d="M56 73h.01"/>
+<path stroke="#896b5b" stroke-width="1.05" d="M59 73h.01M43 80h.01"/>
+<path stroke="#4e4236" stroke-width="1.05" d="M69 74h.01"/>
+<path stroke="#a98476" stroke-width="1.05" d="M39 76h.01"/>
+<path stroke="#b28071" stroke-width="1.05" d="M49 76h.01"/>
+<path stroke="#4e413b" stroke-width="1.05" d="M32 77h.01M35 77h.01"/>
+<path stroke="#725348" stroke-width="1.05" d="M49 77h.01"/>
+<path stroke="#604e44" stroke-width="1.05" d="M64 77h.01"/>
+<path stroke="#6e4f3f" stroke-width="1.05" d="M54 78h.01"/>
+<path stroke="#775f4d" stroke-width="1.05" d="M67 78h.01"/>
+<path stroke="#60544d" stroke-width="1.05" d="M38 79h.01"/>
+<path stroke="#a98471" stroke-width="1.05" d="M42 79h.01"/>
+<path stroke="#856148" stroke-width="1.05" d="M55 79h.01"/>
+<path stroke="#85604d" stroke-width="1.05" d="M47 80h.01"/>
+<path stroke="#775848" stroke-width="1.05" d="M48 80h.01"/>
+<path stroke="#645756" stroke-width="1.05" d="M37 81h.01"/>
+<path stroke="#8e6956" stroke-width="1.05" d="M55 81h.01"/>
+<path stroke="#605352" stroke-width="1.05" d="M40 82h.01"/>
+<path stroke="#403b32" stroke-width="1.05" d="M61 82h.01"/>
+<path stroke="#bf9680" stroke-width="1.05" d="M34 83h.01"/>
+<path stroke="#7b695f" stroke-width="1.05" d="M43 83h.01"/>
+<path stroke="#a4857b" stroke-width="1.05" d="M45 83h.01"/>
+<path stroke="#846c5f" stroke-width="1.05" d="M47 83h.01"/>
+<path stroke="#85655b" stroke-width="1.05" d="M49 83h.01"/>
+<path stroke="#8e6f5f" stroke-width="1.05" d="M54 83h.01"/>
+<path stroke="#80624d" stroke-width="1.05" d="M63 83h.01"/>
+<path stroke="#a58168" stroke-width="1.05" d="M64 83h.01M65 84h.01M65 87h.01M65 91h.01"/>
+<path stroke="#896a5f" stroke-width="1.05" d="M52 84h.01"/>
+<path stroke="#574440" stroke-width="1.05" d="M51 85h.01"/>
+<path stroke="#524640" stroke-width="1.05" d="M52 85h.01M57 85h.01"/>
+<path stroke="#574a49" stroke-width="1.05" d="M43 86h.01"/>
+<path stroke="#725f5b" stroke-width="1.05" d="M46 86h.01"/>
+<path stroke="#574b44" stroke-width="1.05" d="M56 86h.01"/>
+<path stroke="#6d5f64" stroke-width="1.05" d="M43 87h.01"/>
+<path stroke="#cc9d85" stroke-width="1.05" d="M34 90h.01M35 90h.01M34 92h.01M36 93h.01M34 94h.01"/>
+<path stroke="#896c56" stroke-width="1.05" d="M43 90h.01"/>
+<path stroke="#a07c63" stroke-width="1.05" d="M44 91h.01"/>
+<path stroke="#805c44" stroke-width="1.05" d="M51 91h.01"/>
+<path stroke="#8e6a51" stroke-width="1.05" d="M54 91h.01"/>
+<path stroke="#977456" stroke-width="1.05" d="M55 91h.01"/>
+<path stroke="#cc9e80" stroke-width="1.05" d="M38 92h.01"/>
+<path stroke="#a57a63" stroke-width="1.05" d="M43 92h.01"/>
+<path stroke="#a0765a" stroke-width="1.05" d="M56 92h.01M54 95h.01M52 97h.01M49 99h.01M51 99h.01"/>
+<path stroke="#ae8468" stroke-width="1.05" d="M61 92h.01"/>
+<path stroke="#c89a7c" stroke-width="1.05" d="M38 94h.01M39 95h.01"/>
+<path stroke="#9c7256" stroke-width="1.05" d="M53 94h.01M55 95h.01M48 97h.01"/>
+<path stroke="#c39577" stroke-width="1.05" d="M40 95h.01"/>
+<path stroke="#a07d5f" stroke-width="1.05" d="M62 95h.01M63 95h.01"/>
+<path stroke="#a07756" stroke-width="1.05" d="M49 98h.01"/>
+</g>
+</g>
+<clipPath id="letters"><rect class="name" x="24" y="213" width="270" height="48"/></clipPath>
+<text x="24" y="248" clip-path="url(#letters)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="30" font-weight="bold" letter-spacing="-.5" textLength="270" lengthAdjust="spacingAndGlyphs" fill="#f0f6fc">Hey, I'm Russel</text>
+<path class="cursor" fill="#3fb950" d="M296 249h17v4h-17z"/>
+</svg>
