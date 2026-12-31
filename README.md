@@ -8,10 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://russel.is-a.dev/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://blogs.russel.is-a.dev/">Blog</a> &nbsp;·&nbsp;
-  <a href="https://blogs.russel.is-a.dev/blog/linux-experience">Arch setup</a> &nbsp;·&nbsp;
-  <a href="https://spotify.russel.is-a.dev/2D">Music</a>
+  <a href="https://russel.is-a.dev/"><img src="assets/icons/portfolio.svg" width="124" height="36" alt="Portfolio" /></a> &nbsp;
+  <a href="https://blogs.russel.is-a.dev/"><img src="assets/icons/blog.svg" width="100" height="36" alt="Blog" /></a>
 </p>
 
 <div align="center">
