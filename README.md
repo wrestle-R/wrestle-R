@@ -8,11 +8,6 @@
 </p>
 
 <p align="center">
-  I made <a href="https://github.com/wrestle-R/Pingly">Pingly</a> so I could read my phone's notifications on my laptop.<br />
-  Then I made <a href="https://github.com/wrestle-R/widgets">a widget</a> to count how often I unlock my phone anyway.
-</p>
-
-<p align="center">
   <a href="https://russel.is-a.dev/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://blogs.russel.is-a.dev/">Blog</a> &nbsp;·&nbsp;
   <a href="https://blogs.russel.is-a.dev/blog/linux-experience">Arch setup</a> &nbsp;·&nbsp;
