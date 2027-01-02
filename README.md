@@ -41,20 +41,20 @@
 ### Latest from the blog
 
 <!-- LATEST-BLOG:START -->
-<a href="https://blogs.russeldanielpaul.is-a.dev/blog/we-fell-in-code-in-october/">
+<a href="https://blogs.russeldanielpaul.is-a.dev/blog/the-plot-thickens/">
 <picture>
-  <source media="(max-width: 359px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark-mobile.svg" width="100%" height="69" />
-  <source media="(max-width: 359px)" srcset="assets/generated/latest-blog-light-mobile.svg" width="100%" height="69" />
-  <source media="(max-width: 420px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark-mobile.svg" width="100%" height="84" />
-  <source media="(max-width: 420px)" srcset="assets/generated/latest-blog-light-mobile.svg" width="100%" height="84" />
-  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark-mobile.svg" width="100%" height="100" />
-  <source media="(max-width: 480px)" srcset="assets/generated/latest-blog-light-mobile.svg" width="100%" height="100" />
+  <source media="(max-width: 359px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark-mobile.svg" width="100%" height="48" />
+  <source media="(max-width: 359px)" srcset="assets/generated/latest-blog-light-mobile.svg" width="100%" height="48" />
+  <source media="(max-width: 420px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark-mobile.svg" width="100%" height="59" />
+  <source media="(max-width: 420px)" srcset="assets/generated/latest-blog-light-mobile.svg" width="100%" height="59" />
+  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark-mobile.svg" width="100%" height="70" />
+  <source media="(max-width: 480px)" srcset="assets/generated/latest-blog-light-mobile.svg" width="100%" height="70" />
   <source media="(max-width: 575px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 865px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark.svg" width="100%" height="39" />
   <source media="(max-width: 575px), (min-width: 768px) and (max-width: 865px)" srcset="assets/generated/latest-blog-light.svg" width="100%" height="39" />
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark.svg" width="100%" height="52" />
   <source media="(max-width: 1100px)" srcset="assets/generated/latest-blog-light.svg" width="100%" height="52" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/latest-blog-dark.svg" width="100%" height="74" />
-  <img src="assets/generated/latest-blog-light.svg" alt="We fell in code in October — read the latest blog post" width="100%" height="74" />
+  <img src="assets/generated/latest-blog-light.svg" alt="The Plot Thickens — read the latest blog post" width="100%" height="74" />
 </picture>
 </a>
 <!-- LATEST-BLOG:END -->
